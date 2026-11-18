@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+⁶#!/usr/bin/env python3
 """Fixwise site generator.
 
 Reads guides.csv and writes a complete static site to build/:
@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent
 CSV_FILE = ROOT / "guides.csv"
 LAYOUT_FILE = ROOT / "templates" / "layout.html"
 OUT_DIR = ROOT / "build"
-SITE_URL = "https://example.com"  # replace with your real domain
+SITE_URL = "Fixwise https://fixwise-guides.netlify.app/"  # replace with your real domain
 
 PAGE_SIZE = 24                      # guides per category page
 LATEST_COUNT = 6                    # guides shown on the home page
@@ -43,7 +43,7 @@ CATEGORIES = {
     "furniture": ("Furniture", "Assembly, repair and care for furniture"),
 }
 
-CONTACT_EMAIL = "hello@fixwise.example"  # replace with your own address, e.g. your Gmail
+CONTACT_EMAIL = "louie1066@gmail.com"  # replace with your own address, e.g. your Gmail
 
 # Static pages: (file name in pages/ without .html, page title, meta description)
 PAGES = [
