@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="filter-step3-t filter-step3-d">
-  <title id="filter-step3-t">Dishwasher filter twisted out of the tub floor</title>
-  <desc id="filter-step3-d">Top view of the floor of a dishwasher tub with a round mesh filter and a handle across it. A curved arrow shows the filter being twisted before it is lifted out.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="clean-dishwasher-filter-step3-t clean-dishwasher-filter-step3-d">
+  <title id="clean-dishwasher-filter-step3-t">Dishwasher filter twisted out of the tub floor</title>
+  <desc id="clean-dishwasher-filter-step3-d">Top view of the floor of a dishwasher tub with a round mesh filter and a handle across it. A curved arrow shows the filter being twisted before it is lifted out.</desc>
   <defs>
     <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>

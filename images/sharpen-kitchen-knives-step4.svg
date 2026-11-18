@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="sharpen-kitchen-knives-step4-t sharpen-kitchen-knives-step4-d">
+  <title id="sharpen-kitchen-knives-step4-t">Knife pushed across a whetstone from heel to tip</title>
+  <desc id="sharpen-kitchen-knives-step4-d">A knife lying at a shallow angle on a whetstone. An arrow shows the blade being pushed along the stone, from the heel to the tip, with the edge leading.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Push the edge across the stone</text>
+  <rect x="80" y="190" width="360" height="36" rx="6" fill="#9ca3af" stroke="#374151" stroke-width="3"/><path d="M130 130 L330 175 L335 190 L125 150 Z" fill="#e5e7eb" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="150" y1="120" x2="310" y2="120" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/><text x="260" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Heel to tip, edge first</text><text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Light pressure, about 10 strokes each side</text>
+</svg>

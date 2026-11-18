@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="loose-hinge-step6-t loose-hinge-step6-d">
+  <title id="loose-hinge-step6-t">Wooden dowel with glue pushed into a worn screw hole</title>
+  <desc id="loose-hinge-step6-d">Cross-section of the door frame wood with a wide worn screw hole. A wooden dowel coated in glue sits above the hole with an arrow pointing down.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+<rect x="70" y="130" width="380" height="110" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="240" y="130" width="40" height="110" fill="#5b2f00"/>
+  <rect x="248" y="52" width="24" height="86" fill="#f5deb3" stroke="#9a4f00" stroke-width="4"/>
+  <line x1="320" y1="60" x2="320" y2="118" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/><path d="M325.3 108.3 L320 118 L314.7 108.3" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Dowel coated in wood glue</text>
+  <text x="260" y="272" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Worn screw hole</text>
+</svg>

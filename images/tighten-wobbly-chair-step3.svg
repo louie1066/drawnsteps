@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="chair-step3-t chair-step3-d">
-  <title id="chair-step3-t">Chair with one leg shorter than the other</title>
-  <desc id="chair-step3-d">Front view of a chair standing on a floor line. The left leg reaches the floor but the right leg stops short, leaving a small gap under it, which is what makes the chair rock.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="tighten-wobbly-chair-step3-t tighten-wobbly-chair-step3-d">
+  <title id="tighten-wobbly-chair-step3-t">Chair with one leg shorter than the other</title>
+  <desc id="tighten-wobbly-chair-step3-d">Front view of a chair standing on a floor line. The left leg reaches the floor but the right leg stops short, leaving a small gap under it, which is what makes the chair rock.</desc>
   <rect width="520" height="300" fill="#ffffff"/>
   <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Check every leg touches the floor and is the same length</text>
   <line x1="60" y1="265" x2="460" y2="265" stroke="#666" stroke-width="4"/>
