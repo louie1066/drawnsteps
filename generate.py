@@ -165,8 +165,14 @@ def nav_chip(href, label, active):
     return f'<a class="nav-chip" href="{href}"{current}>{esc(label)}</a>'
 
 
-def render_page(template, *, root, title, description, nav_active, content):
-    """Fill the layout template. root is "" on the home page and "../" elsewhere."""
+def render_page(template, *, root, title, description, nav_active, content, path=None, extra_head=""):
+    """Fill the layout template. root is "" on the home page and "../" elsewhere.
+
+    path is the page's address relative to SITE_URL, used for the canonical link.
+    extra_head is any additional markup for the <head>, such as structured data."""
+    head = extra_head
+    if path is not None:
+        head = f'<link rel="canonical" href="{SITE_URL}/{path}">\n  ' + head
     nav = [nav_chip(f"{root}index.html", "Home", nav_active == "home")]
     nav += [
         nav_chip(f"{root}{key}/index.html", name, nav_active == key)
@@ -176,6 +182,7 @@ def render_page(template, *, root, title, description, nav_active, content):
         "{{root}}": root,
         "{{title}}": esc(title),
         "{{description}}": esc(description),
+        "{{head_extra}}": head,
         "{{nav}}": "\n      ".join(nav),
         "{{year}}": str(date.today().year),
         "{{content}}": content,  # last, so nothing inside the content gets replaced
@@ -366,6 +373,27 @@ def search_records(guides):
     ]
 
 
+def howto_json_ld(guide):
+    """schema.org HowTo markup, so search engines can understand the guide's steps."""
+    data = {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": guide["title"],
+        "description": guide["summary"],
+        "step": [
+            {"@type": "HowToStep", "position": n, "text": text}
+            for n, text in enumerate(split_list(guide["steps"]), 1)
+        ],
+    }
+    tools = split_list(guide["tools"])
+    if tools:
+        data["tool"] = [{"@type": "HowToTool", "name": name} for name in tools]
+    if guide.get("image"):
+        data["image"] = f"{SITE_URL}/images/{guide['image']}"
+    text = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>'
+
+
 def sitemap_xml(paths):
     rows = "".join(f"  <url><loc>{SITE_URL}/{path}</loc></url>\n" for path in paths)
     return (
@@ -405,7 +433,7 @@ def main():
     write(OUT_DIR / "index.html", render_page(
         template, root="", title="Fixwise",
         description="Free step-by-step how-to guides for everyday jobs.",
-        nav_active="home", content=home_content(guides),
+        nav_active="home", content=home_content(guides), path="",
     ))
 
     page_count = 1
@@ -415,6 +443,7 @@ def main():
             write(OUT_DIR / key / filename, render_page(
                 template, root="../", title=f"{name} | Fixwise",
                 description=description, nav_active=key, content=content,
+                path=f"{key}/" if filename == "index.html" else f"{key}/{filename}",
             ))
             paths.append(f"{key}/" if filename == "index.html" else f"{key}/{filename}")
             page_count += 1
@@ -423,7 +452,8 @@ def main():
         write(OUT_DIR / "guides" / f"{guide['id']}.html", render_page(
             template, root="../", title=f"{guide['title']} | Fixwise",
             description=guide["summary"], nav_active=guide["category"],
-            content=guide_content(guide),
+            content=guide_content(guide), path=f"guides/{guide['id']}.html",
+            extra_head=howto_json_ld(guide),
         ))
         paths.append(f"guides/{guide['id']}.html")
         page_count += 1
@@ -432,7 +462,7 @@ def main():
     for slug, title, description, content in static_pages():
         write(OUT_DIR / f"{slug}.html", render_page(
             template, root="", title=f"{title} | Fixwise",
-            description=description, nav_active="", content=content,
+            description=description, nav_active="", content=content, path=f"{slug}.html",
         ))
         paths.append(f"{slug}.html")
         page_count += 1
@@ -440,7 +470,7 @@ def main():
     write(OUT_DIR / "sitemap.html", render_page(
         template, root="", title="Site map | Fixwise",
         description="Every page on Fixwise.", nav_active="",
-        content=sitemap_content(guides),
+        content=sitemap_content(guides), path="sitemap.html",
     ))
     paths.append("sitemap.html")
     page_count += 1
@@ -449,6 +479,8 @@ def main():
     write(OUT_DIR / "js" / "search-index.js",
           "window.FIXWISE_SEARCH = " + json.dumps(search_records(guides), ensure_ascii=False) + ";\n")
     write(OUT_DIR / "sitemap.xml", sitemap_xml(paths))
+    # Tells search engines they may crawl everything, and where the sitemap is.
+    write(OUT_DIR / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
 
     print(f"Built {len(guides)} guide(s) and {page_count} page(s) plus search index and sitemap in build/")
 
