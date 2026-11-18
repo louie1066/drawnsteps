@@ -1,4 +1,4 @@
-⁶#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Fixwise site generator.
 
 Reads guides.csv and writes a complete static site to build/:
