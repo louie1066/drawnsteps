@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="fix-sticking-drawer-t fix-sticking-drawer-d">
+  <title id="fix-sticking-drawer-t">Drawer with its rubbing points marked</title>
+  <desc id="fix-sticking-drawer-d">Front view of a chest of drawers. The drawer sits tight against the frame, and red marks on both sides show where it rubs.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+<text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Find where the drawer rubs, then wax those spots</text>
+<text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Do not force a sticking drawer</text>
+<rect x="150" y="100" width="340" height="260" fill="#e5e7eb" stroke="#444" stroke-width="8"/>
+  <rect x="170" y="170" width="300" height="150" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="290" y="235" width="60" height="14" rx="4" fill="#9ca3af" stroke="#444" stroke-width="2"/>
+  <polyline points="166,225 172,235 166,245 172,255 166,265 172,275" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <polyline points="474,225 468,235 474,245 468,255 474,265 468,275" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <text x="140" y="260" text-anchor="end" font-family="sans-serif" font-size="16" fill="#dc2626">Rubs here</text>
+  <text x="500" y="260" text-anchor="start" font-family="sans-serif" font-size="16" fill="#dc2626">Rubs here</text>
+</svg>

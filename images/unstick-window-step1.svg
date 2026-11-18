@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="unstick-window-step1-t unstick-window-step1-d">
+  <title id="unstick-window-step1-t">Plastic scraper removing paint from a window edge</title>
+  <desc id="unstick-window-step1-d">Side view of the wooden edge of a window frame with lumps of old paint along it. A plastic scraper is held against the edge and scrapes the paint off.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+<rect x="200" y="40" width="40" height="220" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <ellipse cx="245" cy="95" rx="8" ry="14" fill="#fef3c7" stroke="#9a4f00" stroke-width="2"/>
+  <ellipse cx="244" cy="215" rx="8" ry="12" fill="#fef3c7" stroke="#9a4f00" stroke-width="2"/>
+  <g transform="translate(250,160) rotate(25)">
+    <rect x="0" y="-7" width="80" height="14" fill="#9ca3af" stroke="#444" stroke-width="2"/>
+    <rect x="80" y="-9" width="60" height="18" rx="4" fill="#0f6b6b"/>
+  </g>
+  <text x="190" y="100" text-anchor="end" font-family="sans-serif" font-size="16" fill="#9a4f00">Paint build-up</text>
+  <text x="300" y="270" text-anchor="start" font-family="sans-serif" font-size="16" fill="#333">Plastic scraper</text>
+</svg>

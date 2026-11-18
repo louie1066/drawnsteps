@@ -70,6 +70,11 @@ def split_list(value):
     return [item.strip() for item in (value or "").split("|") if item.strip()]
 
 
+def split_slots(value):
+    """Split a '|' separated cell but keep empty items, so each item lines up with a step."""
+    return [item.strip() for item in (value or "").split("|")] if (value or "").strip() else []
+
+
 def write(path, text):
     """Create the folder if needed, then write the file as UTF-8."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -120,6 +125,24 @@ def read_guides(include_drafts=False):
                     errors.append(f"{where}: image needs image_alt text")
                 if not (ROOT / "images" / row["image"]).exists():
                     errors.append(f"{where}: images/{row['image']} not found")
+
+            # Step diagrams: step_images and step_image_alts line up with steps, one slot per step.
+            # Leave a slot empty (two "|" in a row) for a step with no diagram.
+            step_images = split_slots(row.get("step_images"))
+            step_alts = split_slots(row.get("step_image_alts"))
+            if step_images or step_alts:
+                step_count = len(split_list(row.get("steps")))
+                if len(step_images) != step_count:
+                    errors.append(f"{where}: step_images needs {step_count} slots (one per step), found {len(step_images)}")
+                if len(step_alts) != step_count:
+                    errors.append(f"{where}: step_image_alts needs {step_count} slots (one per step), found {len(step_alts)}")
+                for number, name in enumerate(step_images, start=1):
+                    if not name:
+                        continue
+                    if not (ROOT / "images" / name).exists():
+                        errors.append(f"{where}: step {number} image images/{name} not found")
+                    if number > len(step_alts) or not step_alts[number - 1]:
+                        errors.append(f"{where}: step {number} image needs alt text in step_image_alts")
 
             guides.append(row)
 
@@ -195,8 +218,18 @@ def guide_content(guide):
         items = "".join(f"<li>{esc(item)}</li>" for item in tools)
         parts.append(f'<h2>What you need</h2><ul class="tools">{items}</ul>')
 
-    steps = "".join(f"<li><p>{esc(step)}</p></li>" for step in split_list(guide["steps"]))
-    parts.append(f'<h2>Steps</h2><ol class="steps">{steps}</ol>')
+    step_images = split_slots(guide.get("step_images"))
+    step_alts = split_slots(guide.get("step_image_alts"))
+    items = []
+    for index, step in enumerate(split_list(guide["steps"])):
+        figure = ""
+        if index < len(step_images) and step_images[index]:
+            figure = (
+                f'<figure class="step-figure"><img src="../images/{esc(step_images[index])}" '
+                f'alt="{esc(step_alts[index])}" loading="lazy"></figure>'
+            )
+        items.append(f"<li><p>{esc(step)}</p>{figure}</li>")
+    parts.append(f'<h2>Steps</h2><ol class="steps">{"".join(items)}</ol>')
 
     if guide.get("safety_checked"):
         parts.append(f'<p class="updated">Safety checked: {esc(guide["safety_checked"])}</p>')

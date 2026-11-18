@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="fix-sticking-drawer-step1-t fix-sticking-drawer-step1-d">
+  <title id="fix-sticking-drawer-step1-t">Looking for rub marks around a drawer</title>
+  <desc id="fix-sticking-drawer-step1-d">Top view of a drawer inside its frame. Red marks on both sides show where the drawer rubs against the frame.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+<rect x="90" y="50" width="340" height="210" fill="#e5e7eb" stroke="#444" stroke-width="8"/>
+  <rect x="104" y="64" width="312" height="182" fill="#f9fafb"/>
+  <rect x="122" y="86" width="276" height="140" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="240" y="150" width="40" height="12" rx="4" fill="#9ca3af" stroke="#444" stroke-width="2"/>
+  <polyline points="114,120 120,128 114,136 120,144 114,152 120,160" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <polyline points="406,160 400,168 406,176 400,184 406,192 400,200" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <text x="260" y="285" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Look for shiny or worn marks where it rubs</text>
+</svg>

@@ -426,6 +426,12 @@ h1 {
   margin: 0;
 }
 
+/* Step diagrams use the full width of the step card, so their labels stay readable on phones. */
+.steps .step-figure {
+  max-width: 560px;
+  margin: 14px 0 0 -50px;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {
