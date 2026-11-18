@@ -1,0 +1,18 @@
+<h1>Contact us</h1>
+<p class="lead">Send a question, a correction or a guide request. You can also email us directly at <a href="mailto:{{email}}">{{email}}</a>.</p>
+
+<form id="contact-form" class="form" data-email="{{email}}">
+  <label>Name <input name="name" type="text" autocomplete="name"></label>
+  <label>Your email <input name="email" type="email" required autocomplete="email"></label>
+  <label>Topic
+    <select name="topic">
+      <option>General question</option>
+      <option>Correction to a guide</option>
+      <option>Guide request</option>
+      <option>Other</option>
+    </select>
+  </label>
+  <label>Message <textarea name="message" required></textarea></label>
+  <button type="submit">Open in email app</button>
+  <p class="form-note">This opens your email app with your message ready to send. Nothing is sent from this website. If nothing opens, email <a href="mailto:{{email}}">{{email}}</a> directly.</p>
+</form>

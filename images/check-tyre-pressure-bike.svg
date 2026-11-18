@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="tyre-title tyre-desc">
+  <title id="tyre-title">Bike wheel with tyre and valve</title>
+  <desc id="tyre-desc">Side view of a bike wheel. The recommended pressure is printed on the side of the tyre. The pump connects to the valve.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- tyre and rim -->
+  <circle cx="320" cy="220" r="150" fill="none" stroke="#222" stroke-width="36"/>
+  <circle cx="320" cy="220" r="132" fill="none" stroke="#888" stroke-width="6"/>
+  <!-- spokes and hub -->
+  <g stroke="#999" stroke-width="2">
+    <line x1="320" y1="220" x2="320" y2="88"/>
+    <line x1="320" y1="220" x2="452" y2="220"/>
+    <line x1="320" y1="220" x2="320" y2="352"/>
+    <line x1="320" y1="220" x2="188" y2="220"/>
+    <line x1="320" y1="220" x2="413" y2="127"/>
+    <line x1="320" y1="220" x2="227" y2="313"/>
+  </g>
+  <circle cx="320" cy="220" r="20" fill="#555"/>
+  <!-- valve and cap -->
+  <rect x="314" y="48" width="12" height="44" fill="#d4a017"/>
+  <rect x="309" y="38" width="22" height="12" fill="#333"/>
+  <!-- pointer to the valve -->
+  <line x1="470" y1="70" x2="340" y2="58" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="480" y="75" font-family="sans-serif" font-size="16" fill="#333">Pump here</text>
+  <!-- legend -->
+  <text x="320" y="410" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Recommended pressure is printed on the tyre side.</text>
+</svg>

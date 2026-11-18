@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="icon" href="{{root}}images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{root}}css/styles.css">
+  <script src="{{root}}js/theme.js"></script>
+</head>
+<body data-root="{{root}}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand-row">
+      <a class="brand" href="{{root}}index.html">
+        <img src="{{root}}images/logo.svg" alt="" width="44" height="44">
+        <span class="brand-name">Fixwise</span>
+        <span class="brand-tag">Step-by-step fixes</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-box" id="site-search-box">
+          <label class="visually-hidden" for="site-search-input">Search guides</label>
+          <input id="site-search-input" type="search" placeholder="Search guides" autocomplete="off">
+        </div>
+        <button id="searchToggle" class="icon-btn" type="button" aria-label="Search guides" aria-expanded="false" aria-controls="site-search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">☾</button>
+      </div>
+    </div>
+    <nav class="nav-row" aria-label="Categories">
+      {{nav}}
+    </nav>
+
+    <div class="search-panel" id="site-search" role="search" hidden>
+      <div class="search-panel-inner">
+        <p id="site-search-status" class="search-status" aria-live="polite"></p>
+        <ul id="site-search-results" class="search-results"></ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    {{content}}
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="footer-link" href="{{root}}index.html">Home</a>
+      <a class="footer-link" href="{{root}}about.html">About us</a>
+      <a class="footer-link" href="{{root}}contact.html">Contact us</a>
+      <a class="footer-link" href="{{root}}privacy.html">Privacy policy</a>
+      <a class="footer-link" href="{{root}}terms.html">Terms of use</a>
+      <a class="footer-link" href="{{root}}licence.html">Licence</a>
+      <a class="footer-link" href="{{root}}sitemap.html">Site map</a>
+    </nav>
+    <p>© {{year}} Fixwise. Free step-by-step guides for everyday jobs.</p>
+  </footer>
+
+  <script src="{{root}}js/search-index.js" defer></script>
+  <script src="{{root}}js/search.js" defer></script>
+  <script src="{{root}}js/contact.js" defer></script>
+  <script src="{{root}}js/main.js" defer></script>
+</body>
+</html>
