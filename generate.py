@@ -55,6 +55,7 @@ PAGES = [
 ]
 
 ID_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+VIDEO_URL_PATTERN = re.compile(r"^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$")
 REQUIRED_FIELDS = ["id", "category", "title", "summary", "steps"]
 
 
@@ -144,6 +145,14 @@ def read_guides(include_drafts=False):
                     if number > len(step_alts) or not step_alts[number - 1]:
                         errors.append(f"{where}: step {number} image needs alt text in step_image_alts")
 
+            # Optional video: a plain link to a YouTube video, with the title shown as the link text.
+            video_url = (row.get("video_url") or "").strip()
+            if video_url:
+                if not VIDEO_URL_PATTERN.match(video_url):
+                    errors.append(f"{where}: video_url must look like https://www.youtube.com/watch?v=VIDEO_ID")
+                if not (row.get("video_title") or "").strip():
+                    errors.append(f"{where}: video_url needs a video_title")
+
             guides.append(row)
 
     return guides, errors
@@ -230,6 +239,17 @@ def guide_content(guide):
             )
         items.append(f"<li><p>{esc(step)}</p>{figure}</li>")
     parts.append(f'<h2>Steps</h2><ol class="steps">{"".join(items)}</ol>')
+
+    # A link only, not an embedded player, so the page loads nothing from YouTube
+    # and sets no cookies until the visitor chooses to follow the link.
+    if (guide.get("video_url") or "").strip():
+        parts.append(
+            '<section class="video"><h2>Watch a video</h2>'
+            f'<p><a href="{esc(guide["video_url"].strip())}" target="_blank" rel="noopener noreferrer">'
+            f'{esc(guide["video_title"].strip())}</a></p>'
+            '<p class="video-note">Opens YouTube in a new tab. This video is made by someone else, '
+            'not by Fixwise, and may differ from the steps above.</p></section>'
+        )
 
     if guide.get("safety_checked"):
         parts.append(f'<p class="updated">Safety checked: {esc(guide["safety_checked"])}</p>')

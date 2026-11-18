@@ -354,6 +354,18 @@ h1 {
   background: #ffffff;
 }
 
+/* Video link at the bottom of a guide. */
+.video {
+  margin-top: 32px;
+  padding-top: 8px;
+  border-top: 2px solid var(--border);
+}
+
+.video-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
 /* On wide screens the main diagram stays at its natural size instead of filling the column. */
 .hero-figure {
   max-width: 640px;

@@ -27,6 +27,7 @@ The preview goes into `build-preview/`, which is never the live site. Add `build
 - `image` and `image_alt` give one main diagram at the top of the guide.
 - `step_images` and `step_image_alts` put a diagram under individual steps. Each cell has one slot per step, separated by `|`, in the same order as `steps`. Leave a slot empty for a step with no diagram.
   Example for a 5-step guide with diagrams on steps 2 and 4: `|guide-step2.svg||guide-step4.svg|` and, in `step_image_alts`, `|Alt text for step 2||Alt text for step 4|`.
+- `video_url` and `video_title` (optional) add a "Watch a video" link at the bottom of the guide. `video_url` must be `https://www.youtube.com/watch?v=VIDEO_ID`; `video_title` is the link text and is required when a URL is given. It is a plain link that opens YouTube in a new tab, not an embedded player, so the site loads nothing from YouTube and stays cookie-free. Leave both empty for no video. The videos are by other people: check one still plays and still matches the steps before you publish.
 - Every diagram file must exist in `images/` and every diagram needs alt text. The build stops with a list of problems if the slot count is wrong, a file is missing or alt text is empty.
 - Name step diagrams `<guide-id>-step<number>.svg`.
 
