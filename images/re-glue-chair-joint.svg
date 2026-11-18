@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="joint-title joint-desc">
   <title id="joint-title">Chair joint glued and held together with a clamp</title>
-  <desc id="joint-desc">On the left, a chair leg with a socket and a rail with a peg end, taken apart, with glue on the peg. On the right, the rail fitted into the leg and a clamp pressing the joint together.</desc>
+  <desc id="joint-desc">On the left, a chair leg with a socket and a rail with a peg end, taken apart, with glue on the peg. On the right, the rail fitted into the leg. A clamp has one jaw against the outer face of the leg and a screw pad against the end of the rail, so it presses the leg and rail together while the glue dries.</desc>
   <rect width="640" height="440" fill="#ffffff"/>
   <!-- labels -->
   <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Glue both faces, then fit the joint together</text>
@@ -13,12 +13,17 @@
   <ellipse cx="148" cy="243" rx="10" ry="8" fill="#fbbf24" stroke="#9a4f00" stroke-width="2"/>
   <text x="140" y="210" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#9a4f00">Glue</text>
   <!-- right: joint assembled and clamped -->
+  <!-- clamp bar and fixed jaw are drawn first so the bar passes behind the leg -->
+  <rect x="366" y="322" width="218" height="10" fill="#374151"/>
+  <rect x="364" y="215" width="16" height="117" fill="#374151"/>
+  <rect x="572" y="232" width="12" height="100" fill="#374151"/>
+  <!-- clamp screw runs along the rail and ends in a pad on the rail's end face -->
+  <line x1="534" y1="243" x2="572" y2="243" stroke="#374151" stroke-width="6"/>
+  <rect x="532" y="225" width="8" height="36" fill="#374151"/>
+  <line x1="584" y1="243" x2="606" y2="243" stroke="#374151" stroke-width="6"/>
+  <line x1="606" y1="229" x2="606" y2="257" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
+  <!-- joint: leg and rail pressed together between the fixed jaw (left) and screw pad (right) -->
   <rect x="380" y="150" width="40" height="190" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
   <rect x="420" y="225" width="110" height="36" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
-  <rect x="352" y="285" width="14" height="40" fill="#374151"/>
-  <rect x="536" y="285" width="14" height="40" fill="#374151"/>
-  <line x1="366" y1="305" x2="536" y2="305" stroke="#374151" stroke-width="6"/>
-  <line x1="550" y1="305" x2="578" y2="305" stroke="#374151" stroke-width="6"/>
-  <line x1="578" y1="294" x2="578" y2="316" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
-  <text x="460" y="345" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Clamp</text>
+  <text x="474" y="352" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Clamp</text>
 </svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="board-title board-desc">
+  <title id="board-title">Wooden chopping board scrubbed with coarse salt and half a lemon</title>
+  <desc id="board-desc">A wooden chopping board seen from above with coarse salt sprinkled on it and half a lemon being rubbed along the grain of the wood.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Rub with coarse salt and lemon to lift stains and smells</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Never soak the board or put it in the dishwasher</text>
+  <!-- board with grain and hanging hole -->
+  <rect x="110" y="110" width="400" height="210" rx="16" fill="#d8b98a" stroke="#8b5a2b" stroke-width="5"/>
+  <path d="M135 150 L485 150 M135 190 L485 190 M135 230 L485 230 M135 270 L485 270" stroke="#8b5a2b" stroke-width="2" opacity="0.45"/>
+  <circle cx="145" cy="215" r="11" fill="#ffffff" stroke="#8b5a2b" stroke-width="3"/>
+  <!-- coarse salt -->
+  <circle cx="230" cy="160" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="262" cy="190" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="215" cy="225" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="275" cy="250" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="240" cy="280" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="300" cy="215" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="320" cy="170" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="300" cy="285" r="4" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <!-- half a lemon, rubbed along the grain -->
+  <circle cx="400" cy="215" r="42" fill="#fde047" stroke="#ca8a04" stroke-width="4"/>
+  <circle cx="400" cy="215" r="31" fill="#fef9c3"/>
+  <path d="M400 184 L400 246 M369 215 L431 215 M378 193 L422 237 M422 193 L378 237" stroke="#ca8a04" stroke-width="2"/>
+  <line x1="340" y1="215" x2="365" y2="215" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <!-- labels with leader lines -->
+  <line x1="262" y1="338" x2="262" y2="293" stroke="#333" stroke-width="2"/>
+  <text x="262" y="358" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Coarse salt</text>
+  <line x1="420" y1="338" x2="420" y2="262" stroke="#333" stroke-width="2"/>
+  <text x="420" y="358" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Half a lemon</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="tyre-step3-t tyre-step3-d">
+  <title id="tyre-step3-t">Pump head pressed onto a tyre valve</title>
+  <desc id="tyre-step3-d">Side view of a tyre and rim with a valve pointing down. A pump head sits fully over the valve, and a hose leads to a pump with a pressure gauge.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Press the pump head fully onto the valve</text>
+  <rect x="60" y="70" width="400" height="60" rx="10" fill="#374151"/>
+  <text x="110" y="106" font-family="sans-serif" font-size="14" fill="#ffffff">Tyre</text>
+  <rect x="60" y="130" width="400" height="18" fill="#9ca3af" stroke="#666" stroke-width="2"/>
+  <rect x="255" y="148" width="10" height="60" fill="#6b7280" stroke="#444" stroke-width="2"/>
+  <rect x="240" y="185" width="40" height="44" rx="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="3"/>
+  <line x1="280" y1="207" x2="280" y2="207" stroke="#444" stroke-width="2"/>
+  <path d="M280 207 Q380 207 400 250" fill="none" stroke="#444" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="420" cy="250" r="26" fill="#ffffff" stroke="#444" stroke-width="4"/>
+  <line x1="420" y1="250" x2="432" y2="234" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+  <text x="420" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Gauge</text>
+  <line x1="250" y1="168" x2="215" y2="168" stroke="#333" stroke-width="2"/>
+  <text x="209" y="173" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333">Valve</text>
+  <line x1="236" y1="207" x2="215" y2="207" stroke="#333" stroke-width="2"/>
+  <text x="209" y="212" text-anchor="end" font-family="sans-serif" font-size="14" fill="#333">Pump head</text>
+</svg>

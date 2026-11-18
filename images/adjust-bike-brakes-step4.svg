@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="brakes-step4-t brakes-step4-d">
+  <title id="brakes-step4-t">Brake pad toed in against the rim</title>
+  <desc id="brakes-step4-d">Top view of a brake pad beside a wheel rim. The front edge of the pad touches the rim first and there is a small gap at the rear of the pad.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Set the pad close to the rim and slightly toed in</text>
+  <rect x="300" y="70" width="36" height="200" fill="#9ca3af" stroke="#444" stroke-width="3"/>
+  <polygon points="232,90 298,90 288,250 222,250" fill="#6b7280" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <text x="318" y="288" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Rim</text>
+  <line x1="150" y1="250" x2="150" y2="105" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="150" y="275" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Front of the bike</text>
+  <line x1="348" y1="92" x2="300" y2="92" stroke="#333" stroke-width="2"/>
+  <text x="354" y="90" font-family="sans-serif" font-size="14" fill="#333">Front edge touches</text>
+  <text x="354" y="107" font-family="sans-serif" font-size="14" fill="#333">the rim first</text>
+  <line x1="348" y1="242" x2="290" y2="242" stroke="#333" stroke-width="2"/>
+  <text x="354" y="240" font-family="sans-serif" font-size="14" fill="#333">Small gap at the</text>
+  <text x="354" y="257" font-family="sans-serif" font-size="14" fill="#333">rear (toe-in)</text>
+</svg>
