@@ -354,6 +354,11 @@ h1 {
   background: #ffffff;
 }
 
+/* On wide screens the main diagram stays at its natural size instead of filling the column. */
+.hero-figure {
+  max-width: 640px;
+}
+
 .tools {
   display: flex;
   flex-wrap: wrap;
@@ -486,12 +491,16 @@ h1 {
   height: 44px;
   overflow: hidden;
   visibility: hidden;
-  transition: width 0.3s ease, visibility 0.3s ease;
+  /* Closing: hide the field only after it has slid shut. */
+  transition: width 0.3s ease, visibility 0s linear 0.3s;
 }
 
 .search-box.is-open {
   width: min(260px, 60vw);
   visibility: visible;
+  /* Opening: become visible straight away, so the field can take focus on the tap
+     and the phone keyboard opens. */
+  transition: width 0.3s ease, visibility 0s;
 }
 
 .search-box input {

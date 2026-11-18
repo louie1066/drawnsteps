@@ -47,6 +47,34 @@
     });
   }
 
+  // 1b. Category row: on small screens it scrolls sideways and a new page would start it back at
+  //     the left. Remember where it was when a category is pressed, restore that on the next page,
+  //     and make sure the current category is in view.
+  var navRow = document.querySelector(".nav-row");
+  if (navRow) {
+    try {
+      var savedScroll = sessionStorage.getItem("fixwiseNavScroll");
+      if (savedScroll !== null) navRow.scrollLeft = parseInt(savedScroll, 10) || 0;
+    } catch (e) {}
+
+    var activeChip = navRow.querySelector('[aria-current="page"]');
+    if (activeChip) {
+      var chipLeft = activeChip.offsetLeft;
+      var chipRight = chipLeft + activeChip.offsetWidth;
+      if (chipLeft < navRow.scrollLeft) {
+        navRow.scrollLeft = chipLeft - 16;
+      } else if (chipRight > navRow.scrollLeft + navRow.clientWidth) {
+        navRow.scrollLeft = chipRight - navRow.clientWidth + 16;
+      }
+    }
+
+    navRow.addEventListener("click", function () {
+      try {
+        sessionStorage.setItem("fixwiseNavScroll", String(navRow.scrollLeft));
+      } catch (e) {}
+    });
+  }
+
   // 2. Search: filter guide cards as the visitor types.
   var input = document.getElementById("search");
   if (input) {
