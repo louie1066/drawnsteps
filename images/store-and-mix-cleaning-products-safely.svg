@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="store-title store-desc">
+  <title id="store-title">Cleaning bottles stored apart, with bleach never mixed with ammonia or acid</title>
+  <desc id="store-desc">Three cleaning bottles stand separately on a high shelf out of reach of children. Bleach and ammonia are shown with a crossed-out mixing symbol between them.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Keep products in their original labelled bottles</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Never mix bleach with ammonia or acidic cleaners</text>
+  <!-- shelf -->
+  <rect x="60" y="180" width="520" height="12" fill="#9ca3af"/>
+  <!-- bleach bottle -->
+  <rect x="110" y="110" width="70" height="70" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+  <text x="145" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Bleach</text>
+  <rect x="130" y="90" width="30" height="20" fill="#444"/>
+  <!-- ammonia bottle -->
+  <rect x="250" y="110" width="70" height="70" rx="8" fill="#fef3c7" stroke="#9a4f00" stroke-width="3"/>
+  <text x="285" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Ammonia</text>
+  <rect x="270" y="90" width="30" height="20" fill="#444"/>
+  <!-- acid cleaner bottle -->
+  <rect x="390" y="110" width="70" height="70" rx="8" fill="#dcfce7" stroke="#065f46" stroke-width="3"/>
+  <text x="425" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Acid</text>
+  <rect x="410" y="90" width="30" height="20" fill="#444"/>
+  <!-- crossed-out mixing symbols -->
+  <line x1="200" y1="130" x2="230" y2="150" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+  <line x1="230" y1="130" x2="200" y2="150" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+  <line x1="340" y1="130" x2="370" y2="150" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+  <line x1="370" y1="130" x2="340" y2="150" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+  <!-- ventilation note -->
+  <text x="320" y="250" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b">Ventilate the room when using strong cleaners</text>
+  <!-- high-shelf note -->
+  <text x="320" y="300" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Store high up, out of reach of children</text>
+</svg>

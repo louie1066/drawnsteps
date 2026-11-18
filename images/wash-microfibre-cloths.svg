@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="cloth-title cloth-desc">
+  <title id="cloth-title">Microfibre cloths washed with mild detergent and no fabric softener</title>
+  <desc id="cloth-desc">Front view of a washing machine with microfibre cloths inside. A bottle of mild detergent is shown, and fabric softener is crossed out.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Wash microfibre cloths on their own, on a cool or warm cycle</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Do not use fabric softener</text>
+  <!-- washing machine -->
+  <rect x="160" y="90" width="260" height="290" fill="#f3f4f6" stroke="#444" stroke-width="8" rx="8"/>
+  <rect x="180" y="110" width="220" height="30" fill="#d1d5db" stroke="#666" stroke-width="2"/>
+  <!-- door -->
+  <circle cx="290" cy="270" r="80" fill="#dbeafe" stroke="#444" stroke-width="8"/>
+  <!-- cloths inside the drum -->
+  <rect x="250" y="235" width="35" height="28" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2" transform="rotate(-10 267 249)"/>
+  <rect x="290" y="260" width="34" height="26" fill="#fbbf24" stroke="#9a4f00" stroke-width="2" transform="rotate(12 307 273)"/>
+  <rect x="265" y="290" width="35" height="26" fill="#34d399" stroke="#065f46" stroke-width="2" transform="rotate(-4 282 303)"/>
+  <!-- detergent bottle -->
+  <rect x="470" y="200" width="50" height="90" rx="8" fill="#0f6b6b"/>
+  <rect x="480" y="180" width="30" height="22" fill="#444"/>
+  <text x="495" y="314" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b">Mild</text>
+  <!-- softener bottle crossed out -->
+  <rect x="75" y="200" width="50" height="90" rx="8" fill="#e5e7eb" stroke="#666" stroke-width="2"/>
+  <rect x="85" y="180" width="30" height="22" fill="#666"/>
+  <line x1="60" y1="190" x2="140" y2="310" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+  <line x1="140" y1="190" x2="60" y2="310" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+  <text x="100" y="330" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#dc2626">No softener</text>
+</svg>

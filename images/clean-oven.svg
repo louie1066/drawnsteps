@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="oven-title oven-desc">
+  <title id="oven-title">Oven interior with bicarbonate paste on the greasy side walls</title>
+  <desc id="oven-desc">Front view inside an oven. The paste covers the side walls and back, and the heating elements at the top and bottom are left clear.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Spread paste on the greasy walls</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Keep the paste off the heating elements</text>
+  <!-- oven cavity -->
+  <rect x="140" y="90" width="360" height="290" fill="#f3f4f6" stroke="#444" stroke-width="10"/>
+  <!-- paste on side walls and back -->
+  <rect x="150" y="100" width="20" height="270" fill="#e0f2f1" stroke="#0f6b6b" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="470" y="100" width="20" height="270" fill="#e0f2f1" stroke="#0f6b6b" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="170" y="100" width="300" height="30" fill="#e0f2f1" stroke="#0f6b6b" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- heating elements (keep clear) -->
+  <path d="M190 110 Q220 130 250 110 T310 110 T370 110 T430 110" fill="none" stroke="#dc2626" stroke-width="5"/>
+  <path d="M190 360 Q220 340 250 360 T310 360 T370 360 T430 360" fill="none" stroke="#dc2626" stroke-width="5"/>
+  <!-- rack -->
+  <line x1="170" y1="240" x2="470" y2="240" stroke="#9ca3af" stroke-width="6"/>
+  <!-- labels for zones -->
+  <text x="520" y="160" font-family="sans-serif" font-size="16" fill="#0f6b6b">Paste here</text>
+  <text x="520" y="200" font-family="sans-serif" font-size="16" fill="#dc2626">Keep clear</text>
+</svg>

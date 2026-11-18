@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="grout-title grout-desc">
+  <title id="grout-title">Brush scrubbing a grout line between tiles</title>
+  <desc id="grout-desc">Several square tiles with grout lines between them. A stiff brush scrubs along one grout line, which has a paste on it.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Apply cleaner along the grout lines</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Scrub, then rinse and wipe the tiles dry</text>
+  <!-- tiles -->
+  <rect x="100" y="100" width="180" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <rect x="300" y="100" width="180" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <rect x="500" y="100" width="40" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <rect x="100" y="250" width="180" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <rect x="300" y="250" width="180" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <rect x="500" y="250" width="40" height="130" fill="#e0e7ff" stroke="#999" stroke-width="2"/>
+  <!-- grout lines (cleaned line highlighted) -->
+  <rect x="280" y="100" width="20" height="280" fill="#d6d3d1"/>
+  <rect x="480" y="100" width="20" height="280" fill="#d6d3d1"/>
+  <rect x="100" y="230" width="440" height="20" fill="#d6d3d1"/>
+  <rect x="280" y="230" width="20" height="20" fill="#d6d3d1"/>
+  <!-- paste on the highlighted grout line -->
+  <rect x="100" y="230" width="180" height="20" fill="#e0f2f1" stroke="#0f6b6b" stroke-width="2" stroke-dasharray="6 4"/>
+  <!-- brush -->
+  <rect x="150" y="300" width="110" height="34" rx="6" fill="#9a4f00"/>
+  <rect x="160" y="278" width="90" height="22" fill="#f5deb3" stroke="#666" stroke-width="2"/>
+  <!-- scrub arrows -->
+  <path d="M120 318 L240 318" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 324 L120 318 L130 312" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="520" y="222" font-family="sans-serif" font-size="16" fill="#0f6b6b">Paste</text>
+</svg>
