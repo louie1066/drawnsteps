@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="scratch-title scratch-desc">
+  <title id="scratch-title">Wax crayon filling a small scratch in wood</title>
+  <desc id="scratch-desc">Top view of a wooden surface with a short diagonal scratch. A wax crayon in a matching colour is held at the end of the scratch to fill it.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Fill the scratch with a matching crayon, then buff</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Test the colour on a hidden spot first</text>
+  <!-- wood surface -->
+  <rect x="100" y="100" width="440" height="250" fill="#d8b98a" stroke="#8b5a2b" stroke-width="5"/>
+  <path d="M120 140 Q250 132 380 140 T520 138" fill="none" stroke="#8b5a2b" stroke-width="2" opacity="0.5"/>
+  <path d="M120 320 Q250 312 380 320 T520 318" fill="none" stroke="#8b5a2b" stroke-width="2" opacity="0.5"/>
+  <!-- scratch -->
+  <line x1="260" y1="300" x2="400" y2="220" stroke="#5b2f00" stroke-width="4" stroke-linecap="round"/>
+  <text x="260" y="332" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#5b2f00">Scratch</text>
+  <!-- crayon -->
+  <line x1="470" y1="172" x2="408" y2="214" stroke="#8b5a2b" stroke-width="16" stroke-linecap="butt"/>
+  <path d="M408 214 L398 221 L402 209 Z" fill="#5b2f00"/>
+  <text x="440" y="158" text-anchor="end" font-family="sans-serif" font-size="16" fill="#5b2f00">Matching crayon</text>
+</svg>

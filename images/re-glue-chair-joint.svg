@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="joint-title joint-desc">
+  <title id="joint-title">Chair joint glued and held together with a clamp</title>
+  <desc id="joint-desc">On the left, a chair leg with a socket and a rail with a peg end, taken apart, with glue on the peg. On the right, the rail fitted into the leg and a clamp pressing the joint together.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Glue both faces, then fit the joint together</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Clamp firmly and leave until the glue is fully dry</text>
+  <!-- left: joint taken apart -->
+  <rect x="50" y="150" width="40" height="190" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="68" y="228" width="22" height="30" fill="#5b2f00"/>
+  <rect x="170" y="225" width="110" height="36" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="135" y="233" width="35" height="20" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <ellipse cx="148" cy="243" rx="10" ry="8" fill="#fbbf24" stroke="#9a4f00" stroke-width="2"/>
+  <text x="140" y="210" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#9a4f00">Glue</text>
+  <!-- right: joint assembled and clamped -->
+  <rect x="380" y="150" width="40" height="190" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="420" y="225" width="110" height="36" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="352" y="285" width="14" height="40" fill="#374151"/>
+  <rect x="536" y="285" width="14" height="40" fill="#374151"/>
+  <line x1="366" y1="305" x2="536" y2="305" stroke="#374151" stroke-width="6"/>
+  <line x1="550" y1="305" x2="578" y2="305" stroke="#374151" stroke-width="6"/>
+  <line x1="578" y1="294" x2="578" y2="316" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
+  <text x="460" y="345" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Clamp</text>
+</svg>

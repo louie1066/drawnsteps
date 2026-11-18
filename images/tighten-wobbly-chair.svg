@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="wobbly-title wobbly-desc">
+  <title id="wobbly-title">Chair with its joints marked for tightening</title>
+  <desc id="wobbly-desc">Side view of a chair standing on a flat floor. Amber circles mark the joints between the legs, seat and back rail that need to be checked and tightened.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Tighten every joint, screw and bolt</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Stand it on a flat floor to check it no longer rocks</text>
+  <!-- floor -->
+  <line x1="120" y1="362" x2="520" y2="362" stroke="#9ca3af" stroke-width="6"/>
+  <!-- chair -->
+  <g fill="#d8b98a" stroke="#8b5a2b" stroke-width="3">
+    <rect x="200" y="225" width="220" height="20"/>
+    <rect x="200" y="245" width="16" height="115"/>
+    <rect x="404" y="245" width="16" height="115"/>
+    <rect x="200" y="105" width="16" height="120"/>
+    <rect x="190" y="100" width="70" height="18"/>
+    <rect x="216" y="295" width="188" height="14"/>
+  </g>
+  <!-- joint markers -->
+  <g fill="#fbbf24" stroke="#9a4f00" stroke-width="3">
+    <circle cx="208" cy="235" r="9"/>
+    <circle cx="412" cy="235" r="9"/>
+    <circle cx="208" cy="302" r="9"/>
+    <circle cx="412" cy="302" r="9"/>
+  </g>
+  <text x="436" y="240" font-family="sans-serif" font-size="16" fill="#9a4f00">Joint</text>
+  <text x="436" y="307" font-family="sans-serif" font-size="16" fill="#9a4f00">Joint</text>
+</svg>
