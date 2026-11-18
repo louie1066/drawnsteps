@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent
 CSV_FILE = ROOT / "guides.csv"
 LAYOUT_FILE = ROOT / "templates" / "layout.html"
 OUT_DIR = ROOT / "build"
-SITE_URL = "https://fixwise-guides.netlify.app/"  # replace with your real domain
+SITE_URL = "https://fixwise-guides.netlify.app"  # replace with your real domain
 
 PAGE_SIZE = 24                      # guides per category page
 LATEST_COUNT = 6                    # guides shown on the home page
