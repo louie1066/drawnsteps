@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="cleanbike-title cleanbike-desc">
+  <title id="cleanbike-title">Bike with the chain and gears area marked for degreasing</title>
+  <desc id="cleanbike-desc">Side view of a bike. A dashed box around the chain and rear gears marks where to use degreaser. Water drops fall on the frame.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Wash the frame, then clean the chain and gears</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Dry everything, then lubricate the chain</text>
+  <!-- wheels -->
+  <circle cx="170" cy="270" r="80" fill="none" stroke="#333" stroke-width="8"/>
+  <circle cx="170" cy="270" r="66" fill="none" stroke="#9ca3af" stroke-width="3"/>
+  <circle cx="470" cy="270" r="80" fill="none" stroke="#333" stroke-width="8"/>
+  <circle cx="470" cy="270" r="66" fill="none" stroke="#9ca3af" stroke-width="3"/>
+  <!-- frame -->
+  <g fill="none" stroke="#0f6b6b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="170" y1="270" x2="310" y2="270"/>
+    <line x1="170" y1="270" x2="290" y2="170"/>
+    <line x1="290" y1="170" x2="310" y2="270"/>
+    <line x1="290" y1="170" x2="420" y2="165"/>
+    <line x1="310" y1="270" x2="430" y2="195"/>
+    <line x1="420" y1="165" x2="430" y2="195"/>
+    <line x1="430" y1="195" x2="470" y2="270"/>
+    <line x1="420" y1="165" x2="410" y2="140"/>
+    <line x1="410" y1="140" x2="450" y2="140"/>
+  </g>
+  <line x1="268" y1="158" x2="312" y2="158" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+  <!-- chain and gears area -->
+  <rect x="135" y="238" width="200" height="72" rx="6" fill="none" stroke="#9a4f00" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="235" y="385" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#9a4f00">Degreaser here</text>
+  <!-- water drops on the frame -->
+  <path d="M345 105 Q337 120 345 126 Q353 120 345 105 Z" fill="#60a5fa"/>
+  <path d="M375 90 Q367 105 375 111 Q383 105 375 90 Z" fill="#60a5fa"/>
+  <path d="M225 115 Q217 130 225 136 Q233 130 225 115 Z" fill="#60a5fa"/>
+</svg>
