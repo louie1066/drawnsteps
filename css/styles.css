@@ -8,7 +8,7 @@
   --bg: #0f172a;
   /* Header and footer bars: close to the body colour, with a subtle green-to-navy gradient.
      The gradient runs left to right so the brand row and category row join without a seam. */
-  --chrome: linear-gradient(90deg, #10261f 0%, #0f1f27 55%, #0f1b2b 100%);
+  --chrome: linear-gradient(90deg, #17493a 0%, #12313a 50%, #0f1b2b 100%);
   --surface: #1e293b;
   --border: #334155;
   --accent-cyan: #5eead4;
