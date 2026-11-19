@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="fix-squeaky-drawer-runner-step6-t fix-squeaky-drawer-runner-step6-d">
+  <title id="fix-squeaky-drawer-runner-step6-t">Candle rubbed along a wooden drawer runner</title>
+  <desc id="fix-squeaky-drawer-runner-step6-d">A wooden drawer runner with a candle rubbed along its length and an arrow showing the direction.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Wax a wooden runner</text>
+  <rect x="80" y="130" width="360" height="26" rx="6" fill="#d6b98c" stroke="#7c5a2b" stroke-width="3"/><path d="M88 146 Q260.0 140 432 146" fill="none" stroke="#b8935f" stroke-width="2"/><rect x="180" y="100" width="40" height="90" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="3"/><path d="M200 92 l6 -10 l6 10" fill="#f59e0b" stroke="#92400e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="150" y1="225" x2="440" y2="225" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/><text x="260" y="260" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Rub the candle along the runner and back</text>
+</svg>

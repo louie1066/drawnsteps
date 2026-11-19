@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="clean-mattress-step2-t clean-mattress-step2-d">
+  <title id="clean-mattress-step2-t">Vacuum upholstery tool moving along rows over a mattress</title>
+  <desc id="clean-mattress-step2-d">A mattress with a vacuum upholstery tool above it and teal lines showing it moving along parallel rows.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Vacuum the whole mattress</text>
+  <rect x="60" y="170" width="400" height="50" rx="8" fill="#e0e7ff" stroke="#374151" stroke-width="4"/><rect x="60" y="220" width="400" height="14" rx="4" fill="#c7d2fe" stroke="#374151" stroke-width="3"/><rect x="250" y="60" width="60" height="40" rx="8" fill="#9ca3af" stroke="#374151" stroke-width="3"/><path d="M280 100 V140" fill="none" stroke="#374151" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="235" y="140" width="90" height="18" rx="4" fill="#0f6b6b" stroke="#374151" stroke-width="3"/><path d="M130 188 h260" fill="none" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 205 h260" fill="none" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="260" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Vacuum in slow rows, then the seams and sides</text>
+</svg>

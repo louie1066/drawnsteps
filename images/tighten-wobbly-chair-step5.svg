@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="tighten-wobbly-chair-step5-t tighten-wobbly-chair-step5-d">
+  <title id="tighten-wobbly-chair-step5-t">Chair with one leg shorter than the other</title>
+  <desc id="tighten-wobbly-chair-step5-d">Front view of a chair standing on a floor line. The left leg reaches the floor but the right leg stops short, leaving a small gap under it, which is what makes the chair rock.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Check every leg touches the floor and is the same length</text>
+  <line x1="60" y1="265" x2="460" y2="265" stroke="#666" stroke-width="4"/>
+  <rect x="158" y="62" width="14" height="106" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="348" y="62" width="14" height="106" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="158" y="72" width="204" height="12" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="150" y="150" width="220" height="18" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="158" y="168" width="14" height="97" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="348" y="168" width="14" height="83" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <line x1="380" y1="251" x2="380" y2="265" stroke="#dc2626" stroke-width="3"/>
+  <line x1="374" y1="251" x2="386" y2="251" stroke="#dc2626" stroke-width="3"/>
+  <line x1="374" y1="265" x2="386" y2="265" stroke="#dc2626" stroke-width="3"/>
+  <text x="394" y="238" font-family="sans-serif" font-size="14" fill="#333">Gap: this leg</text>
+  <text x="394" y="256" font-family="sans-serif" font-size="14" fill="#333">is too short</text>
+</svg>

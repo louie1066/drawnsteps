@@ -28,7 +28,7 @@ LAYOUT_FILE = ROOT / "templates" / "layout.html"
 OUT_DIR = ROOT / "build"
 SITE_URL = "https://fixwise-guides.netlify.app"  # replace with your real domain
 
-PAGE_SIZE = 24                      # guides per category page
+PAGE_SIZE = 12                      # guides per category page
 LATEST_COUNT = 6                    # guides shown on the home page
 SAFETY_CATEGORIES = set()  # add a category key here if its guides need a safety warning and a recorded check
 
@@ -39,7 +39,9 @@ CATEGORIES = {
     "kitchen": ("Kitchen", "Small fixes and upkeep for the kitchen"),
     "cleaning": ("Cleaning", "Cleaning methods for the home, tools and surfaces"),
     "bikes": ("Bikes", "Basic bicycle care, adjustments and repairs"),
-    "phones-and-computers": ("Phones and Computers", "Setting up and looking after phones, laptops and computers"),
+    "phones": ("Phones", "Settings, storage, battery and everyday jobs on your phone"),
+    "computers": ("Computers", "Windows and Mac tips for laptops and desktop computers"),
+    "online-safety": ("Online Safety", "Passwords, sign-in security, scams and safe updates"),
     "furniture": ("Furniture", "Assembly, repair and care for furniture"),
 }
 
@@ -197,11 +199,11 @@ def card(guide, root):
     """One guide card. root is the path back to the site root."""
     category_name = CATEGORIES[guide["category"]][0]
     return (
-        '<article class="card guide-card">'
+        f'<a class="card card-link guide-card" href="{root}guides/{esc(guide["id"])}.html">'
         f'<p class="card-label">{esc(category_name)}</p>'
-        f'<h3 class="card-title"><a href="{root}guides/{esc(guide["id"])}.html">{esc(guide["title"])}</a></h3>'
+        f'<h3 class="card-title">{esc(guide["title"])}</h3>'
         f'<p class="card-text">{esc(guide["summary"])}</p>'
-        "</article>"
+        "</a>"
     )
 
 
@@ -272,12 +274,27 @@ def pager_html(number, total):
     def url(n):
         return "index.html" if n == 1 else f"page-{n}.html"
 
+    # Page numbers to show: all of them when there are few, otherwise the first,
+    # the last and the pages next to the current one, with "..." for the gaps.
+    if total <= 7:
+        shown = list(range(1, total + 1))
+    else:
+        shown = sorted({1, total, number - 1, number, number + 1} & set(range(1, total + 1)))
+
     links = []
     if number > 1:
-        links.append(f'<a class="nav-chip" href="{url(number - 1)}">Previous</a>')
-    links.append(f'<span class="nav-chip" aria-current="page">Page {number} of {total}</span>')
+        links.append(f'<a class="nav-chip" href="{url(number - 1)}" aria-label="Previous page">Previous</a>')
+    previous = 0
+    for n in shown:
+        if n - previous > 1:
+            links.append('<span class="pager-gap" aria-hidden="true">...</span>')
+        if n == number:
+            links.append(f'<span class="nav-chip" aria-current="page" aria-label="Page {n}, current page">{n}</span>')
+        else:
+            links.append(f'<a class="nav-chip" href="{url(n)}" aria-label="Page {n}">{n}</a>')
+        previous = n
     if number < total:
-        links.append(f'<a class="nav-chip" href="{url(number + 1)}">Next</a>')
+        links.append(f'<a class="nav-chip" href="{url(number + 1)}" aria-label="Next page">Next</a>')
     return f'<nav class="pager" aria-label="Pages">{"".join(links)}</nav>'
 
 

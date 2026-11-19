@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="find-lost-file-windows-step2-t find-lost-file-windows-step2-d">
+  <title id="find-lost-file-windows-step2-t">Windows key and E pressed together to open File Explorer</title>
+  <desc id="find-lost-file-windows-step2-d">The Windows key and the E key joined by a plus sign, the shortcut that opens File Explorer.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Open File Explorer</text>
+  <rect x="120" y="100" width="170" height="48" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="3"/><text x="205.0" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333" font-weight="bold">Windows</text><text x="308" y="132" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#333">+</text><rect x="326" y="100" width="70" height="48" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="3"/><text x="361.0" y="131" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333" font-weight="bold">E</text><text x="260" y="200" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Opens File Explorer</text>
+</svg>
