@@ -210,6 +210,12 @@ main li a:hover {
   flex: none;
 }
 
+/* Two logo files: dark-on-light and light-on-dark. Show the one that matches the theme. */
+html[data-theme="light"] .logo-dark,
+html:not([data-theme="light"]) .logo-light {
+  display: none;
+}
+
 .brand-name {
   font-family: "Courier New", Courier, monospace;
   font-size: 1.4rem;
@@ -1406,6 +1412,16 @@ html.js .print-btn {
 
   html.js .header-tools {
     gap: 6px;
+  }
+}
+
+@media (max-width: 429.98px) {
+  /* "Drawnsteps" is a long name. On phones it shrinks with the screen so it never runs under the
+     theme, search and menu buttons: the width needed is about 6.5 x the font size at this letter spacing. */
+  .brand-name,
+  html.js .brand-name {
+    font-size: clamp(12px, calc((100vw - 262px) / 6.6), 22.4px);
+    letter-spacing: 0.05em;
   }
 }
 

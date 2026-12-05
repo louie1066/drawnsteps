@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fixwise-guides.netlify.app/sitemap.xml
+Sitemap: https://drawnsteps.com/sitemap.xml

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Drawnsteps logo: a pen nib drawing a staircase">
+  <title>Drawnsteps logo: a pen nib drawing a staircase</title>
+  <!-- stairs -->
+  <path d="M16 184 H60 V154 H104 V124 H148 V94 H184" fill="none" stroke="#5eaaf0"
+        stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- gold top step -->
+  <path d="M148 124 V94 H184" fill="none" stroke="#ffc83d"
+        stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- pen, tip just above the middle tread -->
+  <g transform="translate(56 146) rotate(26) scale(.92)" fill="none" stroke="#c3d0db"
+     stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- nib outline -->
+    <path d="M0 0 Q-10 -22 -25 -50 Q-28 -66 -14 -80 L14 -80 Q28 -66 25 -50 Q10 -22 0 0 Z"/>
+    <!-- breather hole and slit -->
+    <circle cx="0" cy="-46" r="8"/>
+    <path d="M0 -38 L0 -8"/>
+    <!-- collar band -->
+    <rect x="-15" y="-100" width="30" height="20" rx="2"/>
+    <!-- barrel lines -->
+    <path d="M-12 -100 L-22 -126 M12 -100 L22 -126"/>
+  </g>
+</svg>
