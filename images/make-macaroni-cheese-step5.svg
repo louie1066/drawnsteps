@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 2 380 286" role="img" aria-labelledby="make-macaroni-cheese-s5-t make-macaroni-cheese-s5-d">
+  <title id="make-macaroni-cheese-s5-t">Draw a line: if it stays, the sauce is ready</title>
+  <desc id="make-macaroni-cheese-s5-d">A wooden spoon coated in cream-coloured sauce. A finger line has been drawn across the coating and the line stays clear.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Draw a line: if it stays, the sauce is ready</text>
+  <g transform="translate(90 42) scale(1.7)"><path d="M26 100 L120 60" fill="none" stroke="#b08a4c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="52" rx="38" ry="26" fill="#d9c08a" stroke="#8a6a2b" stroke-width="3" transform="rotate(-20 146 52)"/><ellipse cx="146" cy="52" rx="32" ry="20" fill="#f6e9c0" transform="rotate(-20 146 52)"/><path d="M128 52 q18 -4 36 0" fill="none" stroke="#d9c08a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="12" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Draw a line with your finger</text><text x="100" y="134" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">The line stays clear = ready</text></g>
+</svg>

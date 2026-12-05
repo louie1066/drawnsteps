@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 2 393 296" role="img" aria-labelledby="make-easy-guacamole-s1-t make-easy-guacamole-s1-d">
+  <title id="make-easy-guacamole-s1-t">Cut round the stone, then twist apart</title>
+  <desc id="make-easy-guacamole-s1-d">An avocado sitting on a board seen from the front. A dashed red line goes all the way around the middle, round the stone, to show where to cut. A note says to twist the halves apart.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Cut round the stone, then twist apart</text>
+  <g transform="translate(90 42) scale(1.7)"><ellipse cx="100" cy="82" rx="32" ry="44" fill="#6f9a3a" stroke="#3f6b1c" stroke-width="3"/><ellipse cx="100" cy="84" rx="26" ry="38" fill="#c9dd8a"/><circle cx="100" cy="92" r="12" fill="#8a5a2b" stroke="#5b3a17" stroke-width="2"/><path d="M70 82 q30 -8 60 0" fill="none" stroke="#b3261e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/><text x="100" y="22" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Cut around the stone</text><text x="100" y="140" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333">then twist the halves apart</text></g>
+</svg>

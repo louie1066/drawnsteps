@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="77 4 386 262" role="img" aria-labelledby="boil-an-egg-step9-t boil-an-egg-step9-d">
+  <title id="boil-an-egg-step9-t">Peeling a boiled egg under a running tap</title>
+  <desc id="boil-an-egg-step9-d">A boiled egg with a cracked shell under a running tap. Part of the shell is peeled from the wide end of the egg, which is marked with a circle and an arrow, because that is where the air pocket is.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Crack all over and peel under cold water</text>
+  <path d="M100 50 L200 50 Q225 50 225 75 L225 85" fill="none" stroke="#777" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="213" y="83" width="24" height="16" rx="4" fill="#777"/>
+  <path d="M219 104 L219 130 M225 104 L225 134 M231 104 L231 128" stroke="#6ab4de" stroke-width="5" stroke-linecap="round"/>
+  <path d="M225 140 Q180 140 180 195 Q180 245 225 250 Q270 245 270 195 Q270 140 225 140 Z" fill="#f3e7d3" stroke="#a88a58" stroke-width="4"/>
+  <path d="M200 165 L218 180 L206 195 L224 210 M240 160 L232 182 L252 196" fill="none" stroke="#a88a58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205 210 Q225 236 250 214 Q248 245 225 248 Q202 244 205 210 Z" fill="#ffffff" stroke="#d6d0c0" stroke-width="2"/>
+  <circle cx="225" cy="238" r="6" fill="none" stroke="#9a4f00" stroke-width="3"/>
+  <line x1="330" y1="238" x2="256" y2="240" stroke="#9a4f00" stroke-width="5" stroke-linecap="round"/>
+  <path d="M266.4 234.0 L256 240 L266.7 245.5" fill="none" stroke="#9a4f00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="300" y="200" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Start at the wide end,</text>
+  <text x="300" y="218" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">where the air pocket is</text>
+</svg>

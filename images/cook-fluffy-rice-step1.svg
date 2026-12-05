@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 6 440 276" role="img" aria-labelledby="cook-fluffy-rice-step1-t cook-fluffy-rice-step1-d">
+  <title id="cook-fluffy-rice-step1-t">Rice and water amounts</title>
+  <desc id="cook-fluffy-rice-step1-d">Two bars. A short bar labelled 1 rice and a longer bar one and a half times as long labelled 1 and a half water, each block being one cup, to show the rice to water ratio.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Measure rice and water with the same cup</text>
+  <rect x="60" y="85" width="120" height="50" rx="6" fill="#f3ecd8" stroke="#8a7a50" stroke-width="3"/>
+  <text x="120" y="117" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333" font-weight="bold">1 rice</text>
+  <rect x="60" y="165" width="180" height="50" rx="6" fill="#bfe3f5" stroke="#3b7ea1" stroke-width="3"/>
+  <line x1="120" y1="165" x2="120" y2="215" stroke="#3b7ea1" stroke-width="2" stroke-dasharray="5 4"/><line x1="180" y1="165" x2="180" y2="215" stroke="#3b7ea1" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="150" y="197" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333" font-weight="bold">1 1/2 water</text>
+  <text x="400" y="115" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">1 cup of rice</text>
+  <text x="400" y="195" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">1 1/2 cups of water</text>
+  <text x="260" y="265" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Each block is one cup</text>
+</svg>

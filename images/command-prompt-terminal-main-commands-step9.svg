@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 480" role="img" aria-labelledby="command-prompt-terminal-main-commands-step9-t command-prompt-terminal-main-commands-step9-d">
+  <title id="command-prompt-terminal-main-commands-step9-t">Going back up one folder with cd ..</title>
+  <desc id="command-prompt-terminal-main-commands-step9-d">Three folders stacked: Sam (home) at the top, Documents below it and Practice at the bottom, marked as the folder you are in. Each arrow labelled cd two dots goes up one folder. A separate box shows how to jump straight home: cd %userprofile% on Windows, or just cd on its own on a Mac.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="460" height="480" fill="#ffffff"/>
+  <text x="230.0" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333333" font-weight="bold">Going back up</text>
+  <rect x="12" y="52" width="190" height="46" rx="8" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+  <rect x="24" y="64" width="10.92" height="14" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/><rect x="24" y="72" width="26" height="16" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+  <text x="62" y="82" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333333">Sam (home)</text>
+  <rect x="12" y="168" width="190" height="46" rx="8" fill="#fff" stroke="#6b7280" stroke-width="2.5"/>
+  <rect x="24" y="180" width="10.92" height="14" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/><rect x="24" y="188" width="26" height="16" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+  <text x="62" y="198" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333333">Documents</text>
+  <rect x="12" y="284" width="190" height="46" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+  <rect x="24" y="296" width="10.92" height="14" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/><rect x="24" y="304" width="26" height="16" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+  <text x="62" y="314" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333333" font-weight="bold">Practice</text>
+  <text x="216" y="312" text-anchor="start" font-family="sans-serif" font-size="15" fill="#b45309" font-weight="bold">you are here</text>
+  <line x1="107" y1="278" x2="107" y2="224" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="124" y="236" width="82" height="28" rx="5" fill="#1f2937"/>
+  <text x="134" y="256" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="48.0" lengthAdjust="spacing">cd ..</text>
+  <text x="216" y="256" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333333">up one folder</text>
+  <line x1="107" y1="162" x2="107" y2="108" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="124" y="120" width="82" height="28" rx="5" fill="#1f2937"/>
+  <text x="134" y="140" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="48.0" lengthAdjust="spacing">cd ..</text>
+  <text x="216" y="140" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333333">up one folder</text>
+  <rect x="8" y="352" width="444" height="120" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <text x="230" y="378" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">Or jump straight back to your home folder</text>
+  <rect x="20" y="392" width="92" height="26" rx="13" fill="#1d4ed8"/><text x="66.0" y="410.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Windows</text>
+  <rect x="122" y="390" width="169.6" height="30" rx="5" fill="#1f2937"/>
+  <text x="130" y="411" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="153.6" lengthAdjust="spacing">cd %userprofile%</text>
+  <rect x="20" y="432" width="52" height="26" rx="13" fill="#374151"/><text x="46.0" y="450.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Mac</text>
+  <rect x="122" y="430" width="35.2" height="30" rx="5" fill="#1f2937"/>
+  <text x="130" y="451" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="19.2" lengthAdjust="spacing">cd</text>
+  <text x="169.2" y="451" text-anchor="start" font-family="sans-serif" font-size="14" fill="#4b5563">(on its own)</text>
+</svg>

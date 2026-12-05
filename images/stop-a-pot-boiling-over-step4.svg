@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="89 6 431 245" role="img" aria-labelledby="stop-a-pot-boiling-over-step4-t stop-a-pot-boiling-over-step4-d">
+  <title id="stop-a-pot-boiling-over-step4-t">Pot with the lid set slightly open and steam rising</title>
+  <desc id="stop-a-pot-boiling-over-step4-d">A pot with its lid tilted slightly open so steam escapes, with small steam curls and a spoon for stirring.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Lid slightly open</text>
+  <rect x="124" y="125" width="132" height="110" rx="8" fill="#cbd5e1" stroke="#374151" stroke-width="3"/><rect x="127" y="158" width="126" height="74" rx="6" fill="#bae6fd"/><rect x="104.2" y="140.4" width="19.8" height="11" rx="3" fill="#374151" stroke="#374151" stroke-width="2"/><rect x="256" y="140.4" width="19.8" height="11" rx="3" fill="#374151" stroke="#374151" stroke-width="2"/>
+  <path d="M120 124 L270 110 L270 124 L120 138 Z" fill="#9ca3af" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160 98 q10 -14 0 -28 q-10 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 98 q10 -14 0 -28 q-10 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 98 q10 -14 0 -28 q-10 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="314.785" y="94" width="190.43" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="410" y="111" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Gap for steam to escape</text>
+  <text x="410" y="160" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Stir now and then</text>
+  <text x="410" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#333333">Stay in the kitchen</text>
+</svg>

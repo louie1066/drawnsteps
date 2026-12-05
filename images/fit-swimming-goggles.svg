@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 284" role="img" aria-labelledby="fit-swimming-goggles-t fit-swimming-goggles-d">
+  <title id="fit-swimming-goggles-t">The parts of swimming goggles</title>
+  <desc id="fit-swimming-goggles-d">Front view of a pair of swimming goggles with two lenses, a soft dark rim around each lens, a nose bridge joining them in the middle and a strap going out from each side. Labels say strap holds them on, lens, soft rim (gasket) makes the seal, and nose bridge.</desc>
+  <rect width="520" height="284" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Parts of a pair of swimming goggles</text>
+  <line x1="140.0" y1="150" x2="70.0" y2="144.0" stroke="#475569" stroke-width="8.0" stroke-linecap="round"/>
+  <line x1="380.0" y1="150" x2="450.0" y2="144.0" stroke="#475569" stroke-width="8.0" stroke-linecap="round"/>
+  <rect x="246.0" y="145.0" width="28.0" height="10.0" rx="4" fill="#fcd34d" stroke="#92400e" stroke-width="2"/>
+  <ellipse cx="194.0" cy="150" rx="54.0" ry="40.0" fill="#bae6fd" stroke="#1e293b" stroke-width="6.0"/>
+  <ellipse cx="206.0" cy="140.0" rx="16.0" ry="8.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+  <ellipse cx="326.0" cy="150" rx="54.0" ry="40.0" fill="#bae6fd" stroke="#1e293b" stroke-width="6.0"/>
+  <ellipse cx="314.0" cy="140.0" rx="16.0" ry="8.0" fill="#ffffff" stroke="none" stroke-width="0"/>
+  <text x="90" y="66" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Strap: holds them on</text>
+  <line x1="100" y1="74" x2="118" y2="147" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="118" cy="147" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="430" y="66" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Lens</text>
+  <line x1="430" y1="74" x2="330" y2="136" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="330" cy="136" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="430" y="250" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Soft rim (gasket):</text>
+  <text x="430" y="266" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">makes the seal</text>
+  <line x1="420" y1="236" x2="304" y2="178" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="304" cy="178" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="236" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Nose bridge</text>
+  <line x1="260" y1="222" x2="260" y2="156" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="260" cy="156" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

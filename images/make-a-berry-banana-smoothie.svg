@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="make-a-berry-banana-smoothie-t make-a-berry-banana-smoothie-d">
+  <title id="make-a-berry-banana-smoothie-t">A smoothie in three steps</title>
+  <desc id="make-a-berry-banana-smoothie-d">Three panels. 1: a blender jug with a little milk and yoghurt. 2: the jug with berries and banana added and the lid on. 3: the jug full of smooth pink smoothie.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="38" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333333" font-weight="bold">A smoothie in three steps</text>
+  <rect x="10" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="32" cy="88" r="14" fill="#0f6b6b"/><text x="32" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">1</text>
+  <g transform="translate(10 118) scale(0.95)"><rect x="58" y="118" width="64" height="18" rx="4" fill="#6b7280" stroke="#374151" stroke-width="2"/><path d="M62 118 L118 118 L128 24 L52 24 Z" fill="#dbeafe" stroke="#4b5563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="63" y="88" width="54" height="26" rx="3" fill="#f7f4ea"/></g>
+  <text x="105" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Liquid first</text>
+  <text x="105" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">milk and yoghurt</text>
+  <rect x="225" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="247" cy="88" r="14" fill="#0f6b6b"/><text x="247" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">2</text>
+  <g transform="translate(225 118) scale(0.95)"><rect x="58" y="118" width="64" height="18" rx="4" fill="#6b7280" stroke="#374151" stroke-width="2"/><path d="M62 118 L118 118 L128 24 L52 24 Z" fill="#dbeafe" stroke="#4b5563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="63" y="92" width="54" height="22" rx="3" fill="#f7f4ea"/><rect x="63" y="66" width="54" height="26" rx="3" fill="#d98cb3"/><rect x="63" y="48" width="54" height="18" rx="3" fill="#f6e7a4"/><rect x="48" y="14" width="84" height="10" rx="3" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/><rect x="82" y="8" width="16" height="8" rx="2" fill="#6b7280"/></g>
+  <text x="320" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Fruit, then lid</text>
+  <text x="320" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">below the MAX line</text>
+  <rect x="440" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="462" cy="88" r="14" fill="#0f6b6b"/><text x="462" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">3</text>
+  <g transform="translate(440 118) scale(0.95)"><rect x="58" y="118" width="64" height="18" rx="4" fill="#6b7280" stroke="#374151" stroke-width="2"/><path d="M62 118 L118 118 L128 24 L52 24 Z" fill="#dbeafe" stroke="#4b5563" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="63" y="48" width="54" height="66" rx="3" fill="#e9b6cf"/><rect x="48" y="14" width="84" height="10" rx="3" fill="#9ca3af" stroke="#4b5563" stroke-width="2"/><rect x="82" y="8" width="16" height="8" rx="2" fill="#6b7280"/></g>
+  <text x="535" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Blend until smooth</text>
+  <text x="535" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">30 to 60 seconds</text>
+  <text x="320" y="392" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Makes 2 small glasses. About 5 minutes.</text>
+</svg>

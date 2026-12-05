@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 2 501 274" role="img" aria-labelledby="restore-earlier-version-google-docs-step3-t restore-earlier-version-google-docs-step3-d">
+  <title id="restore-earlier-version-google-docs-step3-t">The version history panel</title>
+  <desc id="restore-earlier-version-google-docs-step3-d">A document on the left and a Version history panel on the right listing three versions with dates and the person who edited: Today 10:12 by Lee, Yesterday 4:30 by Sam highlighted, and Mon 9:00 by Sam. Each has a coloured dot for the editor.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Pick a version from the list</text>
+  <rect x="25" y="45" width="245" height="215" rx="4" fill="#ffffff" stroke="#8a959c" stroke-width="3"/>
+  <text x="39" y="71" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Class report</text>
+  <rect x="39" y="87" width="217" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="114" width="217" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="140" width="130" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="166" width="217" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="193" width="217" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="220" width="130" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="290" y="45" width="205" height="215" rx="6" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <text x="305" y="72" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Version history</text>
+  <circle cx="314" cy="103" r="7" fill="#c0651a"/>
+  <text x="330" y="100" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Today 10:12</text>
+  <text x="330" y="118" text-anchor="start" font-family="sans-serif" font-size="13" fill="#8a959c">Lee</text>
+  <rect x="296" y="132" width="193" height="46" rx="5" fill="#e6f1f5"/>
+  <circle cx="314" cy="155" r="7" fill="#3b6ea5"/>
+  <text x="330" y="152" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Yesterday 4:30</text>
+  <text x="330" y="170" text-anchor="start" font-family="sans-serif" font-size="13" fill="#8a959c">Sam</text>
+  <circle cx="314" cy="207" r="7" fill="#3b6ea5"/>
+  <text x="330" y="204" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Mon 9:00</text>
+  <text x="330" y="222" text-anchor="start" font-family="sans-serif" font-size="13" fill="#8a959c">Sam</text>
+</svg>

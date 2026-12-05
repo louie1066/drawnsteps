@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 0 446 290" role="img" aria-labelledby="check-car-coolant-level-t check-car-coolant-level-d">
+  <title id="check-car-coolant-level-t">Checking the coolant level on a cold engine</title>
+  <desc id="check-car-coolant-level-d">On the left, a see-through coolant tank with pink coolant and a MAX line near the top and a MIN line near the bottom, with the liquid between the two lines. On the right, a hot engine with steam rising and a red circle and slash over it. Red text says do not open the cap on a hot engine. A note says to check only when the engine is cold.</desc>
+  <rect width="520" height="290" fill="#ffffff"/>
+  <rect x="60" y="80" width="130" height="150" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="63" y="144.8" width="124" height="82.19999999999999" rx="8" fill="#f472b6" stroke="#f472b6" stroke-width="1"/>
+  <rect x="92.5" y="62" width="65.0" height="18" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="168" y1="94" x2="187" y2="94" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="196" y="99" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MAX</text>
+  <line x1="168" y1="212" x2="187" y2="212" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="196" y="217" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MIN</text>
+  <text x="125" y="255" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Coolant tank</text>
+  <text x="125" y="273" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Level between MIN and MAX</text>
+  <rect x="270" y="80" width="190" height="120" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <line x1="300" y1="80" x2="300" y2="200" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="330" y1="80" x2="330" y2="200" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M320 70 q-12 -16 0 -30 q12 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M360 70 q-12 -16 0 -30 q12 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 70 q-12 -16 0 -30 q12 -14 0 -28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="365" cy="140" r="44" fill="none" stroke="#b91c1c" stroke-width="6"/>
+  <line x1="335" y1="110" x2="395" y2="170" stroke="#b91c1c" stroke-width="6" stroke-linecap="round"/>
+  <text x="365" y="232" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">Hot engine?</text>
+  <text x="365" y="249" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">Do not open the cap</text>
+  <text x="365" y="273" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#475569">Check only when it is cold</text>
+</svg>

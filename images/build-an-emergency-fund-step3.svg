@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 2 393 296" role="img" aria-labelledby="build-an-emergency-fund-s3-t build-an-emergency-fund-s3-d">
+  <title id="build-an-emergency-fund-s3-t">Set a starter target and a long-term target</title>
+  <desc id="build-an-emergency-fund-s3-d">Three horizontal bars of growing length. The short bar is a starter fund of 1 month, 1,200. The longer bars are 3 months, 3,600, and 6 months, 7,200.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Set a starter target and a long-term target</text>
+  <g transform="translate(90 42) scale(1.7)"><text x="10" y="22" text-anchor="start" font-family="sans-serif" font-size="11" fill="#333333" font-weight="bold">Starter: 1 month = 1,200</text><rect x="10" y="28" width="30" height="22" rx="3" fill="#93c5fd"/><text x="10" y="68" text-anchor="start" font-family="sans-serif" font-size="11" fill="#333333" font-weight="bold">3 months = 3,600</text><rect x="10" y="74" width="90" height="22" rx="3" fill="#60a5fa"/><text x="10" y="114" text-anchor="start" font-family="sans-serif" font-size="11" fill="#333333" font-weight="bold">6 months = 7,200</text><rect x="10" y="120" width="180" height="22" rx="3" fill="#2563eb"/></g>
+</svg>

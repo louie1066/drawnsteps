@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="upload-and-organise-files-google-drive-step6-t upload-and-organise-files-google-drive-step6-d">
+  <title id="upload-and-organise-files-google-drive-step6-t">The upload progress box</title>
+  <desc id="upload-and-organise-files-google-drive-step6-d">A Drive window with a progress box at the bottom right reading Uploading 2 items, a partly filled progress bar, report.docx with a tick and photo.jpg still waiting. A note says not to close the tab until the upload is complete.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Wait for the upload to finish</text>
+  <rect x="25" y="45" width="270" height="205" rx="4" fill="#ffffff" stroke="#8a959c" stroke-width="3"/>
+  <rect x="39" y="65" width="242" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="99" width="242" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="133" width="145" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="168" width="242" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="39" y="202" width="242" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="250" y="120" width="245" height="130" rx="8" fill="#ffffff" stroke="#555" stroke-width="3"/>
+  <text x="270" y="148" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Uploading 2 items</text>
+  <rect x="270" y="165" width="205" height="10" rx="5" fill="#d7dde1"/><rect x="270" y="165" width="120" height="10" rx="5" fill="#0f6b6b"/>
+  <text x="270" y="202" text-anchor="start" font-family="sans-serif" font-size="13" fill="#333">report.docx</text>
+  <path d="M458.6 198 L463.4 203.6 L472.2 191.6" fill="none" stroke="#2e7d32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="270" y="228" text-anchor="start" font-family="sans-serif" font-size="13" fill="#333">photo.jpg</text>
+  <text x="260" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">Do not close the tab until it says the upload is complete</text>
+</svg>

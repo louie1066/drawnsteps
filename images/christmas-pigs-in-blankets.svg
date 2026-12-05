@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-pigs-in-blankets-t christmas-pigs-in-blankets-d">
+  <title id="christmas-pigs-in-blankets-t">Bacon-wrapped sausages on a tray</title>
+  <desc id="christmas-pigs-in-blankets-d">Three sausages wrapped in streaky bacon lie on a baking tray. Text says to roast them until the bacon is crisp.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Bacon-wrapped sausages ready to roast</text>
+  <rect x="50" y="210" width="420" height="22" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="80" y="172" width="120" height="28" rx="14" fill="#9a3412" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="120" y="164" width="34" height="44" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="124" y1="206" x2="132" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="133" y1="206" x2="141" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="142" y1="206" x2="150" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="151" y1="206" x2="159" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <rect x="215" y="172" width="120" height="28" rx="14" fill="#9a3412" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="255" y="164" width="34" height="44" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="259" y1="206" x2="267" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="268" y1="206" x2="276" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="277" y1="206" x2="285" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="286" y1="206" x2="294" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <rect x="350" y="172" width="120" height="28" rx="14" fill="#9a3412" stroke="#7c2d12" stroke-width="2"/>
+  <rect x="390" y="164" width="34" height="44" rx="4" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="394" y1="206" x2="402" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="403" y1="206" x2="411" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="412" y1="206" x2="420" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="421" y1="206" x2="429" y2="166" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <text x="260" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Roast until the bacon is crisp</text>
+</svg>

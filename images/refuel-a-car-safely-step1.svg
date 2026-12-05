@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 465 285" role="img" aria-labelledby="refuel-a-car-safely-step1-t refuel-a-car-safely-step1-d">
+  <title id="refuel-a-car-safely-step1-t">Petrol or diesel</title>
+  <desc id="refuel-a-car-safely-step1-d">Two fuel nozzles side by side. The left one has a green handle and the label petrol, unleaded. The right one has a black handle and the label diesel. Text says to read the words on the handle because handle colours differ between countries, that the fuel type is on a label inside the fuel flap and in the handbook, and in red that the wrong fuel can seriously damage the engine.</desc>
+  <rect width="520" height="285" fill="#ffffff"/>
+  <rect x="40" y="70" width="70" height="26" rx="8" fill="#16a34a" stroke="#334155" stroke-width="3"/>
+  <rect x="54" y="96" width="14" height="30" rx="5" fill="#16a34a" stroke="#334155" stroke-width="3"/>
+  <line x1="110" y1="78" x2="150" y2="78" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <line x1="110" y1="78" x2="150" y2="78" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <rect x="300" y="70" width="70" height="26" rx="8" fill="#1f2937" stroke="#334155" stroke-width="3"/>
+  <rect x="314" y="96" width="14" height="30" rx="5" fill="#1f2937" stroke="#334155" stroke-width="3"/>
+  <line x1="370" y1="78" x2="410" y2="78" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <line x1="370" y1="78" x2="410" y2="78" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <rect x="30" y="150" width="150" height="40" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+  <text x="105" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">PETROL (UNLEADED)</text>
+  <rect x="290" y="150" width="150" height="40" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="365" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">DIESEL</text>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Two different fuels. Read the words on the handle.</text>
+  <text x="260" y="225" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#475569">Handle colours differ between countries, so go by the words.</text>
+  <text x="260" y="243" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#475569">Your fuel type is on a label inside the fuel flap and in the handbook.</text>
+  <text x="260" y="268" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#b91c1c" font-weight="bold">Wrong fuel can seriously damage the engine.</text>
+</svg>

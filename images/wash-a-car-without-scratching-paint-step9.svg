@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" role="img" aria-labelledby="wash-a-car-without-scratching-paint-step9-t wash-a-car-without-scratching-paint-step9-d">
+  <title id="wash-a-car-without-scratching-paint-step9-t">Drying the paint safely</title>
+  <desc id="wash-a-car-without-scratching-paint-step9-d">Two pictures of a car panel. On the left, marked as correct, a soft towel lying flat and being pulled straight across the panel. On the right, marked as wrong, circles drawn on the panel to show hard rubbing in circles. Text says to use a clean, soft microfibre drying towel and to dry the glass, mirrors and door edges as well.</desc>
+  <rect width="520" height="240" fill="#ffffff"/>
+  <text x="130" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Lay it flat and pull or blot</text>
+  <text x="390" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Do not rub hard in circles</text>
+  <rect x="30" y="50" width="200" height="120" rx="10" fill="#dbeafe" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="60" y="80" width="100" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+  <line x1="166" y1="110" x2="206.0" y2="110.0" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="216,110 206.0,116.0 206.0,104.0" fill="#0f6b6b"/>
+  <circle cx="210" cy="62" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M198 63 L207 73 L224 51" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="290" y="50" width="200" height="120" rx="10" fill="#dbeafe" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="390" cy="110" r="10" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <circle cx="390" cy="110" r="20" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <circle cx="390" cy="110" r="30" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <circle cx="470" cy="62" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="463" y1="55" x2="477" y2="69" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="463" y1="69" x2="477" y2="55" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="260" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Use a clean, soft microfibre drying towel.</text>
+  <text x="260" y="223" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Dry the glass, mirrors and door edges as well.</text>
+</svg>

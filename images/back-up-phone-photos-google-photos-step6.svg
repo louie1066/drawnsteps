@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 2 431 260" role="img" aria-labelledby="back-up-phone-photos-google-photos-step6-t back-up-phone-photos-google-photos-step6-d">
+  <title id="back-up-phone-photos-google-photos-step6-t">The Backup switch turned on</title>
+  <desc id="back-up-phone-photos-google-photos-step6-d">A Backup setting with its switch turned on. Notes say photos and videos now save to your Google Account, and to keep the app open and the phone plugged in for best results.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Turn Backup on</text>
+  <rect x="60" y="55" width="400" height="90" rx="10" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <text x="90" y="108" text-anchor="start" font-family="sans-serif" font-size="20" fill="#333" font-weight="bold">Backup</text>
+  <rect x="385" y="94" width="52" height="28" rx="14" fill="#0f6b6b"/>
+  <circle cx="423" cy="108" r="11" fill="#ffffff"/>
+  <text x="260" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Photos and videos now save to your Google Account</text>
+  <text x="260" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">Keep the app open and the phone plugged in</text>
+  <text x="260" y="247" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">for best results</text>
+</svg>

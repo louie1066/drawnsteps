@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="hold-a-tennis-racket-eastern-grip-step5-t hold-a-tennis-racket-eastern-grip-step5-d">
+  <title id="hold-a-tennis-racket-eastern-grip-step5-t">Different bevels give different grips</title>
+  <desc id="hold-a-tennis-racket-eastern-grip-step5-d">Three octagon drawings of a racket handle end, each with a dot for the base knuckle of the index finger. In the first the dot is on bevel 2, the Continental grip. In the middle one, highlighted in green, it is on bevel 3, the Eastern grip used in this guide. In the third it is on bevel 4, the Semi-Western grip. Text says these are for right-handed players and left-handed players mirror them, using bevels 8, 7 and 6.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Which bevel is your knuckle on?</text>
+  <rect x="14" y="40" width="152" height="204" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="184" y="40" width="152" height="204" rx="10" fill="#f0fdf4" stroke="#1d6f3a" stroke-width="2.5"/>
+  <rect x="354" y="40" width="152" height="204" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <polygon points="69.3,70.0 110.7,70.0 140.0,99.3 140.0,140.7 110.7,170.0 69.3,170.0 40.0,140.7 40.0,99.3" fill="#fcd34d" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="110.71067811865476" y1="70.0" x2="140.0" y2="99.28932188134524" stroke="#475569" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="111.21320343559643" cy="98.78679656440357" r="8" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <text x="90" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Bevel 2</text>
+  <polygon points="239.3,70.0 280.7,70.0 310.0,99.3 310.0,140.7 280.7,170.0 239.3,170.0 210.0,140.7 210.0,99.3" fill="#fcd34d" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="310.0" y1="99.28932188134524" x2="310.0" y2="140.71067811865476" stroke="#16a34a" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="290.0" cy="120.0" r="8" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <text x="260" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d6f3a" font-weight="bold">Bevel 3</text>
+  <polygon points="409.3,70.0 450.7,70.0 480.0,99.3 480.0,140.7 450.7,170.0 409.3,170.0 380.0,140.7 380.0,99.3" fill="#fcd34d" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="480.0" y1="140.71067811865476" x2="450.71067811865476" y2="170.0" stroke="#475569" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="451.2132034355964" cy="141.21320343559643" r="8" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <text x="430" y="200" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Bevel 4</text>
+  <text x="90" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Continental</text>
+  <text x="260" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">Eastern (this guide)</text>
+  <text x="430" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Semi-Western</text>
+  <text x="260" y="270" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Right-handed players. Left-handed players mirror it:</text>
+  <text x="260" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">bevels 8, 7 and 6.</text>
+</svg>

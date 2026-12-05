@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" role="img" aria-labelledby="christmas-gravy-from-the-roasting-tin-step1-t christmas-gravy-from-the-roasting-tin-step1-d">
+  <title id="christmas-gravy-from-the-roasting-tin-step1-t">Spooning off the fat</title>
+  <desc id="christmas-gravy-from-the-roasting-tin-step1-d">A roasting tin with a layer of fat on top of the juices, and a spoon lifting most of the fat off. Text says to leave about three tablespoons of fat and juices in the tin.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Spoon off most of the fat</text>
+  <rect x="100" y="120" width="320" height="100" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="108" y="150" width="304" height="62" rx="6" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <rect x="108" y="130" width="304" height="20" rx="6" fill="#fde68a" stroke="none" stroke-width="0"/>
+  <line x1="330" y1="70" x2="352" y2="120" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="354" cy="128" rx="22" ry="11" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <text x="260" y="252" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Leave about 3 tablespoons of fat and juices</text>
+</svg>

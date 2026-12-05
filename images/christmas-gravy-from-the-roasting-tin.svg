@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-gravy-from-the-roasting-tin-t christmas-gravy-from-the-roasting-tin-d">
+  <title id="christmas-gravy-from-the-roasting-tin-t">A roasting tin with pan juices</title>
+  <desc id="christmas-gravy-from-the-roasting-tin-d">A roasting tin seen from the side, with dark brown juices in the base and a layer of yellow fat on top. Labels say the fat floats on top and that the brown juices are the base of the gravy.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">The roasting tin after roasting</text>
+  <rect x="50" y="120" width="420" height="130" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="36" y="130" width="14" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="470" y="130" width="14" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="70" y="150" width="380" height="90" rx="4" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <rect x="70" y="150" width="380" height="22" rx="4" fill="#fde68a" stroke="none" stroke-width="0"/>
+  <text x="260" y="230" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#fef3c7" font-weight="bold">Brown juices: the base of your gravy</text>
+  <text x="430" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fat floats on top</text>
+  <line x1="420" y1="104" x2="400" y2="158" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="400" cy="158" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="280" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Keep the brown bits on the base</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 285" role="img" aria-labelledby="check-car-brake-fluid-level-step5-t check-car-brake-fluid-level-step5-d">
+  <title id="check-car-brake-fluid-level-step5-t">Reading the brake fluid level</title>
+  <desc id="check-car-brake-fluid-level-step5-d">Three brake fluid tanks side by side with MAX and MIN lines. The first has the fluid between the lines and is marked fine. The second has the fluid below the MIN line and is marked needs attention. The third has the fluid above the MAX line and is marked do not add more. Text says to read the level from the outside, that a torch helps, and not to open the cap if you can see the level.</desc>
+  <rect width="520" height="285" fill="#ffffff"/>
+  <rect x="36" y="70" width="76" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="38" y="124.0" width="72" height="64.0" rx="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+  <line x1="36" y1="91.6" x2="112" y2="91.6" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="36" y1="163.60000000000002" x2="112" y2="163.60000000000002" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="118" y="95.6" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MAX</text>
+  <text x="118" y="167.60000000000002" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MIN</text>
+  <rect x="51.2" y="52" width="45.6" height="18" rx="4" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+  <circle cx="74.0" cy="61" r="6" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="74.0" y1="58" x2="74.0" y2="62" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="74.0" y1="64" x2="74.0" y2="64" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="74" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Between the marks</text>
+  <text x="74" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">Fine</text>
+  <circle cx="74" cy="28" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M62 29 L71 39 L88 17" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="204" y="70" width="76" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="206" y="175.6" width="72" height="12.400000000000006" rx="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+  <line x1="204" y1="91.6" x2="280" y2="91.6" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="204" y1="163.60000000000002" x2="280" y2="163.60000000000002" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="286" y="95.6" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MAX</text>
+  <text x="286" y="167.60000000000002" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MIN</text>
+  <rect x="219.2" y="52" width="45.6" height="18" rx="4" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+  <circle cx="242.0" cy="61" r="6" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="242.0" y1="58" x2="242.0" y2="62" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="242.0" y1="64" x2="242.0" y2="64" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="242" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Below MIN</text>
+  <text x="242" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">Needs attention</text>
+  <circle cx="242" cy="28" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="235" y1="21" x2="249" y2="35" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="235" y1="35" x2="249" y2="21" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="372" y="70" width="76" height="120" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="374" y="73.60000000000001" width="72" height="114.39999999999999" rx="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+  <line x1="372" y1="91.6" x2="448" y2="91.6" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="372" y1="163.60000000000002" x2="448" y2="163.60000000000002" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="454" y="95.6" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MAX</text>
+  <text x="454" y="167.60000000000002" text-anchor="start" font-family="sans-serif" font-size="11" fill="#b91c1c" font-weight="bold">MIN</text>
+  <rect x="387.2" y="52" width="45.6" height="18" rx="4" fill="#1f2937" stroke="#334155" stroke-width="2"/>
+  <circle cx="410.0" cy="61" r="6" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <line x1="410.0" y1="58" x2="410.0" y2="62" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="410.0" y1="64" x2="410.0" y2="64" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="410" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Above MAX</text>
+  <text x="410" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">Do not add more</text>
+  <circle cx="410" cy="28" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="403" y1="21" x2="417" y2="35" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="403" y1="35" x2="417" y2="21" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="260" y="270" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Read it from the outside. A torch helps. Do not open the cap if you can see.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 9 591 408" role="img" aria-labelledby="share-files-in-google-drive-title share-files-in-google-drive-desc">
+  <title id="share-files-in-google-drive-title">Sharing a file with people or with a link</title>
+  <desc id="share-files-in-google-drive-desc">Two rows. Row A: a file with an arrow to two people, one an Editor and one a Viewer, with a note that Restricted means only people you add can open it. Row B: a file with an arrow to a link, then to many people, with a note that anyone with the link can open it. A note says to pick the lowest role that works.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333" font-weight="bold">Two ways to share a file</text>
+  <rect x="40" y="65" width="560" height="140" rx="12" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <text x="60" y="92" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333" font-weight="bold">A. Share with specific people</text>
+  <path d="M70 110 L94 110 L104 120 L104 154 L70 154 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M94 110 L94 120 L104 120" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="76" y="130" width="22" height="4" rx="2" fill="#3b6ea5"/><rect x="76" y="139" width="22" height="4" rx="2" fill="#3b6ea5"/>
+  <line x1="120" y1="140" x2="200" y2="140" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M189.5 145.8 L200 140 L189.5 134.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="250" cy="135" r="20" fill="#3b6ea5"/>
+  <text x="250" y="142.0" text-anchor="middle" font-family="sans-serif" font-size="19.0" fill="#ffffff" font-weight="bold">S</text>
+  <circle cx="320" cy="135" r="20" fill="#c0651a"/>
+  <text x="320" y="142.0" text-anchor="middle" font-family="sans-serif" font-size="19.0" fill="#ffffff" font-weight="bold">L</text>
+  <rect x="218.0" y="163" width="64" height="24" rx="12" fill="#e6f1f5" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="250" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">Editor</text>
+  <rect x="288.0" y="163" width="64" height="24" rx="12" fill="#e6f1f5" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="320" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">Viewer</text>
+  <text x="500" y="135" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Restricted:</text>
+  <text x="500" y="155" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">only people you add</text>
+  <text x="500" y="173" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">can open it</text>
+  <rect x="40" y="225" width="560" height="140" rx="12" fill="#fff8ee" stroke="#9a4f00" stroke-width="3"/>
+  <text x="60" y="252" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333" font-weight="bold">B. Share a link</text>
+  <path d="M70 270 L94 270 L104 280 L104 314 L70 314 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M94 270 L94 280 L104 280" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="76" y="290" width="22" height="4" rx="2" fill="#3b6ea5"/><rect x="76" y="299" width="22" height="4" rx="2" fill="#3b6ea5"/>
+  <line x1="120" y1="300" x2="200" y2="300" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M189.5 305.8 L200 300 L189.5 294.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="215" y="285" width="60" height="30" rx="15" fill="#ffffff" stroke="#9a4f00" stroke-width="4"/>
+  <rect x="255" y="285" width="60" height="30" rx="15" fill="#ffffff" stroke="#9a4f00" stroke-width="4"/>
+  <line x1="330" y1="300" x2="372" y2="300" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M361.5 305.8 L372 300 L361.5 294.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400" cy="300" r="13" fill="#8a959c"/>
+  <text x="400" y="304.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">?</text>
+  <circle cx="428" cy="300" r="13" fill="#8a959c"/>
+  <text x="428" y="304.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">?</text>
+  <circle cx="456" cy="300" r="13" fill="#8a959c"/>
+  <text x="456" y="304.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">?</text>
+  <text x="542" y="290" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9a4f00" font-weight="bold">Anyone with</text>
+  <text x="542" y="308" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9a4f00" font-weight="bold">the link can</text>
+  <text x="542" y="326" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9a4f00" font-weight="bold">open it</text>
+  <text x="320" y="400" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Pick the lowest role that works: Viewer, Commenter or Editor.</text>
+</svg>

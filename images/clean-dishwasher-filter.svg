@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 22 546 410" role="img" aria-labelledby="filter-title filter-desc">
+  <title id="filter-title">Dishwasher filter removed from the base of the tub</title>
+  <desc id="filter-desc">Cross-section of the dishwasher tub base with the filter lifted out. A curved arrow shows the filter being twisted free.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Switch off at the wall and remove the bottom rack</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Twist the filter to free it, then lift it out</text>
+  <!-- tub base -->
+  <path d="M120 280 L200 330 L440 330 L520 280" fill="none" stroke="#666" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="200" y="330" width="240" height="20" fill="#d1d5db" stroke="#666" stroke-width="2"/>
+  <!-- filter housing -->
+  <rect x="270" y="250" width="100" height="80" fill="#e5e7eb" stroke="#333" stroke-width="3"/>
+  <!-- filter mesh -->
+  <rect x="285" y="265" width="70" height="50" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <line x1="295" y1="265" x2="295" y2="315" stroke="#999" stroke-width="2"/>
+  <line x1="310" y1="265" x2="310" y2="315" stroke="#999" stroke-width="2"/>
+  <line x1="325" y1="265" x2="325" y2="315" stroke="#999" stroke-width="2"/>
+  <line x1="340" y1="265" x2="340" y2="315" stroke="#999" stroke-width="2"/>
+  <!-- twist arrow -->
+  <path d="M225 255 Q270 200 320 215" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M312 206 L322 215 L308 220" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lift arrow -->
+  <line x1="420" y1="250" x2="420" y2="180" stroke="#9a4f00" stroke-width="5" stroke-linecap="round"/>
+  <path d="M410 190 L420 178 L430 190" fill="none" stroke="#9a4f00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="440" y="200" font-family="sans-serif" font-size="16" fill="#333">Lift out</text>
+</svg>

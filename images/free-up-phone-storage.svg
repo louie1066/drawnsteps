@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 22 546 410" role="img" aria-labelledby="storage-title storage-desc">
+  <title id="storage-title">Phone storage screen with the ways to free up space</title>
+  <desc id="storage-desc">A generic phone screen shows a storage bar split into photos and videos, apps, cache and free space. Arrows from the right point to the actions that free up space: move photos and videos to a computer or cloud, delete unused apps and clear the cache.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">See what uses the space, then clear it</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Empty the recently deleted folder in the photos app</text>
+  <!-- phone -->
+  <rect x="90" y="80" width="200" height="300" rx="26" fill="#ffffff" stroke="#444" stroke-width="6"/>
+  <rect x="160" y="92" width="60" height="8" rx="4" fill="#9ca3af"/>
+  <text x="190" y="135" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Storage</text>
+  <!-- storage bar: photos, apps, cache, free -->
+  <rect x="110" y="150" width="70" height="22" fill="#0f6b6b"/>
+  <rect x="180" y="150" width="45" height="22" fill="#9a4f00"/>
+  <rect x="225" y="150" width="25" height="22" fill="#9ca3af"/>
+  <rect x="250" y="150" width="20" height="22" fill="#e5e7eb"/>
+  <rect x="110" y="150" width="160" height="22" fill="none" stroke="#444" stroke-width="2"/>
+  <!-- legend rows -->
+  <rect x="112" y="190" width="12" height="12" fill="#0f6b6b"/>
+  <text x="132" y="201" font-family="sans-serif" font-size="14" fill="#333">Photos and videos</text>
+  <rect x="112" y="225" width="12" height="12" fill="#9a4f00"/>
+  <text x="132" y="236" font-family="sans-serif" font-size="14" fill="#333">Apps</text>
+  <rect x="112" y="260" width="12" height="12" fill="#9ca3af"/>
+  <text x="132" y="271" font-family="sans-serif" font-size="14" fill="#333">Cache</text>
+  <rect x="112" y="295" width="12" height="12" fill="#e5e7eb" stroke="#444" stroke-width="1.5"/>
+  <text x="132" y="306" font-family="sans-serif" font-size="14" fill="#333">Free space</text>
+  <!-- actions pointing at each row -->
+  <line x1="345" y1="196" x2="298" y2="196" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="358" y="202" font-family="sans-serif" font-size="16" fill="#333">Move to a computer or cloud</text>
+  <line x1="345" y1="231" x2="298" y2="231" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="358" y="237" font-family="sans-serif" font-size="16" fill="#333">Delete apps you no longer use</text>
+  <line x1="345" y1="266" x2="298" y2="266" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="358" y="272" font-family="sans-serif" font-size="16" fill="#333">Clear the browser cache</text>
+</svg>

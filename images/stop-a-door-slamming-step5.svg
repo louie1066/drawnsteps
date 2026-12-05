@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="stop-a-door-slamming-step5-t stop-a-door-slamming-step5-d">
+  <title id="stop-a-door-slamming-step5-t">Top view of a door closing against a thin pad</title>
+  <desc id="stop-a-door-slamming-step5-d">Top view of a door closing against a thin orange pad on the frame, with an arrow showing the door moving. A tick says the latch still clicks shut.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Check the door still latches</text>
+  <rect x="110" y="110" width="22" height="90" rx="2" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <rect x="132" y="125" width="8" height="60" rx="2" fill="#fb923c" stroke="#9a3412" stroke-width="2"/>
+  <rect x="140" y="120" width="200" height="70" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+  <rect x="340" y="140" width="16" height="30" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <line x1="430" y1="155" x2="370.0" y2="155.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="360,155 370.0,149.0 370.0,161.0" fill="#0f6b6b"/>
+  <line x1="136" y1="125" x2="130" y2="80" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="130" cy="80" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="130" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Thin pad</text>
+  <text x="400" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Door closes</text>
+  <path d="M168 245 L177 255 L194 233" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="210" y="252" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">Latch still clicks shut</text>
+</svg>

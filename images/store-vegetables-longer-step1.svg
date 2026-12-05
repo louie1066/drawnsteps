@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 304" role="img" aria-labelledby="store-vegetables-longer-step1-t store-vegetables-longer-step1-d">
+  <title id="store-vegetables-longer-step1-t">Where to keep each vegetable</title>
+  <desc id="store-vegetables-longer-step1-d">Three boxes. Fridge: salad leaves, broccoli, carrots, cucumber, peppers and mushrooms in a paper bag. Cool dark place: potatoes in a paper bag, sweet potatoes, pumpkin and squash, never in the fridge. Dry airy place: onions and garlic in a basket, away from potatoes. A note says bananas, apples and ripe tomatoes should be kept in a separate bowl.</desc>
+  <rect width="520" height="304" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Where each vegetable keeps best</text>
+  <rect x="14" y="46" width="154" height="190" rx="10" fill="#e8f1fb" stroke="#1d6fa5" stroke-width="3"/>
+  <text x="91" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Fridge</text>
+  <text x="91" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Salad leaves</text>
+  <text x="91" y="117" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Broccoli</text>
+  <text x="91" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Carrots</text>
+  <text x="91" y="159" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Cucumber</text>
+  <text x="91" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Peppers</text>
+  <text x="91" y="201" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Mushrooms</text>
+  <text x="91" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">(in a paper bag)</text>
+  <rect x="183" y="46" width="154" height="190" rx="10" fill="#f5ede3" stroke="#7a5a3a" stroke-width="3"/>
+  <text x="260" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Cool, dark place</text>
+  <text x="260" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Potatoes</text>
+  <text x="260" y="117" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">(in a paper bag)</text>
+  <text x="260" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Sweet potatoes</text>
+  <text x="260" y="159" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Pumpkin and squash</text>
+  <text x="260" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333"></text>
+  <text x="260" y="201" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Never in the fridge</text>
+  <rect x="352" y="46" width="154" height="190" rx="10" fill="#fdf6df" stroke="#a16207" stroke-width="3"/>
+  <text x="429" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Dry, airy place</text>
+  <text x="429" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Onions</text>
+  <text x="429" y="117" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Garlic</text>
+  <text x="429" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">(in a basket,</text>
+  <text x="429" y="159" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">not in a bag)</text>
+  <text x="429" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333"></text>
+  <text x="429" y="201" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Keep them away</text>
+  <text x="429" y="222" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">from potatoes</text>
+  <text x="260" y="268" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Bananas, apples and ripe tomatoes give off a gas that spoils vegetables faster.</text>
+  <text x="260" y="286" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Keep them in a separate bowl.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 22 556 418" role="img" aria-labelledby="carpet-title carpet-desc">
+  <title id="carpet-title">Blotting a carpet stain from the outside edge inwards</title>
+  <desc id="carpet-desc">Top view of a carpet stain. Arrows point inwards from the outer edge towards the centre, showing the blotting direction. Rubbing is crossed out.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Blot from the outside edge towards the centre</text>
+  <text x="320" y="422" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Do not rub, as it spreads the stain</text>
+  <!-- carpet -->
+  <rect x="60" y="80" width="520" height="300" fill="#d6d3d1" stroke="#78716c" stroke-width="2"/>
+  <!-- stain rings -->
+  <circle cx="320" cy="240" r="130" fill="#b45309" opacity="0.35"/>
+  <circle cx="320" cy="240" r="85" fill="#b45309" opacity="0.4"/>
+  <circle cx="320" cy="240" r="40" fill="#b45309" opacity="0.5"/>
+  <!-- inward arrows -->
+  <line x1="320" y1="115" x2="320" y2="195" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="320" y1="365" x2="320" y2="285" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="195" y1="240" x2="255" y2="240" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="445" y1="240" x2="385" y2="240" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <!-- rubbing crossed out -->
+  <text x="520" y="110" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#dc2626">Do not rub</text>
+</svg>

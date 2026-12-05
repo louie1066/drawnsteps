@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="68 6 384 288" role="img" aria-labelledby="use-the-pomodoro-technique-step3-t use-the-pomodoro-technique-step3-d">
+  <title id="use-the-pomodoro-technique-step3-t">Timer set to twenty-five minutes</title>
+  <desc id="use-the-pomodoro-technique-step3-d">A timer face showing 25:00 with a start button below it.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Set the timer for 25 minutes</text>
+  <circle cx="260" cy="150" r="80" fill="#fee2e2" stroke="#b91c1c" stroke-width="5"/>
+  <rect x="252" y="56" width="16" height="10" rx="2" fill="#b91c1c"/>
+  <text x="260" y="164.4" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#333333">25:00</text>
+  <rect x="210" y="244" width="100" height="36" rx="18" fill="#0f6b6b"/>
+  <text x="260" y="268" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">Start</text>
+</svg>

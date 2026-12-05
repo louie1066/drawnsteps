@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 22 574 411" role="img" aria-labelledby="twofa-title twofa-desc">
+  <title id="twofa-title">Scanning a QR code with a phone, then typing in the code it shows</title>
+  <desc id="twofa-desc">On the left, a generic computer screen shows a QR code and six empty boxes for a code. On the right, a phone shows a six-digit code from an authenticator app. Arrow 1 goes from the phone to the QR code for scanning, and arrow 2 goes from the phone's code to the boxes on the screen.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Scan the QR code, then enter the code from the app</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">1 Scan the QR code   2 Type in the 6-digit code</text>
+  <!-- computer screen -->
+  <rect x="40" y="100" width="300" height="210" rx="10" fill="#ffffff" stroke="#444" stroke-width="6"/>
+  <rect x="160" y="310" width="60" height="14" fill="#9ca3af"/>
+  <rect x="130" y="324" width="120" height="10" rx="3" fill="#9ca3af"/>
+  <text x="190" y="135" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Set up two-step verification</text>
+  <!-- QR code -->
+  <rect x="130" y="150" width="100" height="100" fill="#ffffff" stroke="#333" stroke-width="3"/>
+  <rect x="138" y="158" width="30" height="30" fill="#333"/>
+  <rect x="144" y="164" width="18" height="18" fill="#ffffff"/>
+  <rect x="148" y="168" width="10" height="10" fill="#333"/>
+  <rect x="192" y="158" width="30" height="30" fill="#333"/>
+  <rect x="198" y="164" width="18" height="18" fill="#ffffff"/>
+  <rect x="202" y="168" width="10" height="10" fill="#333"/>
+  <rect x="138" y="212" width="30" height="30" fill="#333"/>
+  <rect x="144" y="218" width="18" height="18" fill="#ffffff"/>
+  <rect x="148" y="222" width="10" height="10" fill="#333"/>
+  <rect x="174" y="158" width="8" height="8" fill="#333"/>
+  <rect x="174" y="174" width="8" height="8" fill="#333"/>
+  <rect x="158" y="196" width="8" height="8" fill="#333"/>
+  <rect x="174" y="196" width="8" height="8" fill="#333"/>
+  <rect x="190" y="196" width="8" height="8" fill="#333"/>
+  <rect x="206" y="196" width="8" height="8" fill="#333"/>
+  <rect x="178" y="214" width="8" height="8" fill="#333"/>
+  <rect x="194" y="222" width="8" height="8" fill="#333"/>
+  <rect x="210" y="214" width="8" height="8" fill="#333"/>
+  <rect x="218" y="232" width="8" height="8" fill="#333"/>
+  <rect x="182" y="234" width="8" height="8" fill="#333"/>
+  <!-- six boxes for the code -->
+  <rect x="105" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <rect x="135" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <rect x="165" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <rect x="195" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <rect x="225" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <rect x="255" y="268" width="24" height="26" fill="#ffffff" stroke="#666" stroke-width="2"/>
+  <!-- phone with authenticator code -->
+  <rect x="450" y="100" width="130" height="240" rx="20" fill="#ffffff" stroke="#444" stroke-width="6"/>
+  <text x="515" y="140" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Authenticator</text>
+  <text x="515" y="205" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#0f6b6b">482 913</text>
+  <circle cx="515" cy="262" r="16" fill="none" stroke="#9ca3af" stroke-width="4"/>
+  <!-- arrows: 1 scan, 2 type the code -->
+  <line x1="440" y1="165" x2="240" y2="195" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="385" cy="150" r="14" fill="#0f6b6b"/>
+  <text x="385" y="156" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">1</text>
+  <line x1="440" y1="215" x2="290" y2="278" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <circle cx="385" cy="262" r="14" fill="#0f6b6b"/>
+  <text x="385" y="268" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+</svg>

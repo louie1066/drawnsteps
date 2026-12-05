@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="89 4 403 279" role="img" aria-labelledby="make-simple-tomato-sauce-step10-t make-simple-tomato-sauce-step10-d">
+  <title id="make-simple-tomato-sauce-step10-t">Pasta tossed with tomato sauce next to a mug of pasta water</title>
+  <desc id="make-simple-tomato-sauce-step10-d">A pan of pasta coated in red tomato sauce, with a mug of cloudy pasta water beside it. A note says to save a mugful of the pasta water to loosen the sauce.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Toss with pasta and a splash of its water</text>
+  <rect x="289" y="152" width="76" height="16" rx="6" fill="#444"/>
+  <circle cx="200" cy="160" r="95" fill="#555" stroke="#333" stroke-width="4"/>
+  <circle cx="200" cy="160" r="86" fill="#c9402e"/>
+  <path d="M130 105 Q165 87 200 105 T270 105" fill="none" stroke="#f2d27a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 105 Q165 87 200 105 T270 105" fill="none" stroke="#d8613f" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M130 127 Q165 109 200 127 T270 127" fill="none" stroke="#f2d27a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 127 Q165 109 200 127 T270 127" fill="none" stroke="#d8613f" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M130 149 Q165 131 200 149 T270 149" fill="none" stroke="#f2d27a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 149 Q165 131 200 149 T270 149" fill="none" stroke="#d8613f" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M130 171 Q165 153 200 171 T270 171" fill="none" stroke="#f2d27a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 171 Q165 153 200 171 T270 171" fill="none" stroke="#d8613f" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M130 193 Q165 175 200 193 T270 193" fill="none" stroke="#f2d27a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 193 Q165 175 200 193 T270 193" fill="none" stroke="#d8613f" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M370 110 L380 220 L450 220 L460 110 Z" fill="#e8e0d0" stroke="#7a6a4a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M374 150 L456 150 L450 216 L380 216 Z" fill="#bfe3f5" stroke="none"/>
+  <path d="M460 130 Q490 140 460 190" fill="none" stroke="#7a6a4a" stroke-width="6"/>
+  <text x="415" y="245" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Pasta water</text>
+  <text x="415" y="265" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Save a mugful</text>
+</svg>

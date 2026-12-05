@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="82 2 384 288" role="img" aria-labelledby="make-a-simple-omelette-s5-t make-a-simple-omelette-s5-d">
+  <title id="make-a-simple-omelette-s5-t">Fold the empty half over the cheese</title>
+  <desc id="make-a-simple-omelette-s5-d">A folded omelette in the shape of a half moon in the pan. A curved arrow above it shows one half being folded over the other.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Fold the empty half over the cheese</text>
+  <g transform="translate(90 42) scale(1.7)"><circle cx="90" cy="78" r="58" fill="#4b5563" stroke="#1f2937" stroke-width="3"/><rect x="145" y="72" width="49.3" height="12" rx="6" fill="#374151" stroke="#1f2937" stroke-width="2"/><circle cx="90" cy="78" r="52" fill="#7b8794"/><path d="M44.1 106.05 A45.9 45.9 0 0 1 135.9 106.05 Z" fill="#f6c945" stroke="#c79a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="79.8" cy="72.9" rx="12.75" ry="4.08" fill="#fff3a6" transform="rotate(-10 79.8 72.9)"/><path d="M40 52 Q90 14 140 52" fill="none" stroke="#9a4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polygon points="140,52 139.5,44.2 133.5,47.7" fill="#9a4f00"/></g>
+</svg>

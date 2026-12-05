@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="stop-ice-cream-going-icy-t stop-ice-cream-going-icy-d">
+  <title id="stop-ice-cream-going-icy-t">A tub of ice cream with paper pressed onto the surface</title>
+  <desc id="stop-ice-cream-going-icy-d">Side view of an ice cream tub with a lid on top and a green sheet of baking paper pressed flat onto the ice cream surface. A label says baking paper or cling film.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Press paper onto the surface</text>
+  <rect x="170" y="110" width="180" height="140" rx="8" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+  <rect x="176" y="150" width="168" height="94" rx="4" fill="#fef3c7" stroke="#d4a373" stroke-width="2"/>
+  <rect x="166" y="100" width="188" height="12" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+  <line x1="176" y1="150" x2="344" y2="150" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round"/>
+  <line x1="300" y1="150" x2="410" y2="120" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="410" cy="120" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="440" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Baking paper or</text>
+  <text x="440" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">cling film</text>
+  <text x="260" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">No air touching the ice cream</text>
+</svg>

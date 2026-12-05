@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 9 580 423" role="img" aria-labelledby="boil-an-egg-title boil-an-egg-desc">
+  <title id="boil-an-egg-title">Egg cross-sections for three boiling times</title>
+  <desc id="boil-an-egg-desc">Three eggs cut in half. After 6 minutes the yolk is runny and shiny. After 8 minutes it is soft-set with a darker centre. After 10 to 12 minutes it is pale yellow and firm. A note says the times are for large eggs from the fridge.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333" font-weight="bold">How long to boil a large egg</text>
+  <ellipse cx="110" cy="190" rx="52" ry="68" fill="#ffffff" stroke="#999" stroke-width="4"/>
+  <circle cx="110" cy="196" r="30" fill="#f2a31a" stroke="#c78a1a" stroke-width="2"/>
+  <path d="M104 224 Q102 246 110 250 Q118 246 116 224 Z" fill="#f2a31a" stroke="#c78a1a" stroke-width="2"/>
+  <ellipse cx="100" cy="186" rx="7" ry="4" fill="#ffffff" opacity="0.7"/>
+  <ellipse cx="320" cy="190" rx="52" ry="68" fill="#ffffff" stroke="#999" stroke-width="4"/>
+  <circle cx="320" cy="196" r="30" fill="#f1bd3b" stroke="#c78a1a" stroke-width="2"/>
+  <circle cx="320" cy="196" r="14" fill="#f0b323"/>
+  <ellipse cx="530" cy="190" rx="52" ry="68" fill="#ffffff" stroke="#999" stroke-width="4"/>
+  <circle cx="530" cy="196" r="30" fill="#f7df7a" stroke="#c78a1a" stroke-width="2"/>
+  <text x="110" y="305" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#333" font-weight="bold">6 minutes</text>
+  <text x="110" y="330" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">runny yolk</text>
+  <text x="320" y="305" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#333" font-weight="bold">8 minutes</text>
+  <text x="320" y="330" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">soft-set yolk</text>
+  <text x="530" y="305" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#333" font-weight="bold">10 to 12 minutes</text>
+  <text x="530" y="330" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">firm yolk</text>
+  <text x="320" y="385" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Timed from when the egg goes into boiling water, eggs straight from the fridge</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#a3302a" font-weight="bold">Hard eggs are safest for young children, older people and pregnant women</text>
+</svg>

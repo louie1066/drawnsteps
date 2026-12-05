@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 2 434 294" role="img" aria-labelledby="upload-and-organise-files-google-drive-step7-t upload-and-organise-files-google-drive-step7-d">
+  <title id="upload-and-organise-files-google-drive-step7-t">Moving a file into a folder by dragging</title>
+  <desc id="upload-and-organise-files-google-drive-step7-d">A file called report.docx with a dashed arrow curving to a folder called Class 9 notes. A note says to drag a file onto a folder to move it, and to use clear names so you can find things later.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Drag a file into a folder</text>
+  <path d="M60 100 L100 100 L110 110 L110 164 L60 164 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100 100 L100 110 L110 110" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="66" y="120" width="38" height="4" rx="2" fill="#3b6ea5"/><rect x="66" y="129" width="38" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="85" y="195" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">report.docx</text>
+  <path d="M130 130 Q220 60 300 120" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <path d="M287 106 L304 122 L283 127" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M330 108 Q330 100 338 100 L375.6 100 L385.2 109 L442 109 Q450 109 450 117 L450 177 Q450 185 442 185 L338 185 Q330 185 330 177 Z" fill="#e0b84a" stroke="#8a6d1a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="390" y="210" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Class 9 notes</text>
+  <text x="260" y="255" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Drag a file onto a folder to move it</text>
+  <text x="260" y="278" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8a959c">Use clear names so you can find things later</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 2 431 284" role="img" aria-labelledby="stop-sharing-google-drive-file-step3-t stop-sharing-google-drive-file-step3-d">
+  <title id="stop-sharing-google-drive-file-step3-t">The people with access list</title>
+  <desc id="stop-sharing-google-drive-file-step3-d">A Share box listing three people with access: you as owner, Sam as editor and Lee as viewer. Below, a General access setting shows Anyone with the link.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">See who has access</text>
+  <rect x="60" y="40" width="400" height="230" rx="10" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <text x="80" y="70" text-anchor="start" font-family="sans-serif" font-size="17" fill="#333" font-weight="bold">Share</text>
+  <circle cx="92" cy="100" r="13" fill="#0f6b6b"/>
+  <text x="92" y="104.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">Y</text>
+  <text x="116" y="105" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">You (owner)</text>
+  <text x="440" y="105" text-anchor="end" font-family="sans-serif" font-size="14" fill="#8a959c">Owner</text>
+  <circle cx="92" cy="134" r="13" fill="#3b6ea5"/>
+  <text x="92" y="138.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">S</text>
+  <text x="116" y="139" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">sam@example.com</text>
+  <text x="440" y="139" text-anchor="end" font-family="sans-serif" font-size="14" fill="#8a959c">Editor  v</text>
+  <circle cx="92" cy="168" r="13" fill="#c0651a"/>
+  <text x="92" y="172.55" text-anchor="middle" font-family="sans-serif" font-size="12.35" fill="#ffffff" font-weight="bold">L</text>
+  <text x="116" y="173" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">lee@example.com</text>
+  <text x="440" y="173" text-anchor="end" font-family="sans-serif" font-size="14" fill="#8a959c">Viewer  v</text>
+  <line x1="76" y1="186" x2="444" y2="186" stroke="#d7dde1" stroke-width="2"/>
+  <text x="80" y="208" text-anchor="start" font-family="sans-serif" font-size="14" fill="#8a959c" font-weight="bold">General access</text>
+  <rect x="76" y="218" width="368" height="38" rx="6" fill="#fff8ee" stroke="#9a4f00" stroke-width="3"/>
+  <text x="92" y="243" text-anchor="start" font-family="sans-serif" font-size="15" fill="#9a4f00" font-weight="bold">Anyone with the link  v</text>
+</svg>

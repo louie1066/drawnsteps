@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="check-car-tyre-pressure-step2-t check-car-tyre-pressure-step2-d">
+  <title id="check-car-tyre-pressure-step2-t">Where to find the right tyre pressure</title>
+  <desc id="check-car-tyre-pressure-step2-d">On the left, a car door frame with a sticker on it and an arrow pointing at the sticker. A note says to look inside the fuel flap or the handbook if it is not there. On the right, a drawing of the sticker: a table of front and rear tyre pressures for a normal load and a full load, in bar and PSI. A note says these numbers are an example only.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <rect x="22" y="60" width="88" height="190" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <rect x="110" y="60" width="14" height="190" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="40" y="110" width="52" height="68" rx="4" fill="#ffffff" stroke="#0f6b6b" stroke-width="4"/>
+  <line x1="48" y1="125" x2="84" y2="125" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="48" y1="140" x2="84" y2="140" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="48" y1="155" x2="84" y2="155" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <text x="125" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Open the driver's door.</text>
+  <text x="125" y="46" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">The sticker is on the frame.</text>
+  <line x1="150" y1="144" x2="110.0" y2="144.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="100,144 110.0,138.0 110.0,150.0" fill="#0f6b6b"/>
+  <text x="125" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Not there? Look inside the fuel</text>
+  <text x="125" y="287" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">flap, or in the car handbook.</text>
+  <rect x="255" y="55" width="250" height="180" rx="8" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <text x="380" y="83" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">TYRE PRESSURES</text>
+  <line x1="267" y1="93" x2="493" y2="93" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <text x="405" y="113" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Normal load</text>
+  <text x="467" y="113" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Full load</text>
+  <text x="271" y="153" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Front</text>
+  <text x="405" y="147" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">2.2 bar</text>
+  <text x="405" y="164" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">32 PSI</text>
+  <text x="467" y="147" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">2.6 bar</text>
+  <text x="467" y="164" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">38 PSI</text>
+  <line x1="267" y1="177" x2="493" y2="177" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+  <text x="271" y="213" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Rear</text>
+  <text x="405" y="207" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">2.2 bar</text>
+  <text x="405" y="224" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">32 PSI</text>
+  <text x="467" y="207" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">2.8 bar</text>
+  <text x="467" y="224" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">40 PSI</text>
+  <rect x="255" y="252" width="250" height="34" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="380" y="274" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#7c2d12" font-weight="bold">Example only. Use your own car's numbers.</text>
+</svg>

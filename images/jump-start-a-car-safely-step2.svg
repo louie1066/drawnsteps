@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 5 451 268" role="img" aria-labelledby="jump-start-a-car-safely-step2-t jump-start-a-car-safely-step2-d">
+  <title id="jump-start-a-car-safely-step2-t">Park the two cars ready for the leads</title>
+  <desc id="jump-start-a-car-safely-step2-d">A top view of two cars parked side by side with a small gap between them, close enough for the jump leads to reach but not touching. Text says both engines off, handbrake on, key out, manual cars in neutral and automatics in P, with lights, radio and heater off and doors closed.</desc>
+  <rect width="520" height="280" fill="#ffffff"/>
+  <rect x="50" y="40" width="150" height="150" rx="30" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="66" y="103.0" width="118" height="24.0" rx="8" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="66" y="133.0" width="118" height="33.0" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="125.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Flat car</text>
+  <rect x="320" y="40" width="150" height="150" rx="30" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="336" y="103.0" width="118" height="24.0" rx="8" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="336" y="133.0" width="118" height="33.0" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="395.0" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Working car</text>
+  <line x1="208" y1="115" x2="302.0" y2="115.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="312,115 302.0,121.0 302.0,109.0" fill="#0f6b6b"/>
+  <line x1="312" y1="115" x2="218.0" y2="115.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="208,115 218.0,109.0 218.0,121.0" fill="#0f6b6b"/>
+  <text x="260" y="90" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">Leads must</text>
+  <text x="260" y="104" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">reach</text>
+  <text x="260" y="140" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">but cars must</text>
+  <text x="260" y="154" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">not touch</text>
+  <text x="260" y="220" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Both engines off, handbrake on, key out</text>
+  <text x="260" y="238" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Manual: neutral. Automatic: P</text>
+  <text x="260" y="256" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Lights, radio and heater off. Doors closed.</text>
+</svg>

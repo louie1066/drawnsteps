@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 0 431 282" role="img" aria-labelledby="back-up-phone-photos-google-photos-step7-t back-up-phone-photos-google-photos-step7-d">
+  <title id="back-up-phone-photos-google-photos-step7-t">Choosing device folders to back up</title>
+  <desc id="back-up-phone-photos-google-photos-step7-d">A Back up device folders list with three folders: Camera switched on, Screenshots switched off and WhatsApp Images switched on. A note says to turn on the folders you want in your backup.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Choose which folders to back up (Android)</text>
+  <rect x="60" y="40" width="400" height="195" rx="10" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <text x="80" y="68" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Back up device folders</text>
+  <text x="80" y="120" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Camera</text>
+  <rect x="385" y="100" width="52" height="28" rx="14" fill="#0f6b6b"/>
+  <circle cx="423" cy="114" r="11" fill="#ffffff"/>
+  <text x="80" y="162" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Screenshots</text>
+  <rect x="385" y="142" width="52" height="28" rx="14" fill="#b5bdc2"/>
+  <circle cx="399" cy="156" r="11" fill="#ffffff"/>
+  <text x="80" y="204" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">WhatsApp Images</text>
+  <rect x="385" y="184" width="52" height="28" rx="14" fill="#0f6b6b"/>
+  <circle cx="423" cy="198" r="11" fill="#ffffff"/>
+  <text x="260" y="265" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Turn on the folders you want in your backup</text>
+</svg>

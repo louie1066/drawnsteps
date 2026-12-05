@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="stop-sharing-google-drive-file-step4-t stop-sharing-google-drive-file-step4-d">
+  <title id="stop-sharing-google-drive-file-step4-t">Removing a person's access</title>
+  <desc id="stop-sharing-google-drive-file-step4-d">A role menu open beside sam at example dot com listing Viewer, Commenter, Editor and a highlighted red Remove access option. A Save button sits at the bottom left.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Remove access</text>
+  <rect x="30" y="55" width="240" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="40" y="75.0" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">sam@example.com</text>
+  <rect x="30" y="100" width="240" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="40" y="120.0" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">lee@example.com</text>
+  <rect x="285" y="50" width="195" height="150" rx="6" fill="#ffffff" stroke="#555" stroke-width="3"/>
+  <text x="300" y="80" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Viewer</text>
+  <text x="300" y="108" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Commenter</text>
+  <text x="300" y="136" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Editor</text>
+  <line x1="293" y1="144" x2="472" y2="144" stroke="#d7dde1" stroke-width="2"/>
+  <rect x="292" y="152" width="181" height="34" rx="4" fill="#fbe9e7"/>
+  <text x="302" y="175" text-anchor="start" font-family="sans-serif" font-size="15" fill="#a3302a" font-weight="bold">Remove access</text>
+  <rect x="30" y="215" width="100" height="36" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="80.0" y="237.9" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Save</text>
+  <text x="260" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Open the role menu, choose Remove access, click Save</text>
+</svg>

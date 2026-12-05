@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="make-french-toast-t make-french-toast-d">
+  <title id="make-french-toast-t">French toast in three steps</title>
+  <desc id="make-french-toast-d">Three panels. 1: a bowl of beaten egg. 2: a slice of bread being dipped into a dish of egg mixture. 3: a golden slice of French toast in a pan.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="38" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333333" font-weight="bold">French toast in three steps</text>
+  <rect x="10" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="32" cy="88" r="14" fill="#0f6b6b"/><text x="32" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">1</text>
+  <g transform="translate(10 118) scale(0.95)"><circle cx="90" cy="78" r="58" fill="#e5e7eb" stroke="#6b7280" stroke-width="3"/><circle cx="90" cy="78" r="51" fill="#f9fafb"/><circle cx="90" cy="78" r="46.5" fill="#f7d94c"/><ellipse cx="75" cy="68" rx="15" ry="7.5" fill="#fff7cc" opacity="0.9"/></g>
+  <text x="105" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Whisk the egg mix</text>
+  <text x="105" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">eggs, milk, cinnamon</text>
+  <rect x="225" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="247" cy="88" r="14" fill="#0f6b6b"/><text x="247" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">2</text>
+  <g transform="translate(225 118) scale(0.95)"><path d="M30 90 L170 90 L160 124 L40 124 Z" fill="#e5e7eb" stroke="#6b7280" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="36" y="96" width="128" height="24" fill="#f7e07a"/><rect x="66" y="44" width="68" height="60" rx="6" fill="#f0d9a4" stroke="#c7ab6a" stroke-width="3"/><rect x="66" y="78" width="68" height="26" fill="#f3d66a"/><line x1="150" y1="46" x2="132.458" y2="58.2796" stroke="#9a4f00" stroke-width="2" stroke-linecap="round"/><polygon points="130,60 137.7,58.9 133.7,53.1" fill="#9a4f00"/><text x="160" y="22" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">10 to 15 s</text><text x="160" y="35" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">each side</text><text x="100" y="143" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Soaked, not falling apart</text></g>
+  <text x="320" y="298" text-anchor="middle" font-family="sans-serif" font-size="14.5" fill="#333333" font-weight="bold">Dip 10 to 15 seconds</text>
+  <text x="320" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">each side</text>
+  <rect x="440" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="462" cy="88" r="14" fill="#0f6b6b"/><text x="462" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">3</text>
+  <g transform="translate(440 118) scale(0.95)"><circle cx="90" cy="78" r="58" fill="#4b5563" stroke="#1f2937" stroke-width="3"/><rect x="145" y="72" width="49.3" height="12" rx="6" fill="#374151" stroke="#1f2937" stroke-width="2"/><circle cx="90" cy="78" r="52" fill="#7b8794"/><rect x="59.4" y="47.4" width="61.2" height="61.2" rx="8" fill="#d9962b" stroke="#a56a14" stroke-width="2"/><rect x="68.58" y="56.58" width="42.84" height="42.84" rx="5" fill="#e3a94a"/></g>
+  <text x="535" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Fry until golden</text>
+  <text x="535" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">2 to 3 minutes a side</text>
+  <text x="320" y="392" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Serves 2. Medium heat, about 15 minutes.</text>
+</svg>

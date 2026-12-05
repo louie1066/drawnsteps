@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 4 424 267" role="img" aria-labelledby="make-simple-tomato-sauce-step7-t make-simple-tomato-sauce-step7-d">
+  <title id="make-simple-tomato-sauce-step7-t">Spoon trail through thick tomato sauce</title>
+  <desc id="make-simple-tomato-sauce-step7-d">A pan of red tomato sauce seen from above with a wooden spoon dragged across the bottom, leaving a clear path. A note says that if the path stays open for a moment, the sauce is thick enough.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Thick enough when the path stays open</text>
+  <rect x="309" y="152" width="76" height="16" rx="6" fill="#444"/>
+  <circle cx="220" cy="160" r="95" fill="#555" stroke="#333" stroke-width="4"/>
+  <circle cx="220" cy="160" r="86" fill="#c9402e"/>
+  <path d="M220 160 Q260 130 305 160" fill="none" stroke="#a23020" stroke-width="2" opacity="0"/>
+  <path d="M152 190 L290 190" stroke="#555" stroke-width="16" stroke-linecap="round"/>
+  <path d="M152 190 L290 190" stroke="#f0d9c8" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="155" cy="190" rx="16" ry="11" fill="#c8a165" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="168" y="186" width="90" height="8" rx="4" fill="#c8a165" stroke="#8b5a2b" stroke-width="2" opacity="0"/>
+  <path d="M140 185 L70 160" stroke="#8b5a2b" stroke-width="9" stroke-linecap="round"/>
+  <text x="330" y="100" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Drag a spoon</text>
+  <text x="330" y="118" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">across the bottom.</text>
+  <text x="330" y="190" text-anchor="start" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">If the path stays</text>
+  <text x="330" y="208" text-anchor="start" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">open for a moment,</text>
+  <text x="330" y="226" text-anchor="start" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">it is ready.</text>
+</svg>

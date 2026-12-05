@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2 451 275" role="img" aria-labelledby="share-files-in-google-drive-step2-t share-files-in-google-drive-step2-d">
+  <title id="share-files-in-google-drive-step2-t">Opening the Share option for a file</title>
+  <desc id="share-files-in-google-drive-step2-d">A list of three files, with Budget.xlsx highlighted. A right-click menu beside it lists Open with, Share and Rename, with Share highlighted. A note says you can also select the file and click the Share icon.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Right-click the file, then click Share</text>
+  <rect x="30" y="50" width="230" height="170" rx="6" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <path d="M48 68 L60 68 L70 78 L70 96 L48 96 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 68 L60 78 L70 78" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="54" y="88" width="10" height="4" rx="2" fill="#3b6ea5"/><rect x="54" y="97" width="10" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="82" y="88" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Notes.docx</text>
+  <rect x="38" y="112" width="214" height="38" rx="5" fill="#e6f1f5"/>
+  <path d="M48 116 L60 116 L70 126 L70 144 L48 144 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 116 L60 126 L70 126" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="54" y="136" width="10" height="4" rx="2" fill="#3b6ea5"/><rect x="54" y="145" width="10" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="82" y="136" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Budget.xlsx</text>
+  <path d="M48 164 L60 164 L70 174 L70 192 L48 192 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M60 164 L60 174 L70 174" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="54" y="184" width="10" height="4" rx="2" fill="#3b6ea5"/><rect x="54" y="193" width="10" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="82" y="184" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Photos</text>
+  <rect x="250" y="80" width="200" height="130" rx="6" fill="#ffffff" stroke="#555" stroke-width="3"/>
+  <text x="272" y="116" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Open with</text>
+  <rect x="256" y="130" width="188" height="32" rx="4" fill="#0f6b6b"/>
+  <text x="272" y="152" text-anchor="start" font-family="sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Share</text>
+  <text x="272" y="188" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333">Rename</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Or select the file and click the Share icon</text>
+</svg>

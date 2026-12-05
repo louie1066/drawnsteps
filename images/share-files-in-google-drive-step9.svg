@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2 476 290" role="img" aria-labelledby="share-files-in-google-drive-step9-t share-files-in-google-drive-step9-d">
+  <title id="share-files-in-google-drive-step9-t">Folder sharing is inherited</title>
+  <desc id="share-files-in-google-drive-step9-d">A folder called Class 9 notes with arrows to three files inside: Lesson 1, Lesson 2 and a new file added later. Each file is marked Shared. A note says access passes down from the folder to every file inside it.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Sharing a folder shares what is inside</text>
+  <path d="M30 93 Q30 85 38 85 L79.4 85 L89.80000000000001 94 L152 94 Q160 94 160 102 L160 177 Q160 185 152 185 L38 185 Q30 185 30 177 Z" fill="#e0b84a" stroke="#8a6d1a" stroke-width="3" stroke-linejoin="round"/>
+  <text x="95" y="210" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Class 9 notes</text>
+  <text x="95" y="230" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">shared folder</text>
+  <path d="M205 55 L223 55 L233 65 L233 93 L205 93 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M223 55 L223 65 L233 65" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="211" y="75" width="16" height="4" rx="2" fill="#3b6ea5"/><rect x="211" y="84" width="16" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="245" y="80" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Lesson 1.docx</text>
+  <rect x="414.0" y="63" width="62" height="24" rx="12" fill="#e6f1f5" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="445" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">Shared</text>
+  <path d="M205 117 L223 117 L233 127 L233 155 L205 155 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M223 117 L223 127 L233 127" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="211" y="137" width="16" height="4" rx="2" fill="#3b6ea5"/><rect x="211" y="146" width="16" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="245" y="142" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Lesson 2.pdf</text>
+  <rect x="414.0" y="125" width="62" height="24" rx="12" fill="#e6f1f5" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="445" y="142" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">Shared</text>
+  <path d="M205 179 L223 179 L233 189 L233 217 L205 217 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M223 179 L223 189 L233 189" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="211" y="199" width="16" height="4" rx="2" fill="#3b6ea5"/><rect x="211" y="208" width="16" height="4" rx="2" fill="#3b6ea5"/>
+  <text x="245" y="204" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">New file (added later)</text>
+  <rect x="414.0" y="187" width="62" height="24" rx="12" fill="#e6f1f5" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="445" y="204" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">Shared</text>
+  <line x1="165" y1="135" x2="198" y2="100" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M195.0 111.6 L198 100 L186.6 103.7" fill="none" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="165" y1="135" x2="198" y2="160" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M186.1 158.2 L198 160 L193.1 149.1" fill="none" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="260" y="275" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Access passes down from the folder to every file inside</text>
+</svg>

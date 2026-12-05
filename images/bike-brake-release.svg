@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" role="img" aria-labelledby="bike-brake-release-t bike-brake-release-d">
+  <title id="bike-brake-release-t">Open the brake so the tyre can pass</title>
+  <desc id="bike-brake-release-d">Two front views of a rim brake. Closed: the pads are close to the rim and the tyre is too wide to pass. Open: the release lever is flipped, the arms swing apart and the tyre can pass between the pads.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Open the brake so the tyre can pass</text>
+  <rect x="123" y="60" width="14" height="70" rx="0" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <rect x="108" y="130" width="44" height="60" rx="14" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <rect x="104" y="74" width="6" height="40" rx="2" fill="#1e293b" stroke="#1e293b" stroke-width="1"/>
+  <path d="M108 94 L88 62 L122 40" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="150" y="74" width="6" height="40" rx="2" fill="#1e293b" stroke="#1e293b" stroke-width="1"/>
+  <path d="M152 94 L172 62 L138 40" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Closed: tyre is too wide to pass</text>
+  <rect x="383" y="60" width="14" height="70" rx="0" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <rect x="368" y="130" width="44" height="60" rx="14" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <rect x="333" y="74" width="6" height="40" rx="2" fill="#1e293b" stroke="#1e293b" stroke-width="1"/>
+  <path d="M337 94 L348 62 L382 40" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="441" y="74" width="6" height="40" rx="2" fill="#1e293b" stroke="#1e293b" stroke-width="1"/>
+  <path d="M443 94 L432 62 L398 40" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="390" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">Open: release lever flipped</text>
+  <path d="M390 40 L420 22" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="446" y="22" text-anchor="start" font-family="sans-serif" font-size="12" fill="#b45309" font-weight="bold">Lever</text>
+  <text x="260" y="252" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#334155">Disc brakes have nothing to open: do not squeeze the lever while the wheel is out</text>
+</svg>

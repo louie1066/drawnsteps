@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 24 452 276" role="img" aria-labelledby="clean-fridge-door-seals-step1-t clean-fridge-door-seals-step1-d">
+  <title id="clean-fridge-door-seals-step1-t">Unplug the fridge first</title>
+  <desc id="clean-fridge-door-seals-step1-d">A fridge with a cable running to a plug. An arrow shows the plug being pulled out of a wall socket.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <rect x="30" y="40" width="100" height="190" rx="8" fill="#ffffff" stroke="#374151" stroke-width="4"/>
+  <line x1="30" y1="110" x2="130" y2="110" stroke="#374151" stroke-width="3"/>
+  <rect x="112" y="55" width="8" height="35" rx="3" fill="#374151"/><rect x="112" y="125" width="8" height="45" rx="3" fill="#374151"/>
+  <text x="80" y="256" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Fridge</text>
+  <path d="M130 215 Q185 262 235 200" fill="none" stroke="#374151" stroke-width="5" stroke-linecap="round"/>
+  <rect x="235" y="185" width="60" height="30" rx="5" fill="#374151"/>
+  <rect x="295" y="190" width="24" height="6" fill="#9ca3af"/><rect x="295" y="204" width="24" height="6" fill="#9ca3af"/>
+  <rect x="350" y="150" width="100" height="100" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="4"/>
+  <rect x="372" y="185" width="10" height="30" rx="2" fill="#374151"/><rect x="418" y="185" width="10" height="30" rx="2" fill="#374151"/>
+  <text x="400" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Wall socket</text>
+  <line x1="318" y1="150" x2="248" y2="150" stroke="#0f6b6b" stroke-width="6" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="283" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b">Pull out</text>
+  <text x="260" y="292" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333">Unplug before you clean</text>
+</svg>

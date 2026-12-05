@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="chill-a-drink-in-five-minutes-t chill-a-drink-in-five-minutes-d">
+  <title id="chill-a-drink-in-five-minutes-t">A salty ice bath and a spinning can</title>
+  <desc id="chill-a-drink-in-five-minutes-d">A bowl of ice cubes and water with salt being added. A second panel shows a can standing in the ice bath with a curved arrow showing it being spun.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="36" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#333333">Chill a drink fast</text>
+  <rect x="30" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <rect x="325" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <text x="172.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">1. Make a salty ice bath</text>
+  <path d="M57.5 200 L287.5 200 Q277.5 310 172.5 310 Q67.5 310 57.5 200 Z" fill="#bfdbfe" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="90.5" y="210" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="130.5" y="222" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="170.5" y="212" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="210.5" y="224" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="110.5" y="240" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="190.5" y="246" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="162.5" cy="172" rx="3" ry="3" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <ellipse cx="178.5" cy="172" rx="3" ry="3" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <ellipse cx="194.5" cy="172" rx="3" ry="3" fill="#6b7280" stroke="#374151" stroke-width="1"/>
+  <rect x="79" y="330" width="187" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="172.5" y="347" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Ice + cold water + salt</text>
+  <text x="172.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Lots of ice and a good handful of salt</text>
+  <text x="467.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">2. Spin the drink</text>
+  <rect x="443.5" y="150" width="48" height="110" rx="6" fill="#fca5a5" stroke="#374151" stroke-width="3"/>
+  <rect x="449.5" y="144" width="36" height="8" rx="3" fill="#e5e7eb" stroke="#374151" stroke-width="3"/>
+  <path d="M352.5 215 L582.5 215 Q572.5 325 467.5 325 Q362.5 325 352.5 215 Z" fill="#bfdbfe" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="395.5" y="240" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="505.5" y="244" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <rect x="440.5" y="262" width="24" height="24" rx="4" fill="#e0f2fe" stroke="#374151" stroke-width="2"/>
+  <path d="M417.5 135 Q467.5 100 517.5 135" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="467.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">3 to 5 minutes, then dry the can</text>
+</svg>

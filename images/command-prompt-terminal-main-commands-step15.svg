@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 354" role="img" aria-labelledby="command-prompt-terminal-main-commands-step15-t command-prompt-terminal-main-commands-step15-d">
+  <title id="command-prompt-terminal-main-commands-step15-t">The copy and cp commands make a second file and keep the original</title>
+  <desc id="command-prompt-terminal-main-commands-step15-d">Before: one file called hello.txt. After: hello.txt is still there and a new copy called backup.txt sits beside it. On Windows the command is copy hello.txt backup.txt, with the parts labelled: the command, the file to copy and the name for the copy. On a Mac the command is cp hello.txt backup.txt.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="460" height="354" fill="#ffffff"/>
+  <text x="230.0" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333333" font-weight="bold">Copy: the original stays where it is</text>
+  <rect x="8" y="44" width="170" height="120" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <text x="93" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#6b7280" font-weight="bold">Before</text>
+  <path d="M75 76 H101 L111 86 V122 H75 Z" fill="#ffffff" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M101 76 V86 H111" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><line x1="83" y1="99.0" x2="103" y2="99.0" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/><line x1="83" y1="107.28" x2="103" y2="107.28" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/>
+  <text x="93" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333">hello.txt</text>
+  <line x1="188" y1="104" x2="272" y2="104" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="230" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">copy</text>
+  <rect x="282" y="44" width="170" height="120" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <text x="367" y="66" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#6b7280" font-weight="bold">After</text>
+  <path d="M306 76 H332 L342 86 V122 H306 Z" fill="#ffffff" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M332 76 V86 H342" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><line x1="314" y1="99.0" x2="334" y2="99.0" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/><line x1="314" y1="107.28" x2="334" y2="107.28" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/>
+  <text x="324" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333">hello.txt</text>
+  <rect x="366" y="72" width="80" height="84" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <path d="M388 76 H414 L424 86 V122 H388 Z" fill="#ffffff" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M414 76 V86 H424" fill="none" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><line x1="396" y1="99.0" x2="416" y2="99.0" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/><line x1="396" y1="107.28" x2="416" y2="107.28" stroke="#9ca3af" stroke-width="2" stroke-linecap="round"/>
+  <text x="406" y="148" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333">backup.txt</text>
+  <text x="406" y="184" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b45309" font-weight="bold">the new copy</text>
+  <rect x="8" y="202" width="92" height="26" rx="13" fill="#1d4ed8"/><text x="54.0" y="220.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Windows</text>
+  <rect x="104" y="198" width="260.0" height="34" rx="6" fill="#1f2937"/>
+  <text x="114" y="221" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="240.0" lengthAdjust="spacing">copy hello.txt backup.txt</text>
+  <line x1="114.0" y1="242" x2="148.4" y2="242" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <text x="131.2" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">command</text>
+  <line x1="162.0" y1="242" x2="244.4" y2="242" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <text x="203.2" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">file to</text>
+  <text x="203.2" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">copy</text>
+  <line x1="258.0" y1="242" x2="350.0" y2="242" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <text x="304.0" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">name for</text>
+  <text x="304.0" y="280" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">the copy</text>
+  <rect x="8" y="302" width="52" height="26" rx="13" fill="#374151"/><text x="34.0" y="320.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Mac</text>
+  <rect x="104" y="298" width="240.8" height="34" rx="6" fill="#1f2937"/>
+  <text x="114" y="321" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#e5e7eb" textLength="220.8" lengthAdjust="spacing">cp hello.txt backup.txt</text>
+  <text x="354.8" y="321" text-anchor="start" font-family="sans-serif" font-size="14" fill="#4b5563">same idea</text>
+</svg>

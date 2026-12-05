@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" role="img" aria-labelledby="top-up-car-washer-fluid-step9-t top-up-car-washer-fluid-step9-d">
+  <title id="top-up-car-washer-fluid-step9-t">Testing the washers</title>
+  <desc id="top-up-car-washer-fluid-step9-d">On the left, a steering wheel with a stalk lever beside it and an arrow showing the stalk is pulled towards you. On the right, a windscreen with two jets spraying fluid up onto the glass and a wiper sweeping across it, with a tick. A note says the stalk is usually on the right or left of the steering wheel.</desc>
+  <rect width="520" height="320" fill="#ffffff"/>
+  <circle cx="110" cy="140" r="62" fill="none" stroke="#334155" stroke-width="14"/>
+  <circle cx="110" cy="140" r="20" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="48" y1="140" x2="90" y2="140" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <line x1="130" y1="140" x2="172" y2="140" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <path d="M172 128 L240 118" fill="none" stroke="#0f6b6b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="118" r="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="1"/>
+  <line x1="238" y1="150" x2="185.87241120712648" y2="158.4076756117538" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="176,160 184.91701657417875,152.4842288874779 186.8278058400742,164.3311223360297" fill="#0f6b6b"/>
+  <text x="120" y="40" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Pull the washer stalk</text>
+  <text x="120" y="57" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">towards you</text>
+  <text x="110" y="232" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">It is usually on the right or</text>
+  <text x="110" y="246" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#475569">left of the steering wheel.</text>
+  <path d="M290 250 L305 70 L500 70 L500 250 Z" fill="#bfdbfe" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="370" cy="245" r="4" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <line x1="370" y1="240" x2="360" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <line x1="370" y1="240" x2="370" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <line x1="370" y1="240" x2="380" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <circle cx="430" cy="245" r="4" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <line x1="430" y1="240" x2="420" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <line x1="430" y1="240" x2="430" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <line x1="430" y1="240" x2="440" y2="190" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 5"/>
+  <path d="M330 250 Q400 150 470 250" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="290" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Fluid sprays on the glass</text>
+  <text x="400" y="306" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">and the wipers sweep</text>
+  <circle cx="500" cy="52" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M488 53 L497 63 L514 41" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

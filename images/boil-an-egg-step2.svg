@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="92 4 406 242" role="img" aria-labelledby="boil-an-egg-step2-t boil-an-egg-step2-d">
+  <title id="boil-an-egg-step2-t">Eggs in a saucepan covered with water</title>
+  <desc id="boil-an-egg-step2-d">Three eggs on the bottom of a saucepan with water above them. A measuring arrow shows the water is about 2 centimetres deeper than the tops of the eggs.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Cover the eggs with about 2 cm of water</text>
+  <rect x="160.0" y="90" width="200" height="140" rx="8" fill="#c3ccd2" stroke="#555" stroke-width="4"/>
+  <rect x="360.0" y="102" width="34" height="12" rx="4" fill="#444"/>
+  <rect x="164.0" y="100" width="192" height="126" rx="5" fill="#bfe3f5"/>
+  <path d="M162 100 L358 100" stroke="#3b7ea1" stroke-width="3" stroke-dasharray="7 5"/>
+  <ellipse cx="225" cy="205" rx="17" ry="22" fill="#f3e7d3" stroke="#a88a58" stroke-width="3"/>
+  <ellipse cx="262" cy="205" rx="17" ry="22" fill="#f3e7d3" stroke="#a88a58" stroke-width="3"/>
+  <ellipse cx="299" cy="205" rx="17" ry="22" fill="#f3e7d3" stroke="#a88a58" stroke-width="3"/>
+  <line x1="400" y1="100" x2="400" y2="180" stroke="#9a4f00" stroke-width="3"/>
+  <path d="M390 108 L400 100 L410 108 M390 172 L400 183 L410 172" fill="none" stroke="#9a4f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="440" y="138" text-anchor="start" font-family="sans-serif" font-size="15" fill="#9a4f00" font-weight="bold">About</text>
+  <text x="440" y="158" text-anchor="start" font-family="sans-serif" font-size="15" fill="#9a4f00" font-weight="bold">2 cm</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="make-macaroni-cheese-t make-macaroni-cheese-d">
+  <title id="make-macaroni-cheese-t">Macaroni cheese in three steps</title>
+  <desc id="make-macaroni-cheese-d">Three panels. 1: a saucepan of smooth white sauce. 2: a spoon coated with sauce with a finger line across it. 3: a bowl of cheesy macaroni sauce.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="38" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333333" font-weight="bold">Macaroni cheese in three steps</text>
+  <rect x="10" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="32" cy="88" r="14" fill="#0f6b6b"/><text x="32" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">1</text>
+  <g transform="translate(10 118) scale(0.95)"><rect x="23" y="73" width="12" height="10" rx="3" fill="#4b5563"/><rect x="145" y="73" width="12" height="10" rx="3" fill="#4b5563"/><circle cx="90" cy="78" r="58" fill="#9ca3af" stroke="#4b5563" stroke-width="3"/><circle cx="90" cy="78" r="52" fill="#cbd5e1"/><circle cx="90" cy="78" r="47.43" fill="#f6e9c0"/><ellipse cx="74.7" cy="62.7" rx="15.3" ry="5.1" fill="#fffbe9" transform="rotate(-20 74.7 62.7)"/></g>
+  <text x="105" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Make a white sauce</text>
+  <text x="105" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">butter, flour, milk</text>
+  <rect x="225" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="247" cy="88" r="14" fill="#0f6b6b"/><text x="247" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">2</text>
+  <g transform="translate(225 118) scale(0.95)"><path d="M26 100 L120 60" fill="none" stroke="#b08a4c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="146" cy="52" rx="38" ry="26" fill="#d9c08a" stroke="#8a6a2b" stroke-width="3" transform="rotate(-20 146 52)"/><ellipse cx="146" cy="52" rx="32" ry="20" fill="#f6e9c0" transform="rotate(-20 146 52)"/><path d="M128 52 q18 -4 36 0" fill="none" stroke="#d9c08a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="12" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Draw a line with your finger</text><text x="100" y="134" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">The line stays clear = ready</text></g>
+  <text x="320" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">It coats the spoon</text>
+  <text x="320" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">the line stays</text>
+  <rect x="440" y="64" width="190" height="270" rx="10" fill="#f3f7f7" stroke="#cbd5e1" stroke-width="2"/>
+  <circle cx="462" cy="88" r="14" fill="#0f6b6b"/><text x="462" y="94" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#ffffff" font-weight="bold">3</text>
+  <g transform="translate(440 118) scale(0.95)"><circle cx="90" cy="78" r="58" fill="#e5e7eb" stroke="#6b7280" stroke-width="3"/><circle cx="90" cy="78" r="51" fill="#f9fafb"/><circle cx="90" cy="78" r="46.5" fill="#f5b83a"/><ellipse cx="75" cy="63" rx="15" ry="5" fill="#fde08a" transform="rotate(-20 75 63)"/></g>
+  <text x="535" y="298" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">Cheese off the heat</text>
+  <text x="535" y="318" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">then stir in the pasta</text>
+  <text x="320" y="392" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Serves 3 to 4. About 30 minutes.</text>
+</svg>

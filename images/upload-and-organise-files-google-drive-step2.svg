@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2 490 265" role="img" aria-labelledby="upload-and-organise-files-google-drive-step2-t upload-and-organise-files-google-drive-step2-d">
+  <title id="upload-and-organise-files-google-drive-step2-t">Creating a folder</title>
+  <desc id="upload-and-organise-files-google-drive-step2-d">A New button with a menu listing New folder, File upload and Folder upload, with New folder highlighted. An arrow leads to a name box containing Class 9 notes and a Create button.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Make a folder</text>
+  <rect x="30" y="45" width="110" height="38" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="85.0" y="69.25" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#ffffff" font-weight="bold">+ New</text>
+  <rect x="30" y="92" width="190" height="118" rx="6" fill="#ffffff" stroke="#555" stroke-width="3"/>
+  <rect x="36" y="102" width="178" height="30" rx="4" fill="#e6f1f5"/>
+  <text x="50" y="123" text-anchor="start" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">New folder</text>
+  <text x="50" y="156" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">File upload</text>
+  <text x="50" y="189" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Folder upload</text>
+  <line x1="235" y1="125" x2="265" y2="125" stroke="#9a4f00" stroke-width="3" stroke-linecap="round"/>
+  <path d="M254.5 130.8 L265 125 L254.5 119.2" fill="none" stroke="#9a4f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="275" y="115" text-anchor="start" font-family="sans-serif" font-size="13" fill="#8a959c" font-weight="bold">Name it</text>
+  <rect x="275" y="122" width="215" height="34" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="285" y="144.0" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">Class 9 notes</text>
+  <rect x="390" y="170" width="100" height="34" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="440.0" y="191.9" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">Create</text>
+  <text x="260" y="250" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">Click New, then New folder. Name it, then click Create</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 14 470 235" role="img" aria-labelledby="replace-car-key-fob-battery-step4-t replace-car-key-fob-battery-step4-d">
+  <title id="replace-car-key-fob-battery-step4-t">Opening the fob at the notch</title>
+  <desc id="replace-car-key-fob-battery-step4-d">A car key fob with a flat screwdriver tip in the notch on its seam and a curved arrow showing a gentle twist. Text says put the tip in the notch, twist the screwdriver gently and work along the seam. A red note says not to lever against the circuit board inside and to remove any tiny screw first.</desc>
+  <rect width="520" height="250" fill="#ffffff"/>
+  <rect x="70" y="30" width="130" height="180" rx="40" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <circle cx="113.0" cy="74" r="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="157.0" cy="74" r="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="135.0" cy="116" r="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="76" y1="148.8" x2="194" y2="148.8" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polygon points="70,143 78,136 78,150" fill="#334155"/>
+  <line x1="72" y1="143" x2="34" y2="196" stroke="#94a3b8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="34" y1="196" x2="14" y2="228" stroke="#334155" stroke-width="14" stroke-linecap="round"/>
+  <line x1="34" y1="196" x2="14" y2="228" stroke="#fbbf24" stroke-width="9" stroke-linecap="round"/>
+  <path d="M45.6 134.1 A26 26 0 0 1 65.5 117.4" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polygon points="69.4,116.7 56.7,125.0 54.6,113.2" fill="#0f6b6b"/>
+  <text x="135" y="232" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Notch in the seam</text>
+  <text x="250" y="80" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">1  Put the tip in the notch.</text>
+  <text x="250" y="108" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">2  Twist the screwdriver gently.</text>
+  <text x="250" y="136" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">3  Work along the seam.</text>
+  <text x="250" y="185" text-anchor="start" font-family="sans-serif" font-size="12" fill="#b91c1c">Do not lever against the circuit</text>
+  <text x="250" y="201" text-anchor="start" font-family="sans-serif" font-size="12" fill="#b91c1c">board inside. If you see a tiny screw,</text>
+  <text x="250" y="217" text-anchor="start" font-family="sans-serif" font-size="12" fill="#b91c1c">remove it first.</text>
+</svg>

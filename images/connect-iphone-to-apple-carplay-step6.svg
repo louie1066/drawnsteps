@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" role="img" aria-labelledby="connect-iphone-to-apple-carplay-step6-t connect-iphone-to-apple-carplay-step6-d">
+  <title id="connect-iphone-to-apple-carplay-step6-t">The wireless set-up path on the iPhone</title>
+  <desc id="connect-iphone-to-apple-carplay-step6-d">A row of five boxes joined by arrows reading Settings, General, CarPlay, Available Cars and Your car, with the heading for cars that only connect wirelessly. Text says to first press and hold the voice button on the steering wheel or put the car's stereo into wireless or Bluetooth pairing mode. A note says that if the car also has a USB port, plug in once and the iPhone may offer wireless CarPlay for the next drives.</desc>
+  <rect width="520" height="250" fill="#ffffff"/>
+  <text x="260" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Cars that only connect wirelessly: on your iPhone, go to</text>
+  <rect x="16" y="60" width="80" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="56.0" y="87" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Settings</text>
+  <line x1="97" y1="82" x2="101.0" y2="82.0" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/><polygon points="111,82 101.0,88.0 101.0,76.0" fill="#0f6b6b"/>
+  <rect x="112" y="60" width="80" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="152.0" y="87" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">General</text>
+  <line x1="193" y1="82" x2="197.0" y2="82.0" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/><polygon points="207,82 197.0,88.0 197.0,76.0" fill="#0f6b6b"/>
+  <rect x="208" y="60" width="80" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="248.0" y="87" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">CarPlay</text>
+  <line x1="289" y1="82" x2="293.0" y2="82.0" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/><polygon points="303,82 293.0,88.0 293.0,76.0" fill="#0f6b6b"/>
+  <rect x="304" y="60" width="104" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="356.0" y="87" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Available Cars</text>
+  <line x1="409" y1="82" x2="413.0" y2="82.0" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/><polygon points="423,82 413.0,88.0 413.0,76.0" fill="#0f6b6b"/>
+  <rect x="424" y="60" width="80" height="44" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="464.0" y="87" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Your car</text>
+  <text x="260" y="150" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">First, press and hold the voice button on the steering wheel,</text>
+  <text x="260" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">or put the car's stereo into wireless or Bluetooth pairing mode.</text>
+  <text x="260" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">If your car also has a USB port, plug in once.</text>
+  <text x="260" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">The iPhone may offer wireless CarPlay for your next drives.</text>
+</svg>

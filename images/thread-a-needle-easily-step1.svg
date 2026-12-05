@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="thread-a-needle-easily-step1-t thread-a-needle-easily-step1-d">
+  <title id="thread-a-needle-easily-step1-t">Frayed thread end compared with a clean cut end</title>
+  <desc id="thread-a-needle-easily-step1-d">Two thread ends side by side. On the left a frayed end with a cross and the words hard to thread. On the right a clean angled cut with a tick and the words easy to thread.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Cut the thread end cleanly</text>
+  <text x="150" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334155" font-weight="bold">Frayed end</text>
+  <polygon points="60,155 140,155 140,165 60,165" fill="#b91c1c"/>
+  <line x1="140" y1="160" x2="170" y2="148" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="160" x2="170" y2="156" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="160" x2="170" y2="164" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="160" x2="170" y2="172" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="205" x2="160" y2="225" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/><line x1="140" y1="225" x2="160" y2="205" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+  <text x="150" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Hard to thread</text>
+  <text x="380" y="80" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334155" font-weight="bold">Clean angled cut</text>
+  <polygon points="290,155 392,155 408,165 290,165" fill="#b91c1c"/>
+  <path d="M368 215 L377 225 L394 203" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Easy to thread</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 9 592 410" role="img" aria-labelledby="back-up-phone-photos-google-photos-title back-up-phone-photos-google-photos-desc">
+  <title id="back-up-phone-photos-google-photos-title">Phone photos backed up to a Google Account</title>
+  <desc id="back-up-phone-photos-google-photos-desc">A phone with four photo thumbnails and the label Backup on, an arrow to a cloud labelled Your Google Account, and arrows to a computer and a tablet showing the same photos. Notes say the same photos appear on every device you sign in to, and to wait for Backup complete before deleting photos from the phone.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320.0" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333" font-weight="bold">Backing up your phone photos</text>
+  <rect x="40" y="100" width="90" height="165" rx="14" fill="#e9eef0" stroke="#444" stroke-width="4"/>
+  <rect x="48" y="120" width="74" height="125" rx="4" fill="#ffffff" stroke="#9aa7b0" stroke-width="2"/>
+  <rect x="54" y="128" width="30" height="32" rx="3" fill="#9ec5d8"/>
+  <rect x="90" y="128" width="30" height="32" rx="3" fill="#e6c28a"/>
+  <rect x="54" y="168" width="30" height="32" rx="3" fill="#a8cfa0"/>
+  <rect x="90" y="168" width="30" height="32" rx="3" fill="#d3a6c4"/>
+  <text x="85" y="295" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Backup on</text>
+  <line x1="140" y1="180" x2="215" y2="180" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M204.5 185.8 L215 180 L204.5 174.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g><circle cx="237" cy="181" r="38" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><circle cx="289" cy="163" r="50" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><circle cx="347" cy="175" r="41" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><rect x="237" y="177" width="110" height="41" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/></g>
+  <g><circle cx="237" cy="181" r="38" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><circle cx="289" cy="163" r="50" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><circle cx="347" cy="175" r="41" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><rect x="237" y="177" width="110" height="41" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/></g>
+  <text x="300" y="160" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Your Google</text>
+  <text x="300" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Account</text>
+  <line x1="385" y1="160" x2="455" y2="130" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M447.6 139.4 L455 130 L443.1 128.9" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="385" y1="195" x2="455" y2="235" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M443.0 234.8 L455 235 L448.7 224.8" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="460" y="90" width="140" height="90" rx="6" fill="#e9eef0" stroke="#444" stroke-width="4"/>
+  <rect x="500" y="180" width="60" height="10" rx="3" fill="#cfd6da" stroke="#444" stroke-width="2"/>
+  <rect x="480" y="235" width="100" height="80" rx="8" fill="#e9eef0" stroke="#444" stroke-width="4"/>
+  <rect x="476" y="106" width="36" height="40" rx="3" fill="#9ec5d8"/>
+  <rect x="492" y="252" width="24" height="26" rx="3" fill="#9ec5d8"/>
+  <rect x="518" y="106" width="36" height="40" rx="3" fill="#e6c28a"/>
+  <rect x="520" y="252" width="24" height="26" rx="3" fill="#e6c28a"/>
+  <rect x="560" y="106" width="36" height="40" rx="3" fill="#a8cfa0"/>
+  <rect x="548" y="252" width="24" height="26" rx="3" fill="#a8cfa0"/>
+  <text x="530" y="215" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333" font-weight="bold">Computer</text>
+  <text x="530" y="335" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333" font-weight="bold">Tablet</text>
+  <text x="320" y="372" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Same photos on every device you sign in to.</text>
+  <text x="320" y="402" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#9a4f00" font-weight="bold">Wait for Backup complete before deleting photos from the phone.</text>
+</svg>

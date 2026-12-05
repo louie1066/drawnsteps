@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 6 363 273" role="img" aria-labelledby="fold-a-fitted-sheet-step2-t fold-a-fitted-sheet-step2-d">
+  <title id="fold-a-fitted-sheet-step2-t">Hands inside the two corners along one short edge</title>
+  <desc id="fold-a-fitted-sheet-step2-d">A fitted sheet with two corner pockets along the top edge each held by a hand, shown as an orange semicircle, with the rest of the sheet hanging down.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Hold two corners</text>
+  <rect x="130" y="90" width="260" height="140" rx="4" fill="#e0e7ff" stroke="#374151" stroke-width="3"/>
+  <line x1="130" y1="90" x2="390" y2="90" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="130" cy="90" r="20" fill="#fdba74" stroke="#374151" stroke-width="3"/>
+  <circle cx="130" cy="90" r="8" fill="#fff"/>
+  <circle cx="390" cy="90" r="20" fill="#fdba74" stroke="#374151" stroke-width="3"/>
+  <circle cx="390" cy="90" r="8" fill="#fff"/>
+  <rect x="161.08" y="46" width="197.84" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="260" y="63" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Hands inside the corners</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">Along one short edge, sheet hanging down</text>
+</svg>

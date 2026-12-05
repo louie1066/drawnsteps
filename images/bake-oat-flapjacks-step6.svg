@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="61 2 397 298" role="img" aria-labelledby="bake-oat-flapjacks-s4-t bake-oat-flapjacks-s4-d">
+  <title id="bake-oat-flapjacks-s4-t">Press down firmly and level</title>
+  <desc id="bake-oat-flapjacks-s4-d">A square baking tin of oat mixture seen from above with a spoon pressing it down and an arrow pointing down.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Press down firmly and level</text>
+  <g transform="translate(90 42) scale(1.7)"><rect x="30" y="14" width="140" height="112" rx="6" fill="#9ca3af" stroke="#4b5563" stroke-width="3"/><rect x="40" y="24" width="120" height="92" rx="3" fill="#d9a441" stroke="#3a2412" stroke-width="2"/><rect x="84" y="48" width="32" height="18" rx="3" fill="#e5e7eb" stroke="#555" stroke-width="2"/><line x1="100" y1="6" x2="100" y2="43" stroke="#9a4f00" stroke-width="3" stroke-linecap="round"/><polygon points="100,46 103.5,39.0 96.5,39.0" fill="#9a4f00"/><text x="100" y="142" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Press firmly</text></g>
+</svg>

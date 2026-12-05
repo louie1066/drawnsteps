@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 12 484 338" role="img" aria-labelledby="check-car-tyre-pressure-step5-t check-car-tyre-pressure-step5-d">
+  <title id="check-car-tyre-pressure-step5-t">Pressing the gauge onto the valve</title>
+  <desc id="check-car-tyre-pressure-step5-d">Two pictures side by side. On the left, labelled wrong, a pressure gauge pushed onto the valve at a slant, with red hissing marks showing air escaping and a cross. On the right, labelled right, the gauge pushed straight onto the valve, with a note that there is one short hiss and then it stops, and a tick.</desc>
+  <rect width="520" height="350" fill="#ffffff"/>
+  <rect x="40" y="300" width="90" height="40" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+  <rect x="64" y="270" width="22" height="32" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <g transform="rotate(22 75 274)">
+  <rect x="61" y="220" width="30" height="56" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="68" y="160" width="16" height="60" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <circle cx="76" cy="130" r="32" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <line x1="76" y1="130" x2="92" y2="112" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <rect x="300" y="300" width="90" height="40" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+  <rect x="324" y="270" width="22" height="32" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <g transform="rotate(0 335 274)">
+  <rect x="321" y="220" width="30" height="56" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="328" y="160" width="16" height="60" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <circle cx="336" cy="130" r="32" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <line x1="336" y1="130" x2="352" y2="112" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="150" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#b91c1c" font-weight="bold">Wrong</text>
+  <text x="410" y="40" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1d6f3a" font-weight="bold">Right</text>
+  <text x="150" y="68" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Tilted: air keeps hissing out</text>
+  <text x="410" y="68" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Straight on and firm:</text>
+  <text x="410" y="84" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">one short hiss, then it stops</text>
+  <text x="190" y="242" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b91c1c" font-weight="bold">ssssss</text>
+  <text x="222" y="226" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">ssss</text>
+  <circle cx="150" cy="328" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="143" y1="321" x2="157" y2="335" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="143" y1="335" x2="157" y2="321" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="410" cy="328" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M398 329 L407 339 L424 317" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

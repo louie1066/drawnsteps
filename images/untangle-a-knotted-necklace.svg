@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="untangle-a-knotted-necklace-t untangle-a-knotted-necklace-d">
+  <title id="untangle-a-knotted-necklace-t">A drop of oil, then two pins</title>
+  <desc id="untangle-a-knotted-necklace-d">A tangled chain with a single drop of oil above the knot. A second panel shows two pins pushed into the knot from either side with arrows pulling the chain apart.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="36" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#333333">Untangle a knotted chain</text>
+  <rect x="30" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <rect x="325" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <text x="172.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">1. A drop of oil</text>
+  <path d="M82.5 240 C112.5 170 152.5 300 182.5 230 S252.5 180 262.5 250" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92.5 260 C142.5 200 202.5 290 242.5 250" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="172.5" cy="245" rx="14" ry="12" fill="none" stroke="#374151" stroke-width="3"/>
+  <path d="M172.5 152 Q178.5 162 172.5 168 Q166.5 162 172.5 152 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="172.5" y="330" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">On the knot only</text>
+  <text x="172.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Lay it flat on a plate</text>
+  <text x="467.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">2. Tease with two pins</text>
+  <ellipse cx="467.5" cy="240" rx="16" ry="12" fill="none" stroke="#374151" stroke-width="3"/>
+  <line x1="367.5" y1="240" x2="451.5" y2="240" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+  <line x1="483.5" y1="240" x2="567.5" y2="240" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+  <line x1="397.5" y1="190" x2="461.5" y2="232" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+  <line x1="537.5" y1="190" x2="473.5" y2="232" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+  <line x1="417.5" y1="280" x2="377.5" y2="280" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="517.5" y1="280" x2="557.5" y2="280" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="467.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Pull the loops apart, gently</text>
+</svg>

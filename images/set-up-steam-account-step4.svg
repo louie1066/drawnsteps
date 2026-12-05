@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 4 488 276" role="img" aria-labelledby="set-up-steam-account-step4-t set-up-steam-account-step4-d">
+  <title id="set-up-steam-account-step4-t">Verifying the email</title>
+  <desc id="set-up-steam-account-step4-d">An email envelope on the left with an arrow to a browser window on the right. A note says click the link in the email, then go back to the sign-up tab, which must stay open. A second note says to check the spam folder if the email is missing.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Verify your email, then go back</text>
+  <rect x="40" y="80" width="130" height="90" rx="6" fill="#fff7e0" stroke="#9a7a20" stroke-width="3"/>
+  <path d="M44 86 L105.0 129.5 L166 86" fill="none" stroke="#9a7a20" stroke-width="3" stroke-linejoin="round"/>
+  <text x="105" y="195" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Email from Steam</text>
+  <text x="105" y="216" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9a4f00" font-weight="bold">Not there? Check spam</text>
+  <line x1="185" y1="125" x2="285" y2="125" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M274.5 130.8 L285 125 L274.5 119.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="235" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">click link</text>
+  <rect x="300" y="70" width="190" height="130" rx="8" fill="#f6f8f9" stroke="#555" stroke-width="3"/>
+  <rect x="300" y="70" width="190" height="26" rx="8" fill="#d7dde1" stroke="#555" stroke-width="3"/>
+  <text x="395" y="125" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333" font-weight="bold">Sign-up tab</text>
+  <text x="395" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">keep this open</text>
+  <text x="395" y="172" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Then choose a name</text>
+  <text x="395" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">and password</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#a3302a" font-weight="bold">Do not close the original sign-up tab</text>
+</svg>

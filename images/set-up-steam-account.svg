@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="set-up-steam-account-title set-up-steam-account-desc">
+  <title id="set-up-steam-account-title">Four stages of setting up a Steam account</title>
+  <desc id="set-up-steam-account-desc">Four numbered stages in a row, joined by arrows: 1, sign up with an email address; 2, verify the link Steam emails you; 3, choose an account name and a password; 4, turn on Steam Guard on your phone. A note says account names cannot be changed.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="40" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#333" font-weight="bold">Setting up Steam: four stages</text>
+  <rect x="14" y="80" width="132" height="190" rx="12" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="32" y="112" width="96" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="42" y="133" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">email</text>
+  <rect x="32" y="152" width="96" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="42" y="173" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">country</text>
+  <rect x="32" y="196" width="96" height="34" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="80" y="219" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Continue</text>
+  <text x="80" y="300" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333" font-weight="bold">1. Sign up</text>
+  <text x="80" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">email address</text>
+  <rect x="174" y="80" width="132" height="190" rx="12" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="195" y="120" width="90" height="62" rx="6" fill="#fff7e0" stroke="#9a7a20" stroke-width="3"/>
+  <path d="M199 126 L240.0 154.1 L281 126" fill="none" stroke="#9a7a20" stroke-width="3" stroke-linejoin="round"/>
+  <text x="240" y="225" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">click link</text>
+  <text x="240" y="300" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333" font-weight="bold">2. Verify</text>
+  <text x="240" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">click emailed link</text>
+  <rect x="334" y="80" width="132" height="190" rx="12" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="352" y="112" width="96" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="362" y="133" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">name</text>
+  <rect x="352" y="152" width="96" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="362" y="173" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">password</text>
+  <rect x="352" y="196" width="96" height="34" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="400" y="219" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Done</text>
+  <text x="400" y="300" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333" font-weight="bold">3. Choose</text>
+  <text x="400" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">name + password</text>
+  <rect x="494" y="80" width="132" height="190" rx="12" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="530" y="102" width="60" height="140" rx="14" fill="#e9eef0" stroke="#444" stroke-width="4"/>
+  <rect x="538" y="124" width="44" height="96" rx="4" fill="#ffffff" stroke="#9aa7b0" stroke-width="2"/>
+  <text x="560" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0f6b6b" font-weight="bold">123 456</text>
+  <text x="560" y="300" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333" font-weight="bold">4. Protect</text>
+  <text x="560" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Steam Guard on phone</text>
+  <line x1="150" y1="175" x2="166" y2="175" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M155.5 180.8 L166 175 L155.5 169.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="310" y1="175" x2="326" y2="175" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M315.5 180.8 L326 175 L315.5 169.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="470" y1="175" x2="486" y2="175" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M475.5 180.8 L486 175 L475.5 169.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="358" width="440" height="54" rx="8" fill="#fdf1ee" stroke="#a3302a" stroke-width="3"/>
+  <text x="320" y="382" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#a3302a" font-weight="bold">Your account name cannot be changed later.</text>
+  <text x="320" y="402" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#a3302a">Never share your password or a Steam Guard code.</text>
+</svg>

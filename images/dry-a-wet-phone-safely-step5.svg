@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="dry-a-wet-phone-safely-step5-t dry-a-wet-phone-safely-step5-d">
+  <title id="dry-a-wet-phone-safely-step5-t">A bowl of rice crossed out and a phone left in open air with a tick</title>
+  <desc id="dry-a-wet-phone-safely-step5-d">On the left a bowl of rice with a red cross and the words rice does not help. On the right a phone standing in open air with a tick and the words dry, airy place, at least 24 hours.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Dry in open air, not in rice</text>
+  <path d="M70 160 Q70 230 140 230 Q210 230 210 160 Z" fill="#fef3c7" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="100" cy="200" rx="7" ry="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" transform="rotate(20 100 200)"/>
+  <ellipse cx="130" cy="190" rx="7" ry="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" transform="rotate(20 130 190)"/>
+  <ellipse cx="160" cy="205" rx="7" ry="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" transform="rotate(20 160 205)"/>
+  <ellipse cx="120" cy="215" rx="7" ry="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" transform="rotate(20 120 215)"/>
+  <ellipse cx="180" cy="195" rx="7" ry="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" transform="rotate(20 180 195)"/>
+  <line x1="130" y1="110" x2="150" y2="130" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/><line x1="130" y1="130" x2="150" y2="110" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+  <text x="140" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Rice does not help</text>
+  <rect x="340" y="90" width="70" height="130" rx="14" fill="#f1f5f9" stroke="#334155" stroke-width="4"/>
+  <rect x="348" y="108" width="54" height="90" rx="4" fill="#e0f2fe" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="375.0" cy="209" r="4" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <path d="M363 55 L372 65 L389 43" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="375" y="268" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Dry, airy place</text>
+  <text x="375" y="286" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">at least 24 hours</text>
+</svg>

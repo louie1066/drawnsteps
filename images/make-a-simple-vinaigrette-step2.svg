@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="94 2 349 262" role="img" aria-labelledby="make-a-simple-vinaigrette-s2-t make-a-simple-vinaigrette-s2-d">
+  <title id="make-a-simple-vinaigrette-s2-t">Three parts oil to one part vinegar</title>
+  <desc id="make-a-simple-vinaigrette-s2-d">Two horizontal bars. The oil bar is three times as long as the vinegar bar. A note says this is 6 tablespoons of oil to 2 tablespoons of vinegar.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Three parts oil to one part vinegar</text>
+  <g transform="translate(90 42) scale(1.7)"><text x="10" y="39" text-anchor="start" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Oil</text><rect x="78" y="22" width="120" height="26" rx="4" fill="#f5d76a" stroke="#555" stroke-width="2"/><text x="10" y="77" text-anchor="start" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Vinegar</text><rect x="78" y="60" width="40" height="26" rx="4" fill="#d9a0a8" stroke="#555" stroke-width="2"/><rect x="78" y="130" width="0" height="0" fill="none"/><text x="100" y="120" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">6 tablespoons : 2 tablespoons</text></g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 22 547 411" role="img" aria-labelledby="microwave-title microwave-desc">
+  <title id="microwave-title">Microwave with a bowl of vinegar water steaming inside</title>
+  <desc id="microwave-desc">Front view of a microwave with its door closed. A bowl of water and vinegar sits inside on the turntable, and steam rises to loosen dried food.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Heat a bowl of water with vinegar for 3 to 5 minutes</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Leave the door closed for 5 minutes, then wipe</text>
+  <!-- microwave body -->
+  <rect x="120" y="100" width="400" height="280" fill="#e5e7eb" stroke="#444" stroke-width="8" rx="6"/>
+  <!-- window -->
+  <rect x="150" y="130" width="280" height="220" fill="#f9fafb" stroke="#444" stroke-width="4"/>
+  <!-- turntable -->
+  <ellipse cx="290" cy="320" rx="120" ry="16" fill="#d1d5db" stroke="#666" stroke-width="2"/>
+  <!-- bowl -->
+  <path d="M230 270 L350 270 Q345 310 290 310 Q235 310 230 270 Z" fill="#9fd3f0" stroke="#333" stroke-width="3"/>
+  <!-- steam -->
+  <path d="M255 250 Q245 230 255 210 Q265 190 255 170" fill="none" stroke="#9ca3af" stroke-width="4" stroke-linecap="round"/>
+  <path d="M290 250 Q280 230 290 210 Q300 190 290 165" fill="none" stroke="#9ca3af" stroke-width="4" stroke-linecap="round"/>
+  <path d="M325 250 Q315 230 325 210 Q335 190 325 170" fill="none" stroke="#9ca3af" stroke-width="4" stroke-linecap="round"/>
+  <!-- control panel -->
+  <rect x="445" y="130" width="60" height="220" fill="#d1d5db" stroke="#444" stroke-width="3"/>
+  <circle cx="475" cy="170" r="14" fill="#ffffff" stroke="#444" stroke-width="3"/>
+  <rect x="455" y="210" width="40" height="20" fill="#444"/>
+  <rect x="455" y="250" width="40" height="20" fill="#444"/>
+  <rect x="455" y="290" width="40" height="20" fill="#444"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 312" role="img" aria-labelledby="strike-a-snooker-ball-straight-t strike-a-snooker-ball-straight-d">
+  <title id="strike-a-snooker-ball-straight-t">A good snooker shot position, side view</title>
+  <desc id="strike-a-snooker-ball-straight-d">Side view of a right-handed player bent over a snooker table. The cue is nearly level and points at the middle of the white ball. The chin is just above the cue, the cue forearm hangs straight down from the elbow, the bridge hand rests firmly on the cloth, the back leg is straight and the front leg is bent. A red ball sits beyond the white.</desc>
+  <rect width="520" height="312" fill="#ffffff"/>
+  <rect x="0" y="282" width="520" height="28" rx="0" fill="#f1f5f9" stroke="#f1f5f9" stroke-width="0"/>
+  <line x1="10" y1="282" x2="510" y2="282" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="190" y="215" width="14" height="67" rx="0" fill="#a8a29e" stroke="#78716c" stroke-width="2"/>
+  <rect x="480" y="215" width="14" height="67" rx="0" fill="#a8a29e" stroke="#78716c" stroke-width="2"/>
+  <rect x="165" y="190" width="335" height="26" rx="3" fill="#d6c3a0" stroke="#a16207" stroke-width="2.5"/>
+  <rect x="165" y="184" width="335" height="8" rx="0" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+  <rect x="165" y="176" width="14" height="16" rx="3" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+  <circle cx="300" cy="175" r="9" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="297.3" cy="171.85" r="1.6199999999999999" fill="#ffffff" stroke="#ffffff" stroke-width="0.5"/>
+  <circle cx="372" cy="175" r="9" fill="#dc2626" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="369.3" cy="171.85" r="1.6199999999999999" fill="#ffffff" stroke="#ffffff" stroke-width="0.5"/>
+  <path d="M226 184 Q238 160 258 161 Q278 160 290 184 Z" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 172 L40 282" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 172 L112 228 L100 282" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="100" y1="282" x2="122" y2="282" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+  <line x1="40" y1="282" x2="62" y2="282" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+  <path d="M62 172 L152 126" fill="none" stroke="#334155" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M152 126 L206 160 L250 183" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M152 126 L108 132 L108 172" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="29.9,173.5 291.0,177.0 291.0,173.0 30.1,164.5" fill="#b45309" stroke="#78350f" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="285.0,176.9 291.0,177.0 291.0,173.0 285.0,172.9" fill="#2563eb" stroke="#1e3a8a" stroke-width="1"/>
+  <circle cx="108" cy="172" r="7" fill="#fcd9b6" stroke="#92400e" stroke-width="2"/>
+  <path d="M152 126 L168 140" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="150" r="14" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">What a good shot position looks like</text>
+  <text x="88" y="60" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Forearm hangs</text>
+  <text x="88" y="76" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">straight down</text>
+  <line x1="88" y1="84" x2="108" y2="150" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="108" cy="150" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="238" y="60" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Chin just above</text>
+  <text x="238" y="76" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">the cue</text>
+  <line x1="214" y1="84" x2="183" y2="138" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="183" cy="138" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="360" y="100" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Firm bridge hand</text>
+  <text x="360" y="116" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">on the cloth</text>
+  <line x1="330" y1="124" x2="276" y2="174" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="276" cy="174" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="34" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Cue as</text>
+  <text x="34" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">level as</text>
+  <text x="34" y="144" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">possible</text>
+  <line x1="34" y1="152" x2="44" y2="169" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="44" cy="169" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="310" y="155" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">White</text>
+  <text x="380" y="155" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Red</text>
+  <text x="122" y="302" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Back leg straight, front leg bent</text>
+</svg>

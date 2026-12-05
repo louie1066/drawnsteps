@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 2 475 285" role="img" aria-labelledby="stop-sharing-google-drive-file-step7-t stop-sharing-google-drive-file-step7-d">
+  <title id="stop-sharing-google-drive-file-step7-t">Saved copies stay with the person</title>
+  <desc id="stop-sharing-google-drive-file-step7-d">On the left, a cloud labelled Drive with a file and Sam crossed out to show access removed. On the right, Sam's computer holding a saved copy of the file. Notes say a saved copy stays with Sam, and to share only what you are happy for people to keep.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Removing access cannot take back saved copies</text>
+  <g><circle cx="81" cy="103" r="29" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><circle cx="122" cy="89" r="39" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><circle cx="166" cy="99" r="32" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/><rect x="81" y="101" width="85" height="32" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="8"/></g>
+  <g><circle cx="81" cy="103" r="29" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><circle cx="122" cy="89" r="39" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><circle cx="166" cy="99" r="32" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/><rect x="81" y="101" width="85" height="32" fill="#e6f1f5" stroke="#e6f1f5" stroke-width="0"/></g>
+  <text x="130" y="98" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Drive</text>
+  <path d="M80 160 L104 160 L114 170 L114 204 L80 204 Z" fill="#ffffff" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M104 160 L104 170 L114 170" fill="none" stroke="#3b6ea5" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="86" y="180" width="22" height="4" rx="2" fill="#3b6ea5"/><rect x="86" y="189" width="22" height="4" rx="2" fill="#3b6ea5"/>
+  <circle cx="175" cy="182" r="18" fill="#3b6ea5"/>
+  <text x="175" y="188.3" text-anchor="middle" font-family="sans-serif" font-size="17.099999999999998" fill="#ffffff" font-weight="bold">S</text>
+  <path d="M161 168 L189 196 M189 168 L161 196" stroke="#a3302a" stroke-width="5" stroke-linecap="round"/>
+  <text x="130" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">In Drive: access removed</text>
+  <rect x="300" y="70" width="190" height="130" rx="8" fill="#f6f8f9" stroke="#8a959c" stroke-width="3"/>
+  <path d="M375 95 L399 95 L409 105 L409 139 L375 139 Z" fill="#ffffff" stroke="#8a959c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M399 95 L399 105 L409 105" fill="none" stroke="#8a959c" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="381" y="115" width="22" height="4" rx="2" fill="#8a959c"/><rect x="381" y="124" width="22" height="4" rx="2" fill="#8a959c"/>
+  <text x="395" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Saved copy</text>
+  <text x="395" y="185" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">stays with Sam</text>
+  <text x="395" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">On Sam's computer</text>
+  <text x="260" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">Share only what you are happy for people to keep</text>
+</svg>

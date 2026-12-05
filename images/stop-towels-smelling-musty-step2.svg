@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="65 6 389 292" role="img" aria-labelledby="stop-towels-smelling-musty-step2-t stop-towels-smelling-musty-step2-d">
+  <title id="stop-towels-smelling-musty-step2-t">Spread the towel out on the rail</title>
+  <desc id="stop-towels-smelling-musty-step2-d">A towel hung wide open over a rail with a note to spread it out and not fold it.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Spread it out</text>
+  <line x1="100" y1="120" x2="420" y2="120" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
+  <line x1="100" y1="106" x2="100" y2="134" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
+  <line x1="420" y1="106" x2="420" y2="134" stroke="#374151" stroke-width="6" stroke-linecap="round"/>
+  <rect x="130" y="120" width="260" height="120" rx="6" fill="#bbf7d0" stroke="#374151" stroke-width="3"/>
+  <rect x="159.5" y="258" width="201" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="260" y="275" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Spread it out, not folded</text>
+</svg>

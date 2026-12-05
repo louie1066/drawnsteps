@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 5 474 293" role="img" aria-labelledby="check-car-coolant-level-step4-t check-car-coolant-level-step4-d">
+  <title id="check-car-coolant-level-step4-t">Reading the coolant level</title>
+  <desc id="check-car-coolant-level-step4-d">Three see-through coolant tanks, each with a MAX line near the top and a MIN line near the bottom. The first has the pink coolant below MIN, labelled too low, with a cross. The second has the coolant between the marks, labelled correct, with a tick. The third has the coolant above MAX, labelled do not add more, with a cross. A note says to look from the side at eye height.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <rect x="40" y="70" width="90" height="130" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="43" y="185.36" width="84" height="11.639999999999986" rx="8" fill="#f472b6" stroke="#f472b6" stroke-width="1"/>
+  <rect x="62.5" y="52" width="45.0" height="18" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="108" y1="84" x2="127" y2="84" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="136" y="89" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MAX</text>
+  <line x1="108" y1="182" x2="127" y2="182" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="136" y="187" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MIN</text>
+  <text x="95" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Too low</text>
+  <text x="95" y="246" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Top up needed</text>
+  <circle cx="85" cy="268" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="78" y1="261" x2="92" y2="275" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="78" y1="275" x2="92" y2="261" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="200" y="70" width="90" height="130" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="203" y="126.8" width="84" height="70.2" rx="8" fill="#f472b6" stroke="#f472b6" stroke-width="1"/>
+  <rect x="222.5" y="52" width="45.0" height="18" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="268" y1="84" x2="287" y2="84" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="296" y="89" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MAX</text>
+  <line x1="268" y1="182" x2="287" y2="182" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="296" y="187" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MIN</text>
+  <text x="255" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Between the marks</text>
+  <text x="255" y="246" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Correct</text>
+  <circle cx="245" cy="268" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M233 269 L242 279 L259 257" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="360" y="70" width="90" height="130" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="363" y="81.66" width="84" height="115.34" rx="8" fill="#f472b6" stroke="#f472b6" stroke-width="1"/>
+  <rect x="382.5" y="52" width="45.0" height="18" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="428" y1="84" x2="447" y2="84" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="456" y="89" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MAX</text>
+  <line x1="428" y1="182" x2="447" y2="182" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="456" y="187" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MIN</text>
+  <text x="415" y="228" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Above MAX</text>
+  <text x="415" y="246" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Do not add more</text>
+  <circle cx="405" cy="268" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="398" y1="261" x2="412" y2="275" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="398" y1="275" x2="412" y2="261" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Look at the level from the side, at eye height</text>
+</svg>

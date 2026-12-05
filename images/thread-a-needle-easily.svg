@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="thread-a-needle-easily-t thread-a-needle-easily-d">
+  <title id="thread-a-needle-easily-t">A needle with thread passing through its eye</title>
+  <desc id="thread-a-needle-easily-d">A needle lying on a plain grey card, with a red thread passing through the eye at one end. Labels mark the eye and the point.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">The thread goes through the eye</text>
+  <rect x="80" y="70" width="360" height="190" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M130 165 L400 165" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="386" cy="165" rx="10" ry="5" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <path d="M60 235 C130 235 200 160 386 165" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="386" y1="165" x2="440" y2="130" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="440" cy="130" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="440" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Eye</text>
+  <line x1="132" y1="165" x2="100" y2="120" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="100" cy="120" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="100" y="110" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Point</text>
+  <text x="260" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Thread, needle and a plain background</text>
+</svg>

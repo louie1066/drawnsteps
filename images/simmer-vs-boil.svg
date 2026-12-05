@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" role="img" aria-labelledby="sb-t sb-d">
+  <title id="sb-t">Simmer, gentle boil and rolling boil</title>
+  <desc id="sb-d">Three pans of water. Simmer: a few small bubbles rise now and then, low flame. Gentle boil: steady bubbles break the surface, medium flame. Rolling boil: big bubbles that keep going when stirred, high flame. A note says to turn the heat down until you see the bubbles you want.</desc>
+  <rect width="520" height="280" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">How hot is the water? Look at the bubbles</text>
+  <rect x="32" y="70" width="116" height="84" rx="6" fill="#e6f2f2" stroke="#475569" stroke-width="3"/>
+  <rect x="32" y="88" width="116" height="66" fill="#bfe3ee" opacity="0.7"/>
+  <line x1="32" y1="88" x2="148" y2="88" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="70" cy="100" r="4" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="110" cy="112" r="4" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <path d="M44.0 176 Q50.0 156 56.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M124.0 176 Q130.0 156 136.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <text x="90" y="52" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d6fa5" font-weight="bold">Simmer</text>
+  <text x="90" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">A few small bubbles</text>
+  <text x="90" y="225" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">rise now and then</text>
+  <rect x="202" y="70" width="116" height="84" rx="6" fill="#e6f2f2" stroke="#475569" stroke-width="3"/>
+  <rect x="202" y="88" width="116" height="66" fill="#bfe3ee" opacity="0.7"/>
+  <line x1="202" y1="88" x2="318" y2="88" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="230" cy="98" r="6" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="260" cy="112" r="6" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="288" cy="100" r="6" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="250" cy="80" r="5" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <path d="M214.0 176 Q220.0 156 226.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M254.0 176 Q260.0 156 266.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M294.0 176 Q300.0 156 306.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <text x="260" y="52" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#a16207" font-weight="bold">Gentle boil</text>
+  <text x="260" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Steady bubbles break</text>
+  <text x="260" y="225" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">the surface</text>
+  <rect x="372" y="70" width="116" height="84" rx="6" fill="#e6f2f2" stroke="#475569" stroke-width="3"/>
+  <rect x="372" y="88" width="116" height="66" fill="#bfe3ee" opacity="0.7"/>
+  <line x1="372" y1="88" x2="488" y2="88" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="392" cy="98" r="8" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="416" cy="80" r="9" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="444" cy="110" r="8" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="468" cy="82" r="9" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="430" cy="96" r="8" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="400" cy="120" r="7" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <circle cx="460" cy="124" r="7" fill="#ffffff" stroke="#1d6fa5" stroke-width="2"/>
+  <path d="M384.0 176 Q390.0 156 396.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M404.0 176 Q410.0 156 416.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M424.0 176 Q430.0 156 436.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M444.0 176 Q450.0 156 456.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <path d="M464.0 176 Q470.0 156 476.0 176 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.5"/>
+  <text x="430" y="52" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b91c1c" font-weight="bold">Rolling boil</text>
+  <text x="430" y="206" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Big bubbles, and they</text>
+  <text x="430" y="225" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">keep going when stirred</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Turn the heat down until you see the bubbles you want.</text>
+</svg>

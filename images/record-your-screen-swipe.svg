@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 4 440 330" role="img" aria-labelledby="record-your-screen-swipe-t record-your-screen-swipe-d">
+  <title id="record-your-screen-swipe-t">How to open Control Center or Quick Settings</title>
+  <desc id="record-your-screen-swipe-d">Two phones. On the left an iPhone with an arrow swiping down from the top-right corner to open Control Center. On the right an Android phone with arrows swiping down from the top edge, twice, to open Quick Settings.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="340" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Swipe down to find the Screen record button</text>
+  <rect x="70" y="50" width="130" height="210" rx="16" fill="#1f2937" stroke="#374151" stroke-width="3"/><rect x="78" y="66" width="114" height="178" rx="6" fill="#f9fafb"/>
+  <circle cx="170" cy="76" r="12" fill="none" stroke="#0f6b6b" stroke-width="3"/>
+  <line x1="170" y1="92" x2="170" y2="170" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="135" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">iPhone</text>
+  <text x="135" y="300" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Swipe down from the</text>
+  <text x="135" y="317" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">top-right corner</text>
+  <rect x="320" y="50" width="130" height="210" rx="16" fill="#1f2937" stroke="#374151" stroke-width="3"/><rect x="328" y="66" width="114" height="178" rx="6" fill="#f9fafb"/>
+  <circle cx="385" cy="76" r="12" fill="none" stroke="#0f6b6b" stroke-width="3"/>
+  <line x1="385" y1="92" x2="385" y2="150" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="385" y1="160" x2="385" y2="215" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 9" marker-end="url(#arrow)"/>
+  <text x="385" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Android phone</text>
+  <text x="385" y="300" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Swipe down from the top,</text>
+  <text x="385" y="317" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">twice, to open Quick Settings</text>
+</svg>

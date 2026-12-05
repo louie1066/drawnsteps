@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 6 407 250" role="img" aria-labelledby="revive-stale-bread-step3-t revive-stale-bread-step3-d">
+  <title id="revive-stale-bread-step3-t">Oven dial at 160 degrees with the loaf on a tray inside</title>
+  <desc id="revive-stale-bread-step3-d">An oven with a dial set to 160 degrees Celsius and a loaf on a tray on the shelf inside.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Bake at about 160 degrees</text>
+  <rect x="80" y="50" width="200" height="190" rx="10" fill="#e5e7eb" stroke="#374151" stroke-width="4"/>
+  <rect x="100" y="100" width="160" height="120" rx="6" fill="#fed7aa" stroke="#374151" stroke-width="3"/>
+  <rect x="130" y="168" width="100" height="40" rx="26" fill="#d6a45a" stroke="#374151" stroke-width="3"/><line x1="150" y1="174" x2="164" y2="192" stroke="#a16207" stroke-width="3" stroke-linecap="round"/><line x1="180" y1="174" x2="194" y2="192" stroke="#a16207" stroke-width="3" stroke-linecap="round"/><line x1="210" y1="174" x2="224" y2="192" stroke="#a16207" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100" y1="206" x2="260" y2="206" stroke="#9ca3af" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="180" cy="76" r="14" fill="#ffffff" stroke="#374151" stroke-width="3"/>
+  <line x1="180" y1="76" x2="190" y2="66" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <rect x="339.245" y="84" width="101.51" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="390" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">About 160 C</text>
+  <rect x="324.425" y="134" width="131.15" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="390" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">5 to 10 minutes</text>
+  <text x="390" y="200" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Small rolls: 5 minutes.</text>
+  <text x="390" y="220" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">A big loaf: up to 10-15</text>
+</svg>

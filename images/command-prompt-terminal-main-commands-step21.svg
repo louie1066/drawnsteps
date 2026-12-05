@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 350" role="img" aria-labelledby="command-prompt-terminal-main-commands-step21-t command-prompt-terminal-main-commands-step21-d">
+  <title id="command-prompt-terminal-main-commands-step21-t">Three keyboard shortcuts for the command window</title>
+  <desc id="command-prompt-terminal-main-commands-step21-d">Three cards. Up arrow brings back the last command you typed. Tab finishes a name for you after you type the first few letters, for example cd Doc becomes cd Documents. Ctrl and C together stop a command that is still running.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="460" height="350" fill="#ffffff"/>
+  <text x="230.0" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333333" font-weight="bold">Three keys that save typing</text>
+  <rect x="8" y="44" width="144" height="296" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="158" y="44" width="144" height="296" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="308" y="44" width="144" height="296" rx="10" fill="#f3f7f8" stroke="#0f6b6b" stroke-width="3"/>
+  <rect x="52" y="62" width="56" height="50" rx="8" fill="#9ca3af"/>
+  <rect x="52" y="58" width="56" height="50" rx="8" fill="#f9fafb" stroke="#4b5563" stroke-width="2.5"/>
+  <path d="M80 98 V70 M66 83 L80 68 L94 83" fill="none" stroke="#333333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="80" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">Up arrow</text>
+  <text x="80" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Brings back the</text>
+  <text x="80" y="176" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">last command</text>
+  <text x="80" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">you typed</text>
+  <rect x="16" y="214" width="128" height="56" rx="6" fill="#1f2937"/>
+  <text x="22" y="234" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#9ca3af" textLength="93.6" lengthAdjust="spacing">cd Documents</text>
+  <text x="22" y="258" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#e5e7eb" textLength="93.6" lengthAdjust="spacing">cd Documents</text>
+  <text x="80" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">so you can run</text>
+  <text x="80" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">it again</text>
+  <rect x="192" y="62" width="76" height="50" rx="8" fill="#9ca3af"/>
+  <rect x="192" y="58" width="76" height="50" rx="8" fill="#f9fafb" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="230" y="90" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#333333" font-weight="bold">Tab</text>
+  <text x="230" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">Tab</text>
+  <text x="230" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Finishes a name</text>
+  <text x="230" y="176" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">for you</text>
+  <rect x="166" y="214" width="128" height="56" rx="6" fill="#1f2937"/>
+  <text x="172" y="234" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#e5e7eb" textLength="46.8" lengthAdjust="spacing">cd Doc</text>
+  <text x="226.6" y="234" text-anchor="start" font-family="sans-serif" font-size="13" fill="#fde68a" font-weight="bold">+ Tab</text>
+  <text x="172" y="258" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#86efac" textLength="93.6" lengthAdjust="spacing">cd Documents</text>
+  <text x="230" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Type a few letters,</text>
+  <text x="230" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">then press it</text>
+  <rect x="320" y="62" width="60" height="50" rx="8" fill="#9ca3af"/>
+  <rect x="320" y="58" width="60" height="50" rx="8" fill="#f9fafb" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="350" y="90" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333333" font-weight="bold">Ctrl</text>
+  <text x="390" y="90" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333333" font-weight="bold">+</text>
+  <rect x="400" y="62" width="40" height="50" rx="8" fill="#9ca3af"/>
+  <rect x="400" y="58" width="40" height="50" rx="8" fill="#f9fafb" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="420" y="90" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#333333" font-weight="bold">C</text>
+  <text x="380" y="134" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">Ctrl and C</text>
+  <text x="380" y="158" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Stops a command</text>
+  <text x="380" y="176" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">that is still</text>
+  <text x="380" y="194" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">running</text>
+  <rect x="314" y="214" width="132" height="56" rx="6" fill="#1f2937"/>
+  <text x="319" y="234" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#e5e7eb" textLength="117.0" lengthAdjust="spacing">ping google.com</text>
+  <text x="319" y="258" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="13" fill="#fca5a5" font-weight="bold" textLength="15.6" lengthAdjust="spacing">^C</text>
+  <text x="380" y="294" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Hold Ctrl, tap C</text>
+  <text x="380" y="312" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">(Mac: Control)</text>
+</svg>

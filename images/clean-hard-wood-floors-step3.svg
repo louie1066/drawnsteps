@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 284" role="img" aria-labelledby="clean-hard-wood-floors-step3-t clean-hard-wood-floors-step3-d">
+  <title id="clean-hard-wood-floors-step3-t">Water-drop test for a wood floor</title>
+  <desc id="clean-hard-wood-floors-step3-d">Two floorboards seen from the side. On the left a sealed floor where a drop of water stays as a bead on top, so a damp mop is safe. On the right an oiled or waxed floor where the drop soaks in and the wood darkens, so do not use a wet mop.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="284" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Water-drop test on a hidden patch of floor</text>
+  <rect x="40" y="170" width="190" height="44" fill="#c9a27a" stroke="#7a5a3a" stroke-width="3"/>
+  <path d="M111 170 A24 26 0 0 1 159 170 Z" fill="#9ad1f5" stroke="#1d6fa5" stroke-width="3"/>
+  <text x="135" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Sealed floor</text>
+  <text x="135" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">The drop stays as a bead</text>
+  <text x="135" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#065f46" font-weight="bold">Safe to damp mop</text>
+  <text x="135" y="262" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">with a wood floor cleaner</text>
+  <rect x="290" y="170" width="190" height="44" fill="#c9a27a" stroke="#7a5a3a" stroke-width="3"/>
+  <ellipse cx="385" cy="196" rx="38" ry="14" fill="#8a6240" opacity="0.75"/>
+  <path d="M355 170 Q385 160 415 170" fill="none" stroke="#1d6fa5" stroke-width="3"/>
+  <text x="385" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Oiled or waxed floor</text>
+  <text x="385" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">The drop soaks in and darkens the wood</text>
+  <text x="385" y="242" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">Do not use a wet mop</text>
+  <text x="385" y="262" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">use a cleaner made for oiled wood</text>
+</svg>

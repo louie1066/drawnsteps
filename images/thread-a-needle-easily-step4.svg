@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="thread-a-needle-easily-step4-t thread-a-needle-easily-step4-d">
+  <title id="thread-a-needle-easily-step4-t">Thread being pushed through the eye of a needle held in two fingers</title>
+  <desc id="thread-a-needle-easily-step4-d">A needle held upright between a finger and thumb in front of a plain grey card. A red thread with an arrow is pushed through the eye at the top of the needle.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Push the thread through the eye</text>
+  <rect x="150" y="60" width="220" height="215" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="260" y1="100" x2="260" y2="250" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="260" cy="112" rx="5" ry="14" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <path d="M470 112 L280 112" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="400" y1="112" x2="285.0" y2="112.0" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/><polygon points="275,112 285.0,106.0 285.0,118.0" fill="#b91c1c"/>
+  <circle cx="244" cy="218" r="15" fill="#fde2c8" stroke="#c2410c" stroke-width="2"/>
+  <circle cx="276" cy="218" r="15" fill="#fde2c8" stroke="#c2410c" stroke-width="2"/>
+  <text x="260" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Hold near the eye, plain card behind it</text>
+  <line x1="255" y1="108" x2="200" y2="90" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="200" cy="90" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="196" y="94" text-anchor="end" font-family="sans-serif" font-size="14" fill="#334155">Eye</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 422 275" role="img" aria-labelledby="bike-tube-tuck-t bike-tube-tuck-d">
+  <title id="bike-tube-tuck-t">Valve first, then tuck the tube inside the tyre</title>
+  <desc id="bike-tube-tuck-d">A cross-section of a wheel rim with the valve passing through the hole in the rim, the tube tucked inside the tyre, and thumbs pushing the tyre edge onto the rim.</desc>
+  <rect width="520" height="275" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#334155" font-weight="bold">Valve first, then tuck the tube inside the tyre</text>
+  <path d="M200 150 L200 200 L320 200 L320 150" fill="none" stroke="#475569" stroke-width="8" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M190 150 L210 150 M310 150 L330 150" fill="none" stroke="#475569" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="260" cy="108" rx="52" ry="40" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M192 150 C150 40 370 40 328 150" fill="none" stroke="#334155" stroke-width="12" stroke-linecap="butt" stroke-linejoin="round"/>
+  <line x1="260" y1="148" x2="260" y2="238" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+  <rect x="251" y="148" width="18" height="10" rx="0" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Valve</text>
+  <text x="350" y="112" text-anchor="start" font-family="sans-serif" font-size="12" fill="#1d4ed8" font-weight="bold">Tube</text>
+  <text x="380" y="70" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Tyre</text>
+  <text x="120" y="205" text-anchor="end" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Rim</text>
+  <line x1="124" y1="205" x2="196" y2="190" stroke="#334155" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="120" y1="120" x2="160.4217371477885" y2="132.12652114433655" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/><polygon points="170,135 158.6976498343904,137.87347885566345 162.14582446118658,126.37956343300964" fill="#0f6b6b"/>
+  <text x="108" y="108" text-anchor="end" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">Thumbs push</text>
+  <text x="108" y="124" text-anchor="end" font-family="sans-serif" font-size="12" fill="#0f6b6b" font-weight="bold">the edge on</text>
+</svg>

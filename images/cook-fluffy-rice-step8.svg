@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 6 364 274" role="img" aria-labelledby="cook-fluffy-rice-step8-t cook-fluffy-rice-step8-d">
+  <title id="cook-fluffy-rice-step8-t">Fork fluffing a bowl of cooked rice</title>
+  <desc id="cook-fluffy-rice-step8-d">A mound of cooked rice with a fork lifting and separating the grains, and an arrow showing the lifting movement.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Fluff with a fork</text>
+  <path d="M120 215 Q120 120 260 120 Q400 120 400 215 Z" fill="#e8e0d0" stroke="#7a6a4a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 215 Q150 150 260 150 Q370 150 370 215 Z" fill="#ffffff" stroke="#d6d0c0" stroke-width="2"/>
+  <ellipse cx="210" cy="175" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 210 175)"/>
+  <ellipse cx="250" cy="160" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 250 160)"/>
+  <ellipse cx="290" cy="170" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 290 170)"/>
+  <ellipse cx="320" cy="190" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 320 190)"/>
+  <ellipse cx="230" cy="195" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 230 195)"/>
+  <ellipse cx="270" cy="198" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 270 198)"/>
+  <ellipse cx="180" cy="198" rx="9" ry="3.5" fill="#f6f2e8" stroke="#bbb" stroke-width="1.5" transform="rotate(-20 180 198)"/>
+  <g transform="rotate(35 330 140)"><rect x="325" y="30" width="12" height="80" rx="5" fill="#9aa7b0" stroke="#555" stroke-width="2"/><path d="M310 110 L352 110 L352 138 L346 138 L346 150 L340 150 L340 138 L334 138 L334 150 L328 150 L328 138 L322 138 L322 150 L316 150 L316 138 L310 138 Z" fill="#9aa7b0" stroke="#555" stroke-width="2" stroke-linejoin="round"/></g>
+  <line x1="150" y1="100" x2="180" y2="135" stroke="#9a4f00" stroke-width="5" stroke-linecap="round"/>
+  <path d="M168.8 130.7 L180 135 L177.5 123.3" fill="none" stroke="#9a4f00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Lift and separate the grains, so they stay light</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" role="img" aria-labelledby="christmas-cranberry-sauce-step3-t christmas-cranberry-sauce-step3-d">
+  <title id="christmas-cranberry-sauce-step3-t">Cranberries splitting as they simmer</title>
+  <desc id="christmas-cranberry-sauce-step3-d">A saucepan of cranberries simmering. Some berries have split open, marked with a small cross. Text says to simmer gently for 5 to 10 minutes and that the sauce thickens as it cools.</desc>
+  <rect width="520" height="280" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Simmer until most berries have split</text>
+  <rect x="120" y="90" width="280" height="120" rx="14" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="400" y="124" width="60" height="14" rx="6" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="140" y="110" width="240" height="80" rx="6" fill="#fecaca" stroke="none" stroke-width="0"/>
+  <circle cx="165" cy="125" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <line x1="159" y1="119" x2="171" y2="131" stroke="#fef2f2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="206" cy="154" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="247" cy="133" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="288" cy="162" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <line x1="282" y1="156" x2="294" y2="168" stroke="#fef2f2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="329" cy="141" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="170" cy="170" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="211" cy="149" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <line x1="205" y1="143" x2="217" y2="155" stroke="#fef2f2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="252" cy="128" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="293" cy="157" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="334" cy="136" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <line x1="328" y1="130" x2="340" y2="142" stroke="#fef2f2" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="175" cy="165" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <circle cx="216" cy="144" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+  <text x="400" y="52" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Split skins: ready</text>
+  <line x1="400" y1="60" x2="360" y2="128" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="360" cy="128" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Simmer gently for 5 to 10 minutes, stirring now and then.</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">The sauce thickens as it cools.</text>
+</svg>

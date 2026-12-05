@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="fit-football-shin-pads-step1-t fit-football-shin-pads-step1-d">
+  <title id="fit-football-shin-pads-step1-t">Measuring the shin</title>
+  <desc id="fit-football-shin-pads-step1-d">Front view of a leg with a tape measure running down the shin. Dashed lines mark the start, about 5 centimetres below the bottom of the knee, and the end, about 2.5 centimetres above the ankle bone. Text says to read the length on the tape, which is the most a pad can be.</desc>
+  <rect width="520" height="340" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Measure your shin</text>
+  <line x1="20" y1="298" x2="500" y2="298" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="118.0" y="40" width="64" height="76" rx="24" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="124.0" y="100" width="52" height="180" rx="18" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <circle cx="150" cy="88" r="20" fill="#fde7cc" stroke="#92400e" stroke-width="2.5"/>
+  <circle cx="174.0" cy="256" r="8" fill="#fde7cc" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M112.0 266 L112.0 298 L220 298 Q234 284 206 276 L178.0 266 Z" fill="#334155" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="184" y="132" width="16" height="104" rx="2" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+  <line x1="184" y1="140" x2="192" y2="140" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="152" x2="192" y2="152" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="164" x2="192" y2="164" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="176" x2="192" y2="176" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="188" x2="192" y2="188" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="200" x2="192" y2="200" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="212" x2="192" y2="212" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="184" y1="224" x2="192" y2="224" stroke="#92400e" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="110" y1="132" x2="204" y2="132" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <line x1="110" y1="236" x2="204" y2="236" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <text x="386" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Start about 5 cm below</text>
+  <text x="386" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">the bottom of the knee</text>
+  <line x1="300" y1="124" x2="206" y2="132" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="206" cy="132" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="386" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Stop about 2.5 cm above</text>
+  <text x="386" y="242" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">the ankle bone</text>
+  <line x1="300" y1="236" x2="206" y2="236" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="206" cy="236" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="386" y="150" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">Read the length on</text>
+  <text x="386" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">the tape: it is the</text>
+  <text x="386" y="186" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">most a pad can be.</text>
+</svg>

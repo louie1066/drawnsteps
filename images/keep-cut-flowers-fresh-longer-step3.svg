@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="112 6 393 252" role="img" aria-labelledby="keep-cut-flowers-fresh-longer-step3-t keep-cut-flowers-fresh-longer-step3-d">
+  <title id="keep-cut-flowers-fresh-longer-step3-t">Scissors cutting the end of a stem at an angle</title>
+  <desc id="keep-cut-flowers-fresh-longer-step3-d">Sharp scissors cutting a flower stem at an angle, about two centimetres from the end.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Cut on an angle</text>
+  <line x1="130" y1="90" x2="130" y2="240" stroke="#15803d" stroke-width="8" stroke-linecap="round"/>
+  <line x1="130" y1="220" x2="170" y2="240" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <rect x="150" y="200" width="130" height="12" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="3"/>
+  <rect x="240" y="204" width="60" height="10" rx="4" fill="#9ca3af" stroke="#374151" stroke-width="3"/>
+  <rect x="288.49" y="94" width="183.02" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="380" y="111" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">About 2 cm off the end</text>
+  <rect x="269.965" y="134" width="220.07" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="380" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">A slanted cut drinks better</text>
+  <text x="380" y="200" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Use clean, sharp scissors</text>
+</svg>

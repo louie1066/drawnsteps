@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 457 390" role="img" aria-labelledby="essential-keyboard-shortcuts-select-save-t essential-keyboard-shortcuts-select-save-d">
+  <title id="essential-keyboard-shortcuts-select-save-t">Select everything and save</title>
+  <desc id="essential-keyboard-shortcuts-select-save-d">Two shortcuts. Select everything is Ctrl and A on Windows or Command and A on a Mac. Save the file is Ctrl and S on Windows or Command and S on a Mac.</desc>
+  <rect width="520" height="420" fill="#ffffff"/>
+  <text x="260" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Select everything and save</text>
+  <text x="260" y="66" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Select everything</text>
+  <text x="30" y="108" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Windows</text>
+  <rect x="120" y="80" width="56" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="148.0" y="107.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Ctrl</text>
+  <text x="190" y="109" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#334155" font-weight="bold">+</text>
+  <rect x="204" y="80" width="44" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="226.0" y="107.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">A</text>
+  <text x="30" y="168" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Mac</text>
+  <rect x="120" y="140" width="56" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <circle cx="140.8" cy="154.8" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="140.8" cy="169.2" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="155.2" cy="154.8" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="155.2" cy="169.2" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="144.6" y1="154.8" x2="151.4" y2="154.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="144.6" y1="169.2" x2="151.4" y2="169.2" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="140.8" y1="158.6" x2="140.8" y2="165.4" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="155.2" y1="158.6" x2="155.2" y2="165.4" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="190" y="169" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#334155" font-weight="bold">+</text>
+  <rect x="204" y="140" width="44" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="226.0" y="167.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">A</text>
+  <text x="260" y="256" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Save the file</text>
+  <text x="30" y="298" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Windows</text>
+  <rect x="120" y="270" width="56" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="148.0" y="297.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Ctrl</text>
+  <text x="190" y="299" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#334155" font-weight="bold">+</text>
+  <rect x="204" y="270" width="44" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="226.0" y="297.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">S</text>
+  <text x="30" y="358" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Mac</text>
+  <rect x="120" y="330" width="56" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <circle cx="140.8" cy="344.8" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="140.8" cy="359.2" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="155.2" cy="344.8" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <circle cx="155.2" cy="359.2" r="3.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="144.6" y1="344.8" x2="151.4" y2="344.8" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="144.6" y1="359.2" x2="151.4" y2="359.2" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="140.8" y1="348.6" x2="140.8" y2="355.4" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <line x1="155.2" y1="348.6" x2="155.2" y2="355.4" stroke="#334155" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="190" y="359" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#334155" font-weight="bold">+</text>
+  <rect x="204" y="330" width="44" height="44" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+  <text x="226.0" y="357.6" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">S</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="check-car-coolant-level-step3-t check-car-coolant-level-step3-d">
+  <title id="check-car-coolant-level-step3-t">Finding the coolant tank</title>
+  <desc id="check-car-coolant-level-step3-d">A top view of an engine bay with an engine and a battery drawn in grey, and a see-through coolant tank at the right with pink liquid and MAX and MIN marks. An arrow points at the tank. A small red warning at its cap says the cap must not be opened when the engine is hot. A note says cars differ and the handbook shows where it is.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <rect x="20" y="40" width="480" height="220" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="40" y="60" width="200" height="100" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="140" y="115" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#64748b">Engine</text>
+  <rect x="40" y="190" width="100" height="50" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="90" y="220" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#64748b">Battery</text>
+  <rect x="330" y="100" width="110" height="130" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="333" y="156.8" width="104" height="70.19999999999999" rx="8" fill="#f472b6" stroke="#f472b6" stroke-width="1"/>
+  <rect x="357.5" y="82" width="55.0" height="18" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <line x1="418" y1="114" x2="437" y2="114" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="446" y="119" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MAX</text>
+  <line x1="418" y1="212" x2="437" y2="212" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <text x="446" y="217" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">MIN</text>
+  <circle cx="385" cy="95" r="14" fill="none" stroke="none" stroke-width="2"/>
+  <circle cx="385" cy="70" r="0.1" fill="none" stroke="none" stroke-width="2"/>
+  <line x1="290" y1="150" x2="316.0" y2="150.0" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="326,150 316.0,156.0 316.0,144.0" fill="#0f6b6b"/>
+  <text x="260" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">A see-through tank with MIN and MAX marks</text>
+  <text x="260" y="282" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Cars differ. Your handbook shows where it is.</text>
+  <path d="M375 70 q-8 -10 0 -18" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M385 70 q-8 -10 0 -18" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="385" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">Cap warns: never open hot</text>
+</svg>

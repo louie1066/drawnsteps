@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 22 585 410" role="img" aria-labelledby="update-title update-desc">
+  <title id="update-title">Back up, update while charging, then restart</title>
+  <desc id="update-desc">Three steps in a row joined by arrows. First, a folder of files is backed up. Second, a device shows an update progress bar with a lightning bolt to show it is charging. Third, a restart arrow with a tick shows the device restarted and checked.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Back up, update while charging, then restart</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Read what each update includes before installing it</text>
+  <!-- step 1: folder of files -->
+  <path d="M60 160 L100 160 L112 176 L160 176 L160 250 L60 250 Z" fill="#fbbf24" stroke="#9a4f00" stroke-width="4" stroke-linejoin="round"/>
+  <text x="110" y="320" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333">1 Back up files</text>
+  <line x1="180" y1="205" x2="245" y2="205" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <!-- step 2: device updating while charging -->
+  <rect x="260" y="140" width="120" height="90" rx="8" fill="#ffffff" stroke="#444" stroke-width="6"/>
+  <text x="320" y="167" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Updating</text>
+  <rect x="275" y="180" width="90" height="12" rx="6" fill="#e5e7eb"/>
+  <rect x="275" y="180" width="55" height="12" rx="6" fill="#0f6b6b"/>
+  <rect x="250" y="230" width="140" height="12" rx="3" fill="#9ca3af" stroke="#444" stroke-width="3"/>
+  <polygon points="326,252 308,276 320,276 314,296 334,268 322,268" fill="#fbbf24" stroke="#9a4f00" stroke-width="2" stroke-linejoin="round"/>
+  <text x="320" y="320" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333">2 Update while charging</text>
+  <line x1="395" y1="205" x2="460" y2="205" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <!-- step 3: restart arrow with tick -->
+  <path d="M575 200 A45 45 0 1 1 552 161" fill="none" stroke="#0f6b6b" stroke-width="10" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M515 200 L526 212 L546 188" fill="none" stroke="#2f9e44" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="530" y="320" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333">3 Restart and check</text>
+</svg>

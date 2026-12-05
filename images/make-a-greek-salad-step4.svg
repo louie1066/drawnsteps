@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="63 2 366 276" role="img" aria-labelledby="make-a-greek-salad-s4-t make-a-greek-salad-s4-d">
+  <title id="make-a-greek-salad-s4-t">3 parts oil to 1 part vinegar</title>
+  <desc id="make-a-greek-salad-s4-d">Two bars. The top bar, labelled Oil, is three times as long as the bottom bar, labelled Vinegar. The text says 3 parts oil to 1 part vinegar.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">3 parts oil to 1 part vinegar</text>
+  <g transform="translate(90 42) scale(1.7)"><text x="10" y="38" text-anchor="start" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Oil</text><rect x="70" y="22" width="102" height="24" rx="4" fill="#f5d76a" stroke="#555" stroke-width="2"/><text x="10" y="82" text-anchor="start" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">Vinegar</text><rect x="70" y="66" width="34" height="24" rx="4" fill="#c9a0c8" stroke="#555" stroke-width="2"/><text x="100" y="128" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">3 parts oil to 1 part vinegar</text></g>
+</svg>

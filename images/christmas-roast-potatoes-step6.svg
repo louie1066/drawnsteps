@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-roast-potatoes-step6-t christmas-roast-potatoes-step6-d">
+  <title id="christmas-roast-potatoes-step6-t">Potatoes going into hot fat</title>
+  <desc id="christmas-roast-potatoes-step6-d">Three potato pieces falling into a roasting tin of hot oil, shown in orange. Arrows point down into the fat. Text says the fat should be smoking hot, to turn the potatoes to coat them and that the fat can spit.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Tip them into the smoking hot fat</text>
+  <rect x="50" y="150" width="420" height="110" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="36" y="160" width="14" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="470" y="160" width="14" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="70" y="206" width="380" height="42" rx="4" fill="#f59e0b" stroke="none" stroke-width="0"/>
+  <circle cx="180" cy="92" r="20" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="170.0" y1="86.0" x2="182.0" y2="80.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <line x1="178.0" y1="100.0" x2="190.0" y2="94.0" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="260" cy="80" r="22" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="249.0" y1="73.4" x2="262.2" y2="66.8" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <line x1="257.8" y1="88.8" x2="271.0" y2="82.2" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="330" cy="96" r="18" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <line x1="321.0" y1="90.6" x2="331.8" y2="85.2" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <line x1="328.2" y1="103.2" x2="339.0" y2="97.8" stroke="#b45309" stroke-width="2" stroke-linecap="round"/>
+  <line x1="180" y1="116" x2="180.0" y2="146.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="180,156 174.0,146.0 186.0,146.0" fill="#0f6b6b"/>
+  <line x1="260" y1="106" x2="260.0" y2="136.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="260,146 254.0,136.0 266.0,136.0" fill="#0f6b6b"/>
+  <line x1="330" y1="118" x2="330.0" y2="146.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="330,156 324.0,146.0 336.0,146.0" fill="#0f6b6b"/>
+  <text x="430" y="120" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fat is smoking hot</text>
+  <line x1="410" y1="128" x2="390" y2="200" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="390" cy="200" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="286" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">Turn to coat. Fat can spit: use long oven gloves.</text>
+</svg>

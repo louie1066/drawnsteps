@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="108 6 361 272" role="img" aria-labelledby="stop-headphone-cables-tangling-step2-t stop-headphone-cables-tangling-step2-d">
+  <title id="stop-headphone-cables-tangling-step2-t">Cable wound in loose loops round three fingers</title>
+  <desc id="stop-headphone-cables-tangling-step2-d">A hand shown as a rounded block with three fingers and a cable wound loosely in loops around them, with the plug end left free.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Wind it loosely</text>
+  <rect x="130" y="130" width="150" height="40" rx="14" fill="#fde68a" stroke="#374151" stroke-width="3"/>
+  <rect x="280" y="134" width="20" height="12" rx="5" fill="#fde68a" stroke="#374151" stroke-width="2.5"/>
+  <rect x="280" y="150" width="20" height="12" rx="5" fill="#fde68a" stroke="#374151" stroke-width="2.5"/>
+  <ellipse cx="170" cy="150" rx="24" ry="32" fill="none" stroke="#374151" stroke-width="3.5"/>
+  <ellipse cx="190" cy="150" rx="24" ry="32" fill="none" stroke="#374151" stroke-width="3.5"/>
+  <ellipse cx="210" cy="150" rx="24" ry="32" fill="none" stroke="#374151" stroke-width="3.5"/>
+  <ellipse cx="230" cy="150" rx="24" ry="32" fill="none" stroke="#374151" stroke-width="3.5"/>
+  <ellipse cx="250" cy="150" rx="24" ry="32" fill="none" stroke="#374151" stroke-width="3.5"/>
+  <rect x="339.245" y="64" width="101.51" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="390" y="81" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Loose loops</text>
+  <text x="390" y="140" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">About 6 to 8 turns</text>
+  <text x="390" y="160" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">round three fingers</text>
+  <text x="260" y="260" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#333333">Do not pull the cable tight</text>
+</svg>

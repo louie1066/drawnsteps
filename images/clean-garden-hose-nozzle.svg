@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="53 22 571 410" role="img" aria-labelledby="nozzle-title nozzle-desc">
+  <title id="nozzle-title">Hose nozzle soaked in warm water, then each spray hole cleared with a pin</title>
+  <desc id="nozzle-desc">On the left, a hose nozzle soaking in a bowl of warm water. On the right, the front of the nozzle with a ring of spray holes and a pin being pushed into one hole to clear it.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Soak the nozzle, then clear each spray hole with a pin</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Scrub with an old toothbrush and rinse under the tap</text>
+  <!-- left: bowl with nozzle under the water -->
+  <path d="M70 250 L250 250 Q250 340 160 340 Q70 340 70 250 Z" fill="#e5e7eb" stroke="#666" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="112" y="282" width="14" height="40" fill="#444"/>
+  <rect x="126" y="290" width="62" height="24" rx="6" fill="#9ca3af" stroke="#444" stroke-width="4"/>
+  <rect x="188" y="295" width="24" height="14" fill="#666"/>
+  <path d="M76 266 L244 266 Q242 332 160 334 Q78 332 76 266 Z" fill="#9fd3f0" opacity="0.6"/>
+  <text x="160" y="375" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Soak for 10 minutes</text>
+  <!-- right: front of the nozzle with spray holes -->
+  <circle cx="470" cy="230" r="90" fill="#e5e7eb" stroke="#666" stroke-width="6"/>
+  <circle cx="470" cy="230" r="60" fill="#9ca3af" stroke="#444" stroke-width="4"/>
+  <circle cx="470" cy="230" r="8" fill="#333"/>
+  <circle cx="508" cy="230" r="7" fill="#333"/>
+  <circle cx="497" cy="257" r="7" fill="#333"/>
+  <circle cx="470" cy="268" r="7" fill="#333"/>
+  <circle cx="443" cy="257" r="7" fill="#333"/>
+  <circle cx="432" cy="230" r="7" fill="#333"/>
+  <circle cx="443" cy="203" r="7" fill="#333"/>
+  <circle cx="470" cy="192" r="7" fill="#333"/>
+  <circle cx="497" cy="203" r="7" fill="#333"/>
+  <!-- pin entering the hole at upper right -->
+  <line x1="598" y1="142" x2="502" y2="199" stroke="#444" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="602" cy="139" r="8" fill="#dc2626"/>
+  <text x="560" y="122" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Pin</text>
+  <text x="470" y="352" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Clear each hole</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 296" role="img" aria-labelledby="christmas-mince-pies-step4-t christmas-mince-pies-step4-d">
+  <title id="christmas-mince-pies-step4-t">Cutting pastry circles</title>
+  <desc id="christmas-mince-pies-step4-d">A sheet of pastry with dashed circles marking where to cut. A round pastry cutter sits at the right. Text says to cut a circle for every hole and re-roll the trimmings for the lids.</desc>
+  <rect width="520" height="296" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Cut a circle for every hole</text>
+  <rect x="50" y="60" width="300" height="200" rx="6" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+  <circle cx="90" cy="100" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="90" cy="160" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="90" cy="220" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="156" cy="100" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="156" cy="160" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="156" cy="220" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="222" cy="100" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="222" cy="160" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="222" cy="220" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="288" cy="100" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="288" cy="160" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="288" cy="220" r="24" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+  <line x1="430" y1="62" x2="430" y2="92" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="430" cy="116" r="26" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <text x="430" y="170" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Pastry cutter</text>
+  <text x="260" y="282" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Re-roll the trimmings to make the lids</text>
+</svg>

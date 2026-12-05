@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 437 280" role="img" aria-labelledby="pump-up-a-sports-ball-step6-t pump-up-a-sports-ball-step6-d">
+  <title id="pump-up-a-sports-ball-step6-t">Stopping at the right pressure</title>
+  <desc id="pump-up-a-sports-ball-step6-d">A round pressure gauge with a scale from low to high. A green zone marks the pressure printed on the ball and the needle points into it. Text says pump slowly and stop every few strokes to read the gauge, and that with no gauge the ball should feel firm when pressed with a thumb.</desc>
+  <rect width="520" height="280" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Stop when the needle reaches the right pressure</text>
+  <circle cx="140" cy="140" r="90" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+  <line x1="70.7179676972449" y1="180.0" x2="84.57437415779592" y2="172.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <line x1="60.43824837053813" y1="148.3622770614123" x2="70.38346732422087" y2="147.31699242873577" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="63.91547869638771" y1="115.27864045000422" x2="73.42604385933925" y2="118.36881039375369" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80.54841396180846" y1="86.46955149129134" x2="87.9798622165824" y2="93.16085755487993" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="107.461068553936" y1="66.91636338859192" x2="111.528434984694" y2="76.05181796501793" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="139.99999999999997" y1="60.0" x2="140.0" y2="76.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <line x1="172.538931446064" y1="66.91636338859192" x2="168.471565015306" y2="76.05181796501793" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="199.45158603819152" y1="86.46955149129136" x2="192.0201377834176" y2="93.16085755487993" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="216.0845213036123" y1="115.27864045000419" x2="206.57395614066075" y2="118.36881039375366" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="219.56175162946187" y1="148.36227706141224" x2="209.61653267577913" y2="147.31699242873572" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="209.28203230275508" y1="180.0" x2="195.42562584220406" y2="172.0" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M151.2 87.2 A54 54 0 0 1 177.0 100.6" fill="none" stroke="#16a34a" stroke-width="12" stroke-linecap="butt" stroke-linejoin="round"/>
+  <line x1="140" y1="140" x2="161.31161761551365" y2="99.23463535536412" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="140" cy="140" r="6" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <text x="58" y="232" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Low</text>
+  <text x="222" y="232" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">High</text>
+  <text x="140" y="264" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">Green: the pressure printed on the ball</text>
+  <text x="268" y="92" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Pump slowly. Stop every</text>
+  <text x="268" y="114" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">few strokes and read</text>
+  <text x="268" y="136" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">the gauge.</text>
+  <text x="268" y="186" text-anchor="start" font-family="sans-serif" font-size="13" fill="#475569">No gauge? The ball should</text>
+  <text x="268" y="206" text-anchor="start" font-family="sans-serif" font-size="13" fill="#475569">feel firm when you press it</text>
+  <text x="268" y="226" text-anchor="start" font-family="sans-serif" font-size="13" fill="#475569">with your thumb.</text>
+</svg>

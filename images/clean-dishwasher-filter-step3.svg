@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="69 14 381 286" role="img" aria-labelledby="clean-dishwasher-filter-step3-t clean-dishwasher-filter-step3-d">
+  <title id="clean-dishwasher-filter-step3-t">Dishwasher filter twisted out of the tub floor</title>
+  <desc id="clean-dishwasher-filter-step3-d">Top view of the floor of a dishwasher tub with a round mesh filter and a handle across it. A curved arrow shows the filter being twisted before it is lifted out.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Twist the filter to unlock it, then lift it out</text>
+  <rect x="100" y="62" width="320" height="200" rx="12" fill="#e5e7eb" stroke="#666" stroke-width="4"/>
+  <circle cx="260" cy="162" r="60" fill="#d1d5db" stroke="#444" stroke-width="4"/>
+  <circle cx="260" cy="162" r="45" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  <circle cx="260" cy="162" r="30" fill="none" stroke="#9ca3af" stroke-width="2"/>
+  <path d="M215 162 L305 162 M228 130 L292 194 M292 130 L228 194 M260 117 L260 207" stroke="#9ca3af" stroke-width="2"/>
+  <rect x="230" y="152" width="60" height="20" rx="10" fill="#374151"/>
+  <path d="M185 135 A80 80 0 0 1 287 87" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="305" y="92" font-family="sans-serif" font-size="14" fill="#333">Twist</text>
+  <line x1="350" y1="200" x2="318" y2="182" stroke="#333" stroke-width="2"/>
+  <text x="356" y="206" font-family="sans-serif" font-size="14" fill="#333">Filter</text>
+  <text x="260" y="287" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#666">Check the manual if your model differs</text>
+</svg>

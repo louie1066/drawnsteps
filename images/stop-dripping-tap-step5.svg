@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 14 472 286" role="img" aria-labelledby="stop-dripping-tap-step5-t stop-dripping-tap-step5-d">
+  <title id="stop-dripping-tap-step5-t">Tap taken apart in order</title>
+  <desc id="stop-dripping-tap-step5-d">An exploded view of a tap, with the parts in a line from top to bottom: the handle cap, the screw, the handle, and the tap cap with a spanner on it, above the tap body.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="40" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Take the tap apart in this order</text>
+  <line x1="150" y1="62" x2="150" y2="286" stroke="#9ca3af" stroke-width="2" stroke-dasharray="6 5"/>
+  <ellipse cx="150" cy="78" rx="22" ry="9" fill="#0f6b6b"/>
+  <rect x="140" y="108" width="20" height="7" fill="#666"/>
+  <rect x="147" y="115" width="6" height="26" fill="#9ca3af"/>
+  <path d="M110 158 L190 158 L180 188 L120 188 Z" fill="#d1d5db" stroke="#444" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="125" y="205" width="50" height="36" rx="4" fill="#9ca3af" stroke="#444" stroke-width="3"/>
+  <rect x="135" y="250" width="30" height="34" fill="#6b7280"/>
+  <rect x="20" y="215" width="105" height="14" rx="4" fill="#0f6b6b"/>
+  <rect x="116" y="208" width="14" height="28" rx="3" fill="#0f6b6b"/>
+  <text x="215" y="83" font-family="sans-serif" font-size="14" fill="#333">1 Handle cap</text>
+  <text x="215" y="130" font-family="sans-serif" font-size="14" fill="#333">2 Screw</text>
+  <text x="215" y="178" font-family="sans-serif" font-size="14" fill="#333">3 Handle</text>
+  <text x="215" y="228" font-family="sans-serif" font-size="14" fill="#333">4 Tap cap, loosened with the spanner</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 6 478 277" role="img" aria-labelledby="read-clothing-care-labels-step2-t read-clothing-care-labels-step2-d">
+  <title id="read-clothing-care-labels-step2-t">Five washing symbols</title>
+  <desc id="read-clothing-care-labels-step2-d">Five wash tub symbols in a row: 30 degrees normal wash, 40 degrees with one bar for a gentle wash, 30 degrees with two bars for a very gentle wash, a hand in the tub for hand wash only, and a crossed tub for do not wash.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Wash symbols</text>
+  <path d="M41.6 98 L94.4 98 L86 129.2 L50 129.2 Z" fill="#ffffff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="68" y="120.8" text-anchor="middle" font-family="sans-serif" font-size="16.8" font-weight="bold" fill="#333333">30</text>
+  <text x="68" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">30 C</text>
+  <text x="68" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9ca3af">normal</text>
+  <path d="M137.6 98 L190.4 98 L182 129.2 L146 129.2 Z" fill="#ffffff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="164" y="120.8" text-anchor="middle" font-family="sans-serif" font-size="16.8" font-weight="bold" fill="#333333">40</text><line x1="140" y1="136.4" x2="188" y2="136.4" stroke="#374151" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="164" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">40 C, one bar</text>
+  <text x="164" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9ca3af">gentle</text>
+  <path d="M233.6 98 L286.4 98 L278 129.2 L242 129.2 Z" fill="#ffffff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="260" y="120.8" text-anchor="middle" font-family="sans-serif" font-size="16.8" font-weight="bold" fill="#333333">30</text><line x1="236" y1="136.4" x2="284" y2="136.4" stroke="#374151" stroke-width="2.5" stroke-linecap="round"/><line x1="236" y1="143.6" x2="284" y2="143.6" stroke="#374151" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="260" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">30 C, two bars</text>
+  <text x="260" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9ca3af">very gentle</text>
+  <path d="M329.6 98 L382.4 98 L374 129.2 L338 129.2 Z" fill="#ffffff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M346.4 119.6 L346.4 107.6 L351.2 107.6 L351.2 102.8 L365.6 102.8 L365.6 122 Z" fill="#374151"/>
+  <text x="356" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">Hand wash</text>
+  <text x="356" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9ca3af">only</text>
+  <path d="M425.6 98 L478.4 98 L470 129.2 L434 129.2 Z" fill="#ffffff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="416" y1="83.6" x2="488" y2="141.2" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/><line x1="416" y1="141.2" x2="488" y2="83.6" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <text x="452" y="172" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">Do not</text>
+  <text x="452" y="190" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#9ca3af">wash</text>
+  <text x="260" y="266" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9ca3af">The number is the highest temperature in degrees C</text>
+</svg>

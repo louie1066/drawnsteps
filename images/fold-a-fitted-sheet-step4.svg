@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="121 6 362 272" role="img" aria-labelledby="fold-a-fitted-sheet-step4-t fold-a-fitted-sheet-step4-d">
+  <title id="fold-a-fitted-sheet-step4-t">All four corners nested together</title>
+  <desc id="fold-a-fitted-sheet-step4-d">Four corner pockets stacked inside one another, held in one hand, with the rest of the sheet hanging below in a long rounded shape.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Bring in the other two corners</text>
+  <path d="M190 70 L278 70 Q278 136 207.6 136 L190 136 Z" fill="#bfdbfe" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M198 78 L286 78 Q286 144 215.6 144 L198 144 Z" fill="#93c5fd" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 86 L294 86 Q294 152 223.6 152 L206 152 Z" fill="#60a5fa" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 94 L302 94 Q302 160 231.6 160 L214 160 Z" fill="#3b82f6" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="112" r="24" fill="#fdba74" stroke="#374151" stroke-width="3"/>
+  <path d="M200 150 Q240 270 300 262 Q360 250 330 150" fill="#e0e7ff" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="130" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">Pick up the</text>
+  <text x="350" y="150" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">last two corners</text>
+  <text x="350" y="170" text-anchor="start" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">and nest them</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" role="img" aria-labelledby="christmas-gravy-from-the-roasting-tin-step3-t christmas-gravy-from-the-roasting-tin-step3-d">
+  <title id="christmas-gravy-from-the-roasting-tin-step3-t">Stirring flour into the fat</title>
+  <desc id="christmas-gravy-from-the-roasting-tin-step3-d">A roasting tin on the hob with flour stirred into the fat to make a smooth brown paste. A whisk sits above it. Text says to cook the flour for two minutes and to add stock a splash at a time.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Stir in flour and cook for 2 minutes</text>
+  <rect x="60" y="120" width="400" height="110" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="110" y="150" width="300" height="50" rx="10" fill="#d6a25b" stroke="none" stroke-width="0"/>
+  <text x="260" y="180" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Smooth brown paste</text>
+  <line x1="440" y1="40" x2="420" y2="116" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="432" cy="30" rx="14" ry="11" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <text x="260" y="258" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Then add stock a splash at a time, whisking</text>
+</svg>

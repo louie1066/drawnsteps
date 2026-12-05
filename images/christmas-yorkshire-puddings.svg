@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-yorkshire-puddings-t christmas-yorkshire-puddings-d">
+  <title id="christmas-yorkshire-puddings-t">A 12-hole tin of Yorkshire puddings</title>
+  <desc id="christmas-yorkshire-puddings-d">Overhead view of a 12-hole baking tin. Each hole holds a risen, golden Yorkshire pudding with a crisp top. Text says they are risen, crisp and golden.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">A 12-hole tin of risen Yorkshire puddings</text>
+  <rect x="115" y="46" width="290" height="220" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <circle cx="155" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="155" cy="82" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="225" cy="82" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="295" cy="82" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="365" cy="82" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="155" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="155" cy="152" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="225" cy="152" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="295" cy="152" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="365" cy="152" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="155" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="155" cy="222" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="225" cy="222" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="295" cy="222" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="365" cy="222" rx="22" ry="14" fill="#f8d28a" stroke="#b45309" stroke-width="2"/>
+  <text x="260" y="294" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Risen, crisp and golden</text>
+</svg>

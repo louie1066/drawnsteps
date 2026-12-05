@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="change-a-car-wheel-step7-t change-a-car-wheel-step7-d">
+  <title id="change-a-car-wheel-step7-t">Car raised on a jack with the wheel just off the ground</title>
+  <desc id="change-a-car-wheel-step7-d">A side view of the car body raised on a scissor jack so the flat wheel hangs a few centimetres above the ground. A red zone beside it with a cross says never go under the car.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Raise it just enough</text>
+  <rect x="40" y="60" width="440" height="74" rx="8" fill="#ccfbf1" stroke="#374151" stroke-width="3"/>
+  <circle cx="140" cy="168" r="58" fill="#1f2937"/><circle cx="140" cy="168" r="35.96" fill="#e5e7eb" stroke="#374151" stroke-width="2"/><circle cx="140" cy="168" r="11.6" fill="#9ca3af" stroke="#374151" stroke-width="2"/><circle cx="140" cy="145.96" r="3.48" fill="#374151"/><circle cx="160.961" cy="161.189" r="3.48" fill="#374151"/><circle cx="152.955" cy="185.831" r="3.48" fill="#374151"/><circle cx="127.045" cy="185.831" r="3.48" fill="#374151"/><circle cx="119.039" cy="161.189" r="3.48" fill="#374151"/>
+  <line x1="30" y1="262" x2="490" y2="262" stroke="#9ca3af" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="360,134 392,198 360,262 328,198" fill="#fbbf24" stroke="#374151" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="342" y="252" width="36" height="10" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+  <line x1="140" y1="227" x2="140" y2="261" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round"/>
+  <path d="M133 234 L140 227 L147 234 M133 254 L140 261 L147 254" fill="none" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="288" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#333333">Wheel just a few cm off the ground</text>
+  <rect x="212" y="142" width="100" height="100" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3" opacity="0.7"/>
+  <circle cx="262" cy="175" r="16" fill="#b91c1c"/><line x1="255.92" y1="168.92" x2="268.08" y2="181.08" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/><line x1="255.92" y1="181.08" x2="268.08" y2="168.92" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="262" y="212" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b91c1c">Never go</text>
+  <text x="262" y="228" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#b91c1c">under the car</text>
+</svg>

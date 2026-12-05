@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="27 22 571 410" role="img" aria-labelledby="washer-title washer-desc">
+  <title id="washer-title">Washing machine with the door seal and detergent drawer marked and vinegar going into the drum</title>
+  <desc id="washer-desc">Front view of a washing machine with the detergent drawer at the top and the rubber door seal around the round door. A bottle of white vinegar on the left has an arrow pointing to the drum.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Clean the seal and drawer, then run a hot cycle with vinegar</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Afterwards, wipe it dry and leave the door open to air</text>
+  <!-- machine -->
+  <rect x="210" y="100" width="220" height="250" rx="14" fill="#e5e7eb" stroke="#666" stroke-width="6"/>
+  <line x1="210" y1="150" x2="430" y2="150" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="228" y="114" width="70" height="24" rx="4" fill="#ffffff" stroke="#666" stroke-width="3"/>
+  <circle cx="395" cy="126" r="8" fill="#9ca3af" stroke="#666" stroke-width="2"/>
+  <!-- door, rubber seal and drum -->
+  <circle cx="320" cy="250" r="72" fill="#f3f4f6" stroke="#444" stroke-width="12"/>
+  <circle cx="320" cy="250" r="52" fill="#9ca3af" stroke="#666" stroke-width="3"/>
+  <circle cx="320" cy="250" r="30" fill="#6b7280"/>
+  <!-- vinegar bottle and arrow -->
+  <rect x="70" y="215" width="46" height="105" rx="8" fill="#fef3c7" stroke="#9a4f00" stroke-width="4"/>
+  <rect x="83" y="193" width="20" height="24" fill="#fef3c7" stroke="#9a4f00" stroke-width="4"/>
+  <rect x="81" y="185" width="24" height="10" fill="#9a4f00"/>
+  <text x="93" y="345" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">White vinegar</text>
+  <line x1="130" y1="250" x2="240" y2="250" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <!-- labels with leader lines -->
+  <line x1="445" y1="126" x2="305" y2="126" stroke="#333" stroke-width="2"/>
+  <text x="452" y="131" font-family="sans-serif" font-size="16" fill="#333">Detergent drawer</text>
+  <line x1="450" y1="250" x2="396" y2="250" stroke="#333" stroke-width="2"/>
+  <text x="457" y="255" font-family="sans-serif" font-size="16" fill="#333">Door seal</text>
+</svg>

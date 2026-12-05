@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 4 448 289" role="img" aria-labelledby="make-simple-tomato-sauce-step1-t make-simple-tomato-sauce-step1-d">
+  <title id="make-simple-tomato-sauce-step1-t">Claw grip for cutting an onion</title>
+  <desc id="make-simple-tomato-sauce-step1-d">An onion half on a board with a hand holding it, fingertips curled back so the knuckles face a knife blade on the right. A note says the knuckles guide the knife and the fingertips stay back from the blade.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Curl your fingertips back</text>
+  <path d="M95 215 Q95 110 205 110 Q315 110 315 215 Z" fill="#f6e6c8" stroke="#b79a5c" stroke-width="4"/>
+  <path d="M130 215 Q130 150 205 150" fill="none" stroke="#e2cfa3" stroke-width="3"/><path d="M165 215 Q165 125 205 125" fill="none" stroke="#e2cfa3" stroke-width="3"/>
+  <rect x="318" y="106" width="40" height="28" rx="14" fill="#f1c9a5" stroke="#b07a52" stroke-width="3"/>
+  <rect x="318" y="134" width="40" height="28" rx="14" fill="#f1c9a5" stroke="#b07a52" stroke-width="3"/>
+  <rect x="318" y="162" width="40" height="28" rx="14" fill="#f1c9a5" stroke="#b07a52" stroke-width="3"/>
+  <path d="M395 90 L395 200 L372 200 L372 90 Z" fill="#c3ccd2" stroke="#555" stroke-width="3" stroke-linejoin="round" transform="translate(0 0)"/>
+  <rect x="395" y="60" width="16" height="120" rx="6" fill="#444" opacity="0"/>
+  <rect x="395" y="110" width="80" height="26" rx="8" fill="#444"/>
+  <text x="180" y="255" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Knuckles guide the knife</text>
+  <text x="180" y="275" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Fingertips stay back from the blade</text>
+</svg>

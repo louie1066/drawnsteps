@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 0 510 216" role="img" aria-labelledby="use-the-pomodoro-technique-step7-t use-the-pomodoro-technique-step7-d">
+  <title id="use-the-pomodoro-technique-step7-t">Four work blocks then a long break</title>
+  <desc id="use-the-pomodoro-technique-step7-d">A bar showing four 25-minute work blocks with 5-minute breaks between them, then a longer break of 15 to 30 minutes.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Repeat, then a long break</text>
+  <rect x="20" y="100" width="88.8889" height="40" rx="4" fill="#fca5a5" stroke="#374151" stroke-width="2"/>
+  <text x="64.4444" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">25</text>
+  <rect x="108.889" y="100" width="17.7778" height="40" rx="4" fill="#dcfce7" stroke="#374151" stroke-width="2"/>
+  <rect x="126.667" y="100" width="88.8889" height="40" rx="4" fill="#fca5a5" stroke="#374151" stroke-width="2"/>
+  <text x="171.111" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">25</text>
+  <rect x="215.556" y="100" width="17.7778" height="40" rx="4" fill="#dcfce7" stroke="#374151" stroke-width="2"/>
+  <rect x="233.333" y="100" width="88.8889" height="40" rx="4" fill="#fca5a5" stroke="#374151" stroke-width="2"/>
+  <text x="277.778" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">25</text>
+  <rect x="322.222" y="100" width="17.7778" height="40" rx="4" fill="#dcfce7" stroke="#374151" stroke-width="2"/>
+  <rect x="340" y="100" width="88.8889" height="40" rx="4" fill="#fca5a5" stroke="#374151" stroke-width="2"/>
+  <text x="384.444" y="125" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">25</text>
+  <rect x="428.889" y="100" width="71.1111" height="40" rx="4" fill="#86efac" stroke="#374151" stroke-width="2"/>
+  <text x="464.444" y="125" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#333333">15-30</text>
+  <text x="215.556" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">4 work blocks of 25 minutes</text>
+  <text x="361.333" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9ca3af">short 5 minute breaks</text>
+  <text x="464.444" y="166" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">long break</text>
+</svg>

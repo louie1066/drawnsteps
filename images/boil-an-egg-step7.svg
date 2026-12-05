@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="63 4 394 296" role="img" aria-labelledby="boil-an-egg-step7-t boil-an-egg-step7-d">
+  <title id="boil-an-egg-step7-t">Boiled eggs in a bowl of ice water</title>
+  <desc id="boil-an-egg-step7-d">A bowl of ice cubes and cold water with two boiled eggs in it.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Move the eggs to ice water for 5 minutes</text>
+  <path d="M110 130 L125 240 L395 240 L410 130 Z" fill="#e8f2f8" stroke="#3b7ea1" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="160" y="160" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 160 160)"/>
+  <rect x="205" y="175" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 205 175)"/>
+  <rect x="330" y="165" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 330 165)"/>
+  <rect x="370" y="185" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 370 185)"/>
+  <rect x="180" y="210" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 180 210)"/>
+  <rect x="345" y="215" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 345 215)"/>
+  <rect x="290" y="195" width="26" height="26" rx="4" fill="#ffffff" fill-opacity="0.85" stroke="#8fb4c8" stroke-width="2.5" transform="rotate(12 290 195)"/>
+  <ellipse cx="235" cy="190" rx="16" ry="21" fill="#f3e7d3" stroke="#a88a58" stroke-width="3"/>
+  <ellipse cx="275" cy="190" rx="16" ry="21" fill="#f3e7d3" stroke="#a88a58" stroke-width="3"/>
+  <text x="260" y="265" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">Ice cubes and cold water stop the cooking</text>
+  <text x="260" y="287" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333">and make the shell easier to peel</text>
+</svg>

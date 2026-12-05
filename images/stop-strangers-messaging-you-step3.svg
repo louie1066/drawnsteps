@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="74 24 372 276" role="img" aria-labelledby="stop-strangers-messaging-you-step3-t stop-strangers-messaging-you-step3-d">
+  <title id="stop-strangers-messaging-you-step3-t">Set messages to friends only</title>
+  <desc id="stop-strangers-messaging-you-step3-d">A privacy settings list with Who can message me set to Friends only.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <rect x="90" y="40" width="340" height="180" rx="8" fill="#ffffff" stroke="#374151" stroke-width="4"/><text x="260" y="78" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333" font-weight="bold">Privacy</text><text x="115" y="120" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">Who can message me</text><rect x="115" y="140" width="290" height="40" rx="6" fill="#f3f4f6" stroke="#0f6b6b" stroke-width="3"/><text x="260" y="166" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333" font-weight="bold">Friends only</text><text x="260.0" y="282" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333">Choose Friends only</text>
+</svg>

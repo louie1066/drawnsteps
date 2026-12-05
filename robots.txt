@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fixwise-guides.netlify.app/sitemap.xml

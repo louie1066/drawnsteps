@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 468" role="img" aria-labelledby="strike-a-snooker-ball-straight-step4-t strike-a-snooker-ball-straight-step4-d">
+  <title id="strike-a-snooker-ball-straight-step4-t">The bridge hand</title>
+  <desc id="strike-a-snooker-ball-straight-step4-d">Two views of a bridge hand. The top view is from above: the palm is flat on the cloth, three fingers are spread with their pads on the cloth, and the first finger and thumb close in towards each other to make a V. The cue lies in the V, with a dashed green ring around it and the text the cue slides in the V. The bridge sits about a hand's length, 15 to 20 centimetres, behind the white ball. The lower view looks along the cue from behind: the raised thumb and first finger make a V above the palm, and the end of the cue rests in the V. Text says the cue rests in the V between your raised thumb and first finger, and the palm and finger pads stay flat on the cloth.</desc>
+  <rect width="520" height="468" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Make the bridge</text>
+  <rect x="10" y="40" width="500" height="204" rx="6" fill="#bbf7d0" stroke="#14532d" stroke-width="2"/>
+  <text x="24" y="62" text-anchor="start" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">From above</text>
+  <rect x="184" y="82" width="86" height="118" rx="30" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <line x1="224" y1="94" x2="244" y2="52" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="224" y1="94" x2="244" y2="52" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <line x1="244" y1="90" x2="284" y2="62" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="244" y1="90" x2="284" y2="62" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <line x1="258" y1="98" x2="312" y2="86" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="258" y1="98" x2="312" y2="86" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <polygon points="14.0,144.5 386.0,142.5 386.0,137.5 14.0,135.5" fill="#b45309" stroke="#78350f" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="380.0,142.5 386.0,142.5 386.0,137.5 380.0,137.5" fill="#2563eb" stroke="#1e3a8a" stroke-width="1"/>
+  <line x1="262" y1="110" x2="318" y2="124" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="262" y1="110" x2="318" y2="124" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <line x1="262" y1="186" x2="318" y2="158" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="262" y1="186" x2="318" y2="158" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="402" cy="140" r="14" fill="#ffffff" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="397.8" cy="135.1" r="2.52" fill="#ffffff" stroke="#ffffff" stroke-width="0.5"/>
+  <ellipse cx="300" cy="141" rx="40" ry="34" fill="none" stroke="#15803d" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="430" y="70" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fingers spread,</text>
+  <text x="430" y="86" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">pads on the cloth</text>
+  <line x1="396" y1="90" x2="316" y2="88" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="316" cy="88" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="92" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">The cue slides</text>
+  <text x="92" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">in the V</text>
+  <line x1="100" y1="120" x2="290" y2="141" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="290" cy="141" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="300" y1="212" x2="388" y2="212" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="300" y1="205" x2="300" y2="219" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="388" y1="205" x2="388" y2="219" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="344" y1="212" x2="310.0" y2="212.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><polygon points="300,212 310.0,206.0 310.0,218.0" fill="#94a3b8"/>
+  <line x1="344" y1="212" x2="378.0" y2="212.0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><polygon points="388,212 378.0,218.0 378.0,206.0" fill="#94a3b8"/>
+  <text x="344" y="236" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">About a hand's length (15 to 20 cm)</text>
+  <rect x="10" y="256" width="500" height="200" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <text x="24" y="278" text-anchor="start" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">Looking along the cue, from behind</text>
+  <rect x="12" y="424" width="496" height="30" rx="0" fill="#bbf7d0" stroke="#bbf7d0" stroke-width="0"/>
+  <line x1="12" y1="424" x2="508" y2="424" stroke="#14532d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M96 424 Q100 408 134 404 Q170 400 206 404 Q240 408 244 424 Z" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="158" y1="410" x2="132" y2="358" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="158" y1="410" x2="132" y2="358" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <line x1="182" y1="410" x2="208" y2="358" stroke="#92400e" stroke-width="18" stroke-linecap="round"/>
+  <line x1="182" y1="410" x2="208" y2="358" stroke="#fcd9b6" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="170" cy="394" r="9" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+  <circle cx="170" cy="390" r="30" fill="none" stroke="#15803d" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="300" y="306" text-anchor="start" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">The cue rests in the V,</text>
+  <text x="300" y="323" text-anchor="start" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">between your raised thumb</text>
+  <text x="300" y="340" text-anchor="start" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">and first finger.</text>
+  <line x1="296" y1="330" x2="182" y2="390" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="182" cy="390" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="300" y="380" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Palm and finger pads</text>
+  <text x="300" y="397" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">stay flat on the cloth.</text>
+  <line x1="296" y1="400" x2="236" y2="416" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="236" cy="416" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

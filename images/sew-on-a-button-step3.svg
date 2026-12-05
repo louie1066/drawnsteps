@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 6 452 274" role="img" aria-labelledby="sew-on-a-button-step3-t sew-on-a-button-step3-d">
+  <title id="sew-on-a-button-step3-t">Needle coming up through the fabric from the back with the knot hidden</title>
+  <desc id="sew-on-a-button-step3-d">A cross-section of fabric. The needle comes up from underneath at the marked spot, pulling thread through until the knot stops against the back of the fabric.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Start from the back</text>
+  <rect x="60" y="130" width="400" height="26" rx="3" fill="#fef9c3" stroke="#374151" stroke-width="3"/>
+  <text x="110" y="122" text-anchor="start" font-family="sans-serif" font-size="12" fill="#9ca3af">Front (right side)</text>
+  <text x="110" y="188" text-anchor="start" font-family="sans-serif" font-size="12" fill="#9ca3af">Back (wrong side)</text>
+  <line x1="260" y1="150" x2="260" y2="96" stroke="#9ca3af" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="260" cy="104" r="3.5" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+  <path d="M260 104 Q262 70 296 62" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M260 156 L260 192" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="260" cy="202" r="9" fill="#b91c1c" stroke="#374151" stroke-width="2"/>
+  <line x1="300" y1="200" x2="330" y2="200" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="298.49" y="188" width="183.02" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="390" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Knot stays at the back</text>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#9ca3af">Take one tiny stitch first to anchor the thread</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 292" role="img" aria-labelledby="sl-t sl-d">
+  <title id="sl-t">Seed leaves and true leaves</title>
+  <desc id="sl-d">Two seedlings in soil. Left, too early: only the first pair of rounded seed leaves. Right, ready to move: true leaves with jagged edges have appeared above the seed leaves. A note says to hold a seedling by a leaf, never by the stem.</desc>
+  <rect width="520" height="292" fill="#ffffff"/>
+  <text x="260" y="26" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">When is a seedling ready to move?</text>
+  <rect x="60" y="215" width="140" height="32" rx="4" fill="#a16f4a"/>
+  <line x1="130" y1="215" x2="130" y2="150" stroke="#2f6b2f" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="106" cy="148" rx="24" ry="9" fill="#86c27a" stroke="#2f6b2f" stroke-width="2" transform="rotate(-12 106 148)"/>
+  <ellipse cx="154" cy="148" rx="24" ry="9" fill="#86c27a" stroke="#2f6b2f" stroke-width="2" transform="rotate(12 154 148)"/>
+  <text x="130" y="70" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#b91c1c" font-weight="bold">Too early</text>
+  <text x="130" y="92" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">Only the first pair of</text>
+  <text x="130" y="110" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">rounded seed leaves</text>
+  <rect x="320" y="215" width="140" height="32" rx="4" fill="#a16f4a"/>
+  <line x1="390" y1="215" x2="390" y2="130" stroke="#2f6b2f" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="366" cy="188" rx="24" ry="9" fill="#86c27a" stroke="#2f6b2f" stroke-width="2" transform="rotate(-12 366 188)"/>
+  <ellipse cx="414" cy="188" rx="24" ry="9" fill="#86c27a" stroke="#2f6b2f" stroke-width="2" transform="rotate(12 414 188)"/>
+  <polygon points="390,140 376,114 360,126 350,106 340,132 360,148" fill="#4caf50" stroke="#1b5e20" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="390,140 404,114 420,126 430,106 440,132 420,148" fill="#4caf50" stroke="#1b5e20" stroke-width="2" stroke-linejoin="round"/>
+  <text x="390" y="52" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#1d6f3a" font-weight="bold">Ready</text>
+  <text x="390" y="72" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">True leaves have appeared above</text>
+  <text x="390" y="90" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333">(shaped like the adult plant)</text>
+  <text x="304" y="200" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2f6b2f">seed leaves</text>
+  <text x="472" y="130" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1b5e20">true leaves</text>
+  <text x="260" y="275" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333" font-weight="bold">Hold a seedling by a leaf, never by the stem.</text>
+</svg>

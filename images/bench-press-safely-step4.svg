@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 306" role="img" aria-labelledby="bench-press-safely-step4-t bench-press-safely-step4-d">
+  <title id="bench-press-safely-step4-t">Five points of contact</title>
+  <desc id="bench-press-safely-step4-d">A lifter lying on a flat bench seen from the side, with numbered dots marking four of the five points of contact: 1 head on the bench, 2 shoulders and upper back on the bench, 3 hips on the bench, and 4 both feet flat on the floor. Text underneath says do not lift your head, hips or heels while you press.</desc>
+  <rect width="520" height="306" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Five points stay in place all through the lift</text>
+  <line x1="20" y1="262" x2="500" y2="262" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="90" y="186" width="320" height="12" rx="3" fill="#64748b" stroke="#334155" stroke-width="2"/>
+  <rect x="140" y="198" width="8" height="64" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <rect x="350" y="198" width="8" height="64" rx="0" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <path d="M262 174 L350 140 L346 254" fill="none" stroke="#334155" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="346" y1="254" x2="374" y2="254" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <path d="M168 173 L262 173" fill="none" stroke="#334155" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="169" r="15" fill="#f1f5f9" stroke="#334155" stroke-width="3"/>
+  <circle cx="120" cy="146" r="12" fill="#0f6b6b" stroke="#ffffff" stroke-width="2"/>
+  <text x="120" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff" font-weight="bold">1</text>
+  <circle cx="185" cy="146" r="12" fill="#0f6b6b" stroke="#ffffff" stroke-width="2"/>
+  <text x="185" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff" font-weight="bold">2</text>
+  <circle cx="256" cy="146" r="12" fill="#0f6b6b" stroke="#ffffff" stroke-width="2"/>
+  <text x="256" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff" font-weight="bold">3</text>
+  <circle cx="346" cy="228" r="12" fill="#0f6b6b" stroke="#ffffff" stroke-width="2"/>
+  <text x="346" y="233" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#ffffff" font-weight="bold">4</text>
+  <text x="40" y="56" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">1  Head on the bench</text>
+  <text x="40" y="76" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">2  Shoulders and upper back on the bench</text>
+  <text x="40" y="96" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">3  Hips on the bench</text>
+  <text x="40" y="116" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">4  Both feet flat on the floor (two points)</text>
+  <text x="260" y="296" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#475569">Do not lift your head, hips or heels while you press.</text>
+</svg>

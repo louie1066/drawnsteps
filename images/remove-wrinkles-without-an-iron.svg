@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="remove-wrinkles-without-an-iron-t remove-wrinkles-without-an-iron-d">
+  <title id="remove-wrinkles-without-an-iron-t">A smooth shirt hanging on a hanger</title>
+  <desc id="remove-wrinkles-without-an-iron-d">A smooth blue shirt on a hanger. Text says smooth shirt, no iron.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Steam relaxes the creases</text>
+  <line x1="260" y1="52" x2="260" y2="62" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M260 62 q-9 -10 -22 -4 M260 62 q9 -10 22 -4" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 70 L180 100 L198 130 L215 118 L215 220 L305 220 L305 118 L322 130 L340 100 L290 70 Q260 92 230 70 Z" fill="#bfdbfe" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="260" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Smooth shirt, no iron</text>
+</svg>

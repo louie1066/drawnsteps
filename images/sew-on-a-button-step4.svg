@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 6 476 278" role="img" aria-labelledby="sew-on-a-button-step4-t sew-on-a-button-step4-d">
+  <title id="sew-on-a-button-step4-t">Pin lying across the top of the button as a spacer</title>
+  <desc id="sew-on-a-button-step4-d">A side view of a button over fabric with a pin lying across the top of the button. The thread goes up through one hole, over the pin and down the other hole.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Place the button and a pin</text>
+  <rect x="60" y="200" width="400" height="26" rx="3" fill="#fef9c3" stroke="#374151" stroke-width="3"/>
+  <rect x="180" y="156" width="160" height="20" rx="8" fill="#bfdbfe" stroke="#374151" stroke-width="3"/>
+  <path d="M215 200 L215 150 Q215 128 260 128 Q305 128 305 150 L305 200" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="160" y1="140" x2="360" y2="140" stroke="#9ca3af" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="366" cy="140" r="7" fill="#b91c1c" stroke="#374151" stroke-width="2"/>
+  <rect x="62.95" y="84" width="94.1" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="110" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Pin on top</text>
+  <line x1="150" y1="108" x2="206" y2="134" stroke="#0f6b6b" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="311.08" y="84" width="197.84" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="410" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Stitches go over the pin</text>
+  <line x1="410" y1="108" x2="310" y2="126" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
+  <text x="260" y="266" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">The pin leaves slack for a shank</text>
+</svg>

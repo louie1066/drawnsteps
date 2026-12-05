@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="tie-a-simple-tie-knot-t tie-a-simple-tie-knot-d">
+  <title id="tie-a-simple-tie-knot-t">Cross, wrap, up through, down through</title>
+  <desc id="tie-a-simple-tie-knot-d">A tie crossing over itself in an X with a curved arrow wrapping the wide end behind. A second panel shows the finished knot with an arrow up behind it and an arrow down in front.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320" y="36" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#333333">Tie a four-in-hand knot</text>
+  <rect x="30" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <rect x="325" y="70" width="285" height="340" rx="12" fill="#f8fafc" stroke="#374151" stroke-width="2.5"/>
+  <text x="172.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">1. Cross and wrap</text>
+  <path d="M142.5 130 Q172.5 160 202.5 130" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="160.5" y="150" width="24" height="160" rx="4" fill="#bfdbfe" stroke="#374151" stroke-width="3"/>
+  <path d="M102.5 190 L130.5 170 L252.5 260 L227.5 292 Z" fill="#93c5fd" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="194.5" y="168" text-anchor="start" font-family="sans-serif" font-size="12" fill="#333333">narrow end</text>
+  <text x="120.5" y="268" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">wide end</text>
+  <path d="M247.5 300 Q172.5 335 112.5 290" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="172.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Wide end over, then behind</text>
+  <text x="467.5" y="96" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#333333">2. Up and through</text>
+  <path d="M427.5 130 Q467.5 160 507.5 130" fill="none" stroke="#374151" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M445.5 160 L489.5 160 L497.5 200 L467.5 215 L437.5 200 Z" fill="#93c5fd" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M449.5 215 L485.5 215 L503.5 330 L467.5 345 L431.5 330 Z" fill="#93c5fd" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="407.5" y1="300" x2="407.5" y2="175" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <line x1="529.5" y1="170" x2="529.5" y2="280" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="407.5" y="320" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">up</text>
+  <text x="529.5" y="300" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">down</text>
+  <text x="467.5" y="392" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Then slide the knot up to the collar</text>
+</svg>

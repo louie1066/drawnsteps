@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="fit-football-shin-pads-t fit-football-shin-pads-d">
+  <title id="fit-football-shin-pads-t">A shin pad fitted on the front of the leg</title>
+  <desc id="fit-football-shin-pads-d">Front view of a leg with a boot on. A shin pad covers the shin bone at the front of the leg. A double arrow at the top shows a gap of about 5 centimetres between the bottom of the knee and the top of the pad. A double arrow at the bottom shows a gap of about 2.5 centimetres between the bottom of the pad and the ankle bone. Text underneath says your socks then go over the top of the pad.</desc>
+  <rect width="520" height="340" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">A well-fitting shin pad</text>
+  <line x1="20" y1="298" x2="500" y2="298" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="158.0" y="40" width="64" height="76" rx="24" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <rect x="164.0" y="100" width="52" height="180" rx="18" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <circle cx="190" cy="88" r="20" fill="#fde7cc" stroke="#92400e" stroke-width="2.5"/>
+  <circle cx="214.0" cy="256" r="8" fill="#fde7cc" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M152.0 266 L152.0 298 L260 298 Q274 284 246 276 L218.0 266 Z" fill="#334155" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="168" y="132" width="44" height="104" rx="14" fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+  <line x1="182" y1="140" x2="182" y2="222" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="148" y1="108" x2="148" y2="132" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="142" y1="108" x2="154" y2="108" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="142" y1="132" x2="154" y2="132" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <text x="136" y="116" text-anchor="end" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">About 5 cm</text>
+  <text x="136" y="132" text-anchor="end" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">below the knee</text>
+  <line x1="232" y1="236" x2="232" y2="256" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="226" y1="236" x2="238" y2="236" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="226" y1="256" x2="238" y2="256" stroke="#0f6b6b" stroke-width="2" stroke-linecap="round"/>
+  <text x="248" y="240" text-anchor="start" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">About 2.5 cm above</text>
+  <text x="248" y="256" text-anchor="start" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">the ankle bone</text>
+  <text x="380" y="130" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Pad sits on the shin bone,</text>
+  <text x="380" y="146" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">at the front of the leg</text>
+  <line x1="330" y1="154" x2="210" y2="168" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="210" cy="168" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="326" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Your socks then go over the top of the pad.</text>
+</svg>

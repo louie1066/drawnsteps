@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 310" role="img" aria-labelledby="check-car-tyre-pressure-t check-car-tyre-pressure-d">
+  <title id="check-car-tyre-pressure-t">Checking a car tyre with a pressure gauge</title>
+  <desc id="check-car-tyre-pressure-d">A car wheel seen from the side with a small valve at the lower right of the rim, marked 1. A hose runs from the valve to a pressure gauge, marked 2, with a round dial and a red needle, marked 3. A caption says to check the tyres when they are cold and to compare the reading with the sticker on the car.</desc>
+  <rect width="520" height="310" fill="#ffffff"/>
+  <circle cx="150" cy="170" r="100" fill="#334155" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="150" cy="170" r="68.0" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="150.0" cy="140.0" r="5.0" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="178.5316954888546" cy="160.72949016875157" r="5.0" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="167.6335575687742" cy="194.27050983124843" r="5.0" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="132.3664424312258" cy="194.27050983124843" r="5.0" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="121.46830451114539" cy="160.72949016875157" r="5.0" fill="#94a3b8" stroke="#64748b" stroke-width="1.5"/>
+  <circle cx="150" cy="170" r="12.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+  <circle cx="212" cy="232" r="8" fill="#fbbf24" stroke="#334155" stroke-width="2.5"/>
+  <path d="M220 238 Q282 272 340 200" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="380" cy="150" r="62" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <circle cx="380" cy="150" r="54.56" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="348.4347532878325" y1="181.5652467121675" x2="343.1738788358046" y2="186.8261211641954" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="337.54483711258433" y1="163.79451862889766" x2="330.4689766313484" y2="166.09360506704726" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="335.90959247583305" y1="143.0167654806041" x2="328.56119122180525" y2="141.8528930607048" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="343.88548137110234" y1="123.76126633766401" x2="337.86639493295274" y2="119.388144060608" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="359.73386409162663" y1="110.22546876023125" x2="356.3561747735644" y2="103.59638022026981" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="380.0" y1="105.36" x2="380.0" y2="97.92" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="400.26613590837337" y1="110.22546876023125" x2="403.6438252264356" y2="103.5963802202698" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="416.11451862889766" y1="123.76126633766398" x2="422.13360506704726" y2="119.38814406060798" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="424.09040752416695" y1="143.01676548060408" x2="431.43880877819475" y2="141.85289306070476" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="422.45516288741567" y1="163.79451862889763" x2="429.53102336865163" y2="166.09360506704724" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="411.5652467121675" y1="181.56524671216746" x2="416.8261211641954" y2="186.8261211641954" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="389.0,112.6 391.7,119.1 383.6,117.1" fill="#0f6b6b"/>
+  <line x1="380" y1="150" x2="388.973639786621" y2="112.62210025991331" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="380" cy="150" r="5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <rect x="354" y="207" width="52" height="18" rx="4" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <circle cx="237" cy="210" r="13" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="237" y="215" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">1</text>
+  <line x1="226" y1="220" x2="220" y2="228" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="300" cy="232" r="13" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="300" y="237" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">2</text>
+  <circle cx="458" cy="95" r="13" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="458" y="100" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#ffffff" font-weight="bold">3</text>
+  <text x="150" y="296" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Check the tyres when they are cold</text>
+  <text x="150" y="282" text-anchor="middle" font-family="sans-serif" font-size="1" fill="#334155"></text>
+  <text x="405" y="262" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Then compare it with</text>
+  <text x="405" y="279" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">the number on your car's sticker</text>
+  <rect x="14" y="12" width="492" height="38" rx="8" fill="#f0fdfa" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="260" y="36" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">1 Valve (cap off)    2 Gauge pressed on    3 Read the number</text>
+</svg>

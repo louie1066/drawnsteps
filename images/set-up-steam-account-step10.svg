@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="set-up-steam-account-step10-t set-up-steam-account-step10-d">
+  <title id="set-up-steam-account-step10-t">Steam Guard on a phone</title>
+  <desc id="set-up-steam-account-step10-d">A phone showing a six character code that changes, with a countdown ring, beside a computer sign-in box where the code is typed. Below, a card says to write the recovery code down and keep it safe, and a red cross marks sharing a code with anyone.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Steam Guard Mobile Authenticator</text>
+  <rect x="40" y="50" width="100" height="170" rx="14" fill="#e9eef0" stroke="#444" stroke-width="4"/>
+  <rect x="48" y="72" width="84" height="126" rx="4" fill="#ffffff" stroke="#9aa7b0" stroke-width="2"/>
+  <text x="90" y="128" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#0f6b6b" font-weight="bold">123 456</text>
+  <text x="90" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">changes</text>
+  <circle cx="90" cy="175" r="12" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-dasharray="48 28"/>
+  <line x1="150" y1="130" x2="215" y2="130" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M204.5 135.8 L215 130 L204.5 124.2" fill="none" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="225" y="85" width="160" height="90" rx="8" fill="#f6f8f9" stroke="#555" stroke-width="3"/>
+  <text x="305" y="112" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Sign in</text>
+  <rect x="240" y="122" width="130" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="250" y="143" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">123 456</text>
+  <rect x="405" y="60" width="95" height="120" rx="8" fill="#fff7e0" stroke="#9a7a20" stroke-width="3"/>
+  <text x="452" y="90" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Recovery</text>
+  <text x="452" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">code</text>
+  <text x="452" y="134" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">Write it</text>
+  <text x="452" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">down, keep</text>
+  <text x="452" y="166" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333">it safe</text>
+  <rect x="60" y="238" width="400" height="44" rx="8" fill="#fdf1ee" stroke="#a3302a" stroke-width="3"/>
+  <path d="M77 251 L95 269 M95 251 L77 269" stroke="#a3302a" stroke-width="6" stroke-linecap="round"/>
+  <text x="280" y="266" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#a3302a" font-weight="bold">Never tell anyone a code</text>
+</svg>

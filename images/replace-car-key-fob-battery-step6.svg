@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" role="img" aria-labelledby="replace-car-key-fob-battery-step6-t replace-car-key-fob-battery-step6-d">
+  <title id="replace-car-key-fob-battery-step6-t">Fitting the battery the right way round</title>
+  <desc id="replace-car-key-fob-battery-step6-d">Two side views of a coin battery sitting in an open key fob. On the left, marked as correct, the battery sits the same way round as the old one with the plus side up. On the right, marked as wrong, the battery is upside down, with the minus side facing up. Text says to look at which side faces up before lifting the old one out, usually the plus side with the writing, and that a quick photo helps.</desc>
+  <rect width="520" height="240" fill="#ffffff"/>
+  <text x="130" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Same way round as the old one</text>
+  <text x="390" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Not upside down</text>
+  <rect x="30" y="50" width="200" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="60" y="100" width="140" height="14" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <rect x="70" y="84" width="120" height="16" rx="8" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <text x="130" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">+ side up</text>
+  <circle cx="210" cy="62" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M198 63 L207 73 L224 51" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="290" y="50" width="200" height="120" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="320" y="100" width="140" height="14" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <rect x="330" y="84" width="120" height="16" rx="8" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <text x="390" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">− side up</text>
+  <circle cx="470" cy="62" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="463" y1="55" x2="477" y2="69" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="463" y1="69" x2="477" y2="55" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="260" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Before you lift the old one out, look at which side faces up</text>
+  <text x="260" y="223" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">(usually the + side with the writing). A quick photo helps.</text>
+</svg>

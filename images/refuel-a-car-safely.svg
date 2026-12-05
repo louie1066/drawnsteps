@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" role="img" aria-labelledby="refuel-a-car-safely-t refuel-a-car-safely-d">
+  <title id="refuel-a-car-safely-t">Refuelling a car at a pump</title>
+  <desc id="refuel-a-car-safely-d">A fuel pump on the left with a hose running to the fuel flap on the back of a car, shown from the side. Labels say fuel pump, fuel flap and your car. Text at the top says engine off, right fuel, stop when the nozzle clicks off.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <rect x="30" y="60" width="80" height="170" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="3"/>
+  <rect x="42" y="76" width="56" height="34" rx="4" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+  <text x="70" y="98" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">FUEL</text>
+  <rect x="44" y="130" width="52" height="8" rx="0" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+  <text x="70" y="252" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fuel pump</text>
+  <path d="M110 150 C150 150 130 190 176 170" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 150 C150 150 130 190 176 170" fill="none" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M169.0 190 L169.0 163.0 Q169.0 146.8 187.0 146.8 L241.0 146.8 L277.0 100.0 L412.0 100.0 L461.5 146.8 L494.8 146.8 Q511.0 146.8 511.0 163.0 L511.0 190 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M251.8 143.2 L282.4 107.2 L404.8 107.2 L440.8 143.2 Z" fill="#bfdbfe" stroke="#334155" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="236.5" cy="191.8" r="27.0" fill="#334155" stroke="#334155" stroke-width="3"/>
+  <circle cx="236.5" cy="191.8" r="15.3" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="443.5" cy="191.8" r="27.0" fill="#334155" stroke="#334155" stroke-width="3"/>
+  <circle cx="443.5" cy="191.8" r="15.3" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="176" cy="168" r="9" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+  <text x="150" y="216" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Fuel flap</text>
+  <line x1="160" y1="204" x2="172" y2="178" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <text x="345" y="252" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Your car</text>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Engine off. Right fuel. Stop when the nozzle clicks off.</text>
+</svg>

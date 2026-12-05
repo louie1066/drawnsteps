@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="collaborate-in-google-docs-step6-t collaborate-in-google-docs-step6-d">
+  <title id="collaborate-in-google-docs-step6-t">Live editing by several people</title>
+  <desc id="collaborate-in-google-docs-step6-d">A document with two coloured cursors, one labelled Sam and one labelled Lee, in different lines. A note on the right says you see each person's cursor and changes as they type, and the document saves automatically.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">People edit at the same time</text>
+  <rect x="40" y="45" width="300" height="210" rx="4" fill="#ffffff" stroke="#8a959c" stroke-width="3"/>
+  <text x="54" y="71" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333" font-weight="bold">Class report</text>
+  <rect x="54" y="87" width="272" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="54" y="113" width="272" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="54" y="138" width="163" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="54" y="164" width="272" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="54" y="190" width="272" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="54" y="215" width="163" height="7" rx="3" fill="#d7dde1"/>
+  <rect x="120" y="116" width="3" height="18" fill="#3b6ea5"/><rect x="123" y="104" width="38" height="14" rx="3" fill="#3b6ea5"/>
+  <text x="142" y="115" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Sam</text>
+  <rect x="190" y="178" width="3" height="18" fill="#c0651a"/><rect x="193" y="166" width="38" height="14" rx="3" fill="#c0651a"/>
+  <text x="212" y="177" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Lee</text>
+  <text x="360" y="110" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">You see each</text>
+  <text x="360" y="134" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">person's cursor</text>
+  <text x="360" y="158" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">and their changes</text>
+  <text x="360" y="182" text-anchor="start" font-family="sans-serif" font-size="14" fill="#333">as they type.</text>
+  <text x="360" y="225" text-anchor="start" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Saved automatically</text>
+  <text x="260" y="282" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333">No need to email copies back and forth</text>
+</svg>

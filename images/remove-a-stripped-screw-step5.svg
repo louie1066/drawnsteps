@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 6 441 256" role="img" aria-labelledby="remove-a-stripped-screw-step5-t remove-a-stripped-screw-step5-d">
+  <title id="remove-a-stripped-screw-step5-t">Pliers gripping a raised screw head, and a screw extractor kit</title>
+  <desc id="remove-a-stripped-screw-step5-d">On the left pliers gripping the head of a screw that sticks up and turning it. On the right a packet of screw extractor bits, as a last option.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">If that fails</text>
+  <rect x="60" y="190" width="190" height="20" rx="3" fill="#d6b97a" stroke="#374151" stroke-width="3"/>
+  <rect x="130" y="150" width="50" height="40" rx="3" fill="#cbd5e1" stroke="#374151" stroke-width="3"/>
+  <g transform="translate(100 110) rotate(10)"><rect x="0" y="0" width="90" height="14" rx="3" fill="#9ca3af" stroke="#374151" stroke-width="2.5"/></g>
+  <g transform="translate(210 150) rotate(-170)"><rect x="0" y="0" width="90" height="14" rx="3" fill="#9ca3af" stroke="#374151" stroke-width="2.5"/></g>
+  <text x="155" y="245" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#333333">Pliers, if the head sticks up</text>
+  <rect x="320" y="110" width="150" height="70" rx="6" fill="#e5e7eb" stroke="#374151" stroke-width="3"/>
+  <polygon points="340,140 360,120 360,160" fill="#f59e0b" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="380,140 400,120 400,160" fill="#f59e0b" stroke="#374151" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="395" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#333333">Screw extractor kit</text>
+  <text x="395" y="230" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">from a hardware shop</text>
+</svg>

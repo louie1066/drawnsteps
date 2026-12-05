@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Safety | Drawnsteps</title>
+  <meta name="description" content="Passwords, sign-in security, scams and safe updates">
+  <link rel="canonical" href="https://fixwise-guides.netlify.app/online-safety/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drawnsteps">
+  <meta property="og:title" content="Online Safety | Drawnsteps">
+  <meta property="og:description" content="Passwords, sign-in security, scams and safe updates">
+  <meta property="og:url" content="https://fixwise-guides.netlify.app/online-safety/">
+  <meta name="twitter:card" content="summary">
+  
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css?v=2268bb2f">
+  <script src="../js/theme.js?v=2268bb2f"></script>
+</head>
+<body data-root="../">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="brand-row">
+      <div class="brand-left">
+        <a class="brand" href="../index.html">
+          <img src="../images/logo.svg" alt="" width="44" height="44">
+          <span class="brand-name">Drawnsteps</span>
+          <span class="brand-tag">Step-by-step fixes</span>
+        </a>
+      </div>
+      <!-- Right side, left to right: colour theme, search, then (phones only) the menu button. -->
+      <div class="header-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">
+          <!-- Two drawn icons; the CSS shows the one for the mode the button will switch to. -->
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/>
+          </svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>
+          </svg>
+        </button>
+        <div class="search-tool">
+          <div class="search-box" id="site-search-box">
+            <label class="visually-hidden" for="site-search-input">Search guides</label>
+            <input id="site-search-input" type="search" placeholder="Search guides" autocomplete="off">
+          </div>
+          <button id="searchToggle" class="icon-btn" type="button" aria-label="Search guides" aria-expanded="false" aria-controls="site-search">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-drawer">
+          <svg class="bars" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><line class="bar bar-top" x1="4" y1="6" x2="20" y2="6"/><line class="bar bar-mid" x1="4" y1="12" x2="20" y2="12"/><line class="bar bar-bot" x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="nav-row" aria-label="Categories">
+      <a class="nav-chip" href="../index.html">Home</a>
+      <div class="nav-group"><button class="nav-chip nav-group-btn is-current" type="button" aria-expanded="false" aria-controls="nav-group-0"><span>Technology</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-0"><a class="nav-chip" href="../computers/index.html">Computers</a><a class="nav-chip" href="../phones/index.html">Phones</a><a class="nav-chip" href="../cloud/index.html">Cloud and Online Files</a><a class="nav-chip" href="../online-safety/index.html" aria-current="page">Online Safety</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-1"><span>Around the Home</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-1"><a class="nav-chip" href="../home-repairs/index.html">Home Repairs</a><a class="nav-chip" href="../furniture/index.html">Furniture</a><a class="nav-chip" href="../cleaning/index.html">Cleaning</a><a class="nav-chip" href="../laundry/index.html">Clothes and Laundry</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-2"><span>Vehicles</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-2"><a class="nav-chip" href="../bikes/index.html">Bikes</a><a class="nav-chip" href="../cars/index.html">Cars and Driving</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-3"><span>Food</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-3"><a class="nav-chip" href="../kitchen/index.html">Kitchen</a><a class="nav-chip" href="../cooking/index.html">Cooking</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-4"><span>Garden and Pets</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-4"><a class="nav-chip" href="../garden/index.html">Garden</a><a class="nav-chip" href="../aquarium/index.html">Aquarium</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-5"><span>Life Skills</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-5"><a class="nav-chip" href="../study/index.html">Study and School Skills</a><a class="nav-chip" href="../money/index.html">Money and Admin</a><a class="nav-chip" href="../life-hacks/index.html">Life Hacks</a></div></div>
+      <div class="nav-group"><button class="nav-chip nav-group-btn" type="button" aria-expanded="false" aria-controls="nav-group-6"><span>Sport</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-group-panel" id="nav-group-6"><a class="nav-chip" href="../sports/index.html">Sports and Fitness</a></div></div>
+      <!-- Tablet and up: main.js moves any chips that do not fit into this dropdown. -->
+      <div class="nav-more" id="nav-more" hidden>
+        <button id="navMoreBtn" class="nav-chip nav-more-btn" type="button" aria-expanded="false" aria-controls="nav-more-panel">
+          <span>More</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="nav-more-panel" id="nav-more-panel" hidden></div>
+      </div>
+    </nav>
+
+    <div class="search-panel" id="site-search" role="search" hidden>
+      <div class="search-panel-inner">
+        <p id="site-search-status" class="search-status" aria-live="polite"></p>
+        <ul id="site-search-results" class="search-results"></ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Phone menu: slides in from the left. Hidden on tablet and larger, where the category row is used. -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="drawer" id="site-drawer" aria-label="Menu">
+    <div class="drawer-top">
+      <span class="drawer-title">Menu</span>
+      <!-- Menu search: this magnifier sits left of the X. Its field slides out to the left inside the menu. -->
+      <div class="drawer-tools">
+        <div class="search-box" id="menu-search-box">
+          <label class="visually-hidden" for="menu-search-input">Search guides</label>
+          <input id="menu-search-input" type="search" placeholder="Search guides" autocomplete="off">
+        </div>
+        <button id="menuSearchToggle" class="icon-btn" type="button" aria-label="Search guides" aria-expanded="false" aria-controls="menu-search-panel">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <button id="drawerClose" class="icon-btn" type="button" aria-label="Close menu">
+        <svg class="bars bars-x" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><line class="bar bar-top" x1="4" y1="6" x2="20" y2="6"/><line class="bar bar-mid" x1="4" y1="12" x2="20" y2="12"/><line class="bar bar-bot" x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+    </div>
+    <!-- Menu search results. Shown in place of the category links while a search is open. -->
+    <div class="drawer-results" id="menu-search-panel" hidden>
+      <p id="menu-search-status" class="search-status" aria-live="polite"></p>
+      <ul id="menu-search-results" class="search-results"></ul>
+    </div>
+    <nav class="drawer-nav" id="drawer-nav" aria-label="Categories">
+      <a class="drawer-link" href="../index.html">Home</a>
+      <details class="drawer-group" open><summary class="drawer-link drawer-group-summary">Technology</summary><a class="drawer-link drawer-sub" href="../computers/index.html">Computers</a><a class="drawer-link drawer-sub" href="../phones/index.html">Phones</a><a class="drawer-link drawer-sub" href="../cloud/index.html">Cloud and Online Files</a><a class="drawer-link drawer-sub" href="../online-safety/index.html" aria-current="page">Online Safety</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Around the Home</summary><a class="drawer-link drawer-sub" href="../home-repairs/index.html">Home Repairs</a><a class="drawer-link drawer-sub" href="../furniture/index.html">Furniture</a><a class="drawer-link drawer-sub" href="../cleaning/index.html">Cleaning</a><a class="drawer-link drawer-sub" href="../laundry/index.html">Clothes and Laundry</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Vehicles</summary><a class="drawer-link drawer-sub" href="../bikes/index.html">Bikes</a><a class="drawer-link drawer-sub" href="../cars/index.html">Cars and Driving</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Food</summary><a class="drawer-link drawer-sub" href="../kitchen/index.html">Kitchen</a><a class="drawer-link drawer-sub" href="../cooking/index.html">Cooking</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Garden and Pets</summary><a class="drawer-link drawer-sub" href="../garden/index.html">Garden</a><a class="drawer-link drawer-sub" href="../aquarium/index.html">Aquarium</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Life Skills</summary><a class="drawer-link drawer-sub" href="../study/index.html">Study and School Skills</a><a class="drawer-link drawer-sub" href="../money/index.html">Money and Admin</a><a class="drawer-link drawer-sub" href="../life-hacks/index.html">Life Hacks</a></details>
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Sport</summary><a class="drawer-link drawer-sub" href="../sports/index.html">Sports and Fitness</a></details>
+      <!-- Same links as the page footer, as one more collapsible group like the categories.
+           It uses the .drawer-group class, so the existing accordion script handles it. -->
+      <details class="drawer-group"><summary class="drawer-link drawer-group-summary">Site Information</summary>
+        <a class="drawer-link drawer-sub" href="../about.html">About us</a>
+        <a class="drawer-link drawer-sub" href="../contact.html">Contact us</a>
+        <a class="drawer-link drawer-sub" href="../privacy.html">Privacy policy</a>
+        <a class="drawer-link drawer-sub" href="../terms.html">Terms of use</a>
+        <a class="drawer-link drawer-sub" href="../licence.html">Licence</a>
+        <a class="drawer-link drawer-sub" href="../sitemap.html">Site map</a>
+      </details>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <p class="breadcrumb breadcrumb--top"><a href="../index.html">Home</a> / <span aria-current="page">Online Safety</span></p><section class="intro"><h1>Online Safety</h1><p class="lead">Passwords, sign-in security, scams and safe updates</p></section><nav class="pager" aria-label="Pages"><span class="nav-chip" aria-current="page" aria-label="Page 1, current page">1</span><a class="nav-chip" href="page-2.html" aria-label="Page 2">2</a><a class="nav-chip pager-arrow" href="page-2.html" aria-label="Next page"><svg class="pager-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m6 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg></a></nav><div class="grid"><a class="card card-link guide-card" href="../guides/set-up-two-factor-sign-in.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to set up two-factor sign-in</h3><p class="card-text">Add a second step to your account sign-in with an authenticator app, so a password alone is not enough.</p></a><a class="card card-link guide-card" href="../guides/update-software-safely.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to update software safely</h3><p class="card-text">Install software updates safely, after backing up and only from official sources.</p></a><a class="card card-link guide-card" href="../guides/create-strong-password.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to create a strong password</h3><p class="card-text">Make passwords that are hard to guess and easy to manage, so one stolen password cannot open every account</p></a><a class="card card-link guide-card" href="../guides/spot-phishing-email.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to spot a phishing email</h3><p class="card-text">Learn the warning signs of fake emails that try to steal passwords or money, and what to do if one reaches you.</p></a><a class="card card-link guide-card" href="../guides/stay-safe-public-wifi.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to stay safe on public Wi-Fi</h3><p class="card-text">Use café, airport and hotel guest Wi-Fi without giving away your passwords or personal information.</p></a><a class="card card-link guide-card" href="../guides/spot-fake-website.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to spot a fake website</h3><p class="card-text">Check whether a shop or login page is real before you enter your details or pay.</p></a><a class="card card-link guide-card" href="../guides/set-up-password-manager.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to set up a password manager</h3><p class="card-text">Use a password manager to create and store a different strong password for every account, so you only have to remember one.</p></a><a class="card card-link guide-card" href="../guides/check-email-data-breach.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to check if your email was in a data breach</h3><p class="card-text">Find out whether your email address has appeared in a known data breach, and what to do about it.</p></a><a class="card card-link guide-card" href="../guides/spot-scam-text.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to spot a scam text</h3><p class="card-text">Recognise fake text messages about parcels, banks and prizes, and know what to do when one arrives.</p></a><a class="card card-link guide-card" href="../guides/protect-against-ai-voice-scams.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to protect yourself from AI voice scams</h3><p class="card-text">Recognise a cloned voice asking for money and check it before you act.</p></a><a class="card card-link guide-card" href="../guides/stop-strangers-messaging-you.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to stop strangers messaging you on social media</h3><p class="card-text">Limit who can send you messages and block accounts that bother you.</p></a><a class="card card-link guide-card" href="../guides/check-links-before-clicking.html"><p class="card-label">Online Safety</p><h3 class="card-title">How to check a link before you click it</h3><p class="card-text">Spot a dangerous link in a message or email before it can harm you.</p></a></div><nav class="pager" aria-label="Pages"><span class="nav-chip" aria-current="page" aria-label="Page 1, current page">1</span><a class="nav-chip" href="page-2.html" aria-label="Page 2">2</a><a class="nav-chip pager-arrow" href="page-2.html" aria-label="Next page"><svg class="pager-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m6 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg></a></nav><p class="breadcrumb breadcrumb--bottom"><a href="../index.html">Home</a> / <span aria-current="page">Online Safety</span></p>
+  </main>
+
+  <footer class="site-footer">
+    <nav class="footer-nav" aria-label="Footer">
+      <a class="footer-link" href="../index.html">Home</a>
+      <a class="footer-link" href="../about.html">About us</a>
+      <a class="footer-link" href="../contact.html">Contact us</a>
+      <a class="footer-link" href="../privacy.html">Privacy policy</a>
+      <a class="footer-link" href="../terms.html">Terms of use</a>
+      <a class="footer-link" href="../licence.html">Licence</a>
+      <a class="footer-link" href="../sitemap.html">Site map</a>
+    </nav>
+    <p>© 2026 Drawnsteps. Free step-by-step guides for everyday jobs.</p>
+  </footer>
+
+  <script src="../js/search-index.js?v=2268bb2f" defer></script>
+  <script src="../js/search.js?v=2268bb2f" defer></script>
+  <script src="../js/contact.js?v=2268bb2f" defer></script>
+  <script src="../js/main.js?v=2268bb2f" defer></script>
+</body>
+</html>

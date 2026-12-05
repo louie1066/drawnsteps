@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 418" role="img" aria-labelledby="command-prompt-terminal-main-commands-step20-t command-prompt-terminal-main-commands-step20-d">
+  <title id="command-prompt-terminal-main-commands-step20-t">Getting help with help on Windows and man on a Mac</title>
+  <desc id="command-prompt-terminal-main-commands-step20-d">On Windows, typing help copy prints a short description of the copy command. On a Mac, typing man cp opens a manual page with a colon at the bottom waiting for a key. Press Space for the next page and q to quit and return to the prompt.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="460" height="418" fill="#ffffff"/>
+  <text x="230.0" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333333" font-weight="bold">Getting help for a command</text>
+  <rect x="8" y="40" width="92" height="26" rx="13" fill="#1d4ed8"/><text x="54.0" y="58.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Windows</text>
+  <rect x="8" y="72" width="444" height="70" rx="8" fill="#1f2937"/>
+  <text x="22" y="98" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#9ca3af" textLength="117.0" lengthAdjust="spacing">C:\Users\Sam&gt;</text>
+  <text x="148.0" y="98" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#fde68a" font-weight="bold" textLength="81.0" lengthAdjust="spacing">help copy</text>
+  <text x="22" y="126" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#e5e7eb" textLength="297.0" lengthAdjust="spacing">Copies files to another location.</text>
+  <rect x="8" y="158" width="52" height="26" rx="13" fill="#374151"/><text x="34.0" y="176.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Mac</text>
+  <rect x="8" y="190" width="444" height="130" rx="8" fill="#1f2937"/>
+  <text x="22" y="216" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#9ca3af" textLength="99.0" lengthAdjust="spacing">sam@Mac ~ %</text>
+  <text x="130.0" y="216" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#fde68a" font-weight="bold" textLength="54.0" lengthAdjust="spacing">man cp</text>
+  <text x="22" y="246" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#e5e7eb" font-weight="bold" textLength="36.0" lengthAdjust="spacing">NAME</text>
+  <text x="22" y="270" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#e5e7eb" textLength="180.0" lengthAdjust="spacing">    cp -- copy files</text>
+  <text x="22" y="296" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#fde68a" font-weight="bold" textLength="9.0" lengthAdjust="spacing">:</text>
+  <text x="44" y="298" text-anchor="start" font-family="sans-serif" font-size="14" fill="#d1d5db">(waiting for a key)</text>
+  <rect x="22" y="337" width="76" height="32" rx="7" fill="#9ca3af"/><rect x="22" y="334" width="76" height="32" rx="7" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/><text x="60.0" y="355.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333" font-weight="bold">Space</text>
+  <text x="108" y="356" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">next page</text>
+  <rect x="236" y="337" width="44" height="32" rx="7" fill="#9ca3af"/><rect x="236" y="334" width="44" height="32" rx="7" fill="#f9fafb" stroke="#4b5563" stroke-width="2"/><text x="258.0" y="355.0" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">q</text>
+  <text x="290" y="356" text-anchor="start" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">quit, back to prompt</text>
+  <text x="230.0" y="392" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#333333">Replace copy or cp with the command you want to learn about.</text>
+</svg>

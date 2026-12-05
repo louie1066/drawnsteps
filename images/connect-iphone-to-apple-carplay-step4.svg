@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 265" role="img" aria-labelledby="connect-iphone-to-apple-carplay-step4-t connect-iphone-to-apple-carplay-step4-d">
+  <title id="connect-iphone-to-apple-carplay-step4-t">Finding the right USB port</title>
+  <desc id="connect-iphone-to-apple-carplay-step4-d">A car's centre console with a row of ports and buttons. A USB port on the left has an arrow pointing at it from below. Text says to use the USB port with a phone or CarPlay symbol beside it, that some cars have more than one USB port and only one works with CarPlay, and that the handbook shows which port to use.</desc>
+  <rect width="520" height="265" fill="#ffffff"/>
+  <rect x="60" y="40" width="400" height="130" rx="18" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Centre console, or under the dashboard</text>
+  <rect x="120" y="80" width="54" height="30" rx="5" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <text x="147" y="100" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" font-weight="bold">USB</text>
+  <rect x="210" y="80" width="54" height="30" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <text x="237" y="100" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff" font-weight="bold">AUX</text>
+  <rect x="300" y="80" width="120" height="40" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+  <text x="360" y="105" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#64748b">Other buttons</text>
+  <line x1="147" y1="150" x2="147.0" y2="126.0" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round"/><polygon points="147,116 153.0,126.0 141.0,126.0" fill="#0f6b6b"/>
+  <text x="260" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Use the USB port with a phone or CarPlay symbol beside it.</text>
+  <text x="260" y="223" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Some cars have more than one USB port, and only one works with CarPlay.</text>
+  <text x="260" y="252" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Your handbook shows which port to use.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 250" role="img" aria-labelledby="set-up-a-badminton-net-step4-t set-up-a-badminton-net-step4-d">
+  <title id="set-up-a-badminton-net-step4-t">A net tied to the post compared with a gap</title>
+  <desc id="set-up-a-badminton-net-step4-d">Two close-up drawings of the end of a net beside a post. On the left, marked as good, the net edge is tied to the post in three places along its full depth. On the right, marked as wrong, there is a gap between the post and the net edge. Text says to tie the full depth of the net to each post if you need to, and that a shuttle can slip through or catch in a gap.</desc>
+  <rect width="520" height="250" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">No gaps between the net and the posts</text>
+  <rect x="14" y="40" width="240" height="196" rx="10" fill="#f0fdf4" stroke="#1d6f3a" stroke-width="2"/>
+  <rect x="266" y="40" width="240" height="196" rx="10" fill="#fef2f2" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="40" cy="66" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M28 67 L37 77 L54 55" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="292" cy="66" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="285" y1="59" x2="299" y2="73" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="285" y1="73" x2="299" y2="59" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="90" y="84" width="14" height="106" rx="2" fill="#a8a29e" stroke="#57534e" stroke-width="2"/>
+  <rect x="104" y="90" width="130" height="100" rx="0" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+  <line x1="104" y1="100" x2="94" y2="100" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="104" y1="140" x2="94" y2="140" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="104" y1="180" x2="94" y2="180" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/>
+  <text x="134" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1d6f3a" font-weight="bold">Tied to the post</text>
+  <rect x="342" y="84" width="14" height="106" rx="2" fill="#a8a29e" stroke="#57534e" stroke-width="2"/>
+  <rect x="396" y="90" width="100" height="100" rx="0" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+  <line x1="358" y1="140" x2="394" y2="140" stroke="#b91c1c" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <line x1="376" y1="118" x2="376.0" y2="124.0" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/><polygon points="376,134 370.0,124.0 382.0,124.0" fill="#b91c1c"/>
+  <text x="430" y="70" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">A gap</text>
+  <text x="376" y="108" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">gap</text>
+  <text x="134" y="212" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">Tie the full depth of the net</text>
+  <text x="134" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">to each post if you need to.</text>
+  <text x="386" y="212" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">A shuttle can slip through</text>
+  <text x="386" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b91c1c" font-weight="bold">or catch in the gap.</text>
+</svg>

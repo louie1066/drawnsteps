@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 6 388 242" role="img" aria-labelledby="fix-a-wobbly-table-step3-t fix-a-wobbly-table-step3-d">
+  <title id="fix-a-wobbly-table-step3-t">Cardboard folded into a small pad of the right thickness</title>
+  <desc id="fix-a-wobbly-table-step3-d">A small strip of cardboard folded over several times into a thick pad, next to a ruler marked to match the gap.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Fold a pad to size</text>
+  <rect x="100" y="160" width="120" height="14" rx="2" fill="#d6b97a" stroke="#374151" stroke-width="3"/>
+  <rect x="100" y="146" width="120" height="14" rx="2" fill="#c9a45a" stroke="#374151" stroke-width="3"/>
+  <rect x="100" y="132" width="120" height="14" rx="2" fill="#d6b97a" stroke="#374151" stroke-width="3"/>
+  <rect x="303.31" y="94" width="153.38" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="380" y="111" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Fold until it fits</text>
+  <rect x="318.13" y="144" width="123.74" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="380" y="161" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">the gap snugly</text>
+  <text x="380" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Cardboard, a coaster or a</text>
+  <text x="380" y="230" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">wooden wedge all work</text>
+</svg>

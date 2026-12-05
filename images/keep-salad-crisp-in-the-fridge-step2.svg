@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="74 6 371 279" role="img" aria-labelledby="keep-salad-crisp-in-the-fridge-step2-t keep-salad-crisp-in-the-fridge-step2-d">
+  <title id="keep-salad-crisp-in-the-fridge-step2-t">Pat each leaf dry</title>
+  <desc id="keep-salad-crisp-in-the-fridge-step2-d">Salad leaves laid on a paper towel with water drops falling away and a red arrow, with a note to pat every leaf dry.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Dry the leaves</text>
+  <rect x="140" y="160" width="240" height="18" rx="3" fill="#fef9c3" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="210" cy="135" rx="44" ry="20" fill="#4ade80" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="290" cy="130" rx="48" ry="22" fill="#86efac" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="340" cy="140" rx="34" ry="18" fill="#4ade80" stroke="#374151" stroke-width="2"/>
+  <path d="M244 197 Q250 207 244 213 Q238 207 244 197 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M260 197 Q266 207 260 213 Q254 207 260 197 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276 197 Q282 207 276 213 Q270 207 276 197 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="184" y="245" width="152" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Pat every leaf dry</text>
+</svg>

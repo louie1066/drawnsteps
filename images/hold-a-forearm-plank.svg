@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 296" role="img" aria-labelledby="hold-a-forearm-plank-t hold-a-forearm-plank-d">
+  <title id="hold-a-forearm-plank-t">A forearm plank from the side</title>
+  <desc id="hold-a-forearm-plank-d">Side view of a person holding a forearm plank on a mat, resting on the forearms and toes. A green dashed line shows one straight line from the head to the heels. Labels say one straight line from head to heels, elbows directly under shoulders, forearms flat side by side, and rest on your toes.</desc>
+  <rect width="520" height="296" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">The forearm plank (side view)</text>
+  <line x1="20" y1="232" x2="500" y2="232" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="40" y="232" width="440" height="8" rx="3" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="242.0" y1="193.0" x2="94" y2="220" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+  <line x1="94" y1="220" x2="86" y2="229" stroke="#1e293b" stroke-width="8" stroke-linecap="round"/>
+  <line x1="390" y1="166" x2="242.0" y2="193.0" stroke="#0f6b6b" stroke-width="17" stroke-linecap="round"/>
+  <line x1="390" y1="166" x2="390" y2="226" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+  <line x1="390" y1="226" x2="440" y2="226" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="416" cy="146" r="13" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <line x1="82" y1="222" x2="410" y2="154" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="150" y="80" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">One straight line</text>
+  <text x="150" y="98" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">from head to heels</text>
+  <text x="410" y="66" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Elbows directly</text>
+  <text x="410" y="82" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">under shoulders</text>
+  <line x1="410" y1="90" x2="391" y2="168" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="391" cy="168" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="420" y="272" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Forearms flat, side by side</text>
+  <line x1="430" y1="260" x2="420" y2="228" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="420" cy="228" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="110" y="272" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Rest on your toes</text>
+  <line x1="120" y1="260" x2="98" y2="228" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="98" cy="228" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

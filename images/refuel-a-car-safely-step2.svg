@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-labelledby="refuel-a-car-safely-step2-t refuel-a-car-safely-step2-d">
+  <title id="refuel-a-car-safely-step2-t">Which side is the fuel flap</title>
+  <desc id="refuel-a-car-safely-step2-d">On the left, a dashboard fuel gauge with a small pump symbol and an arrow beside it pointing left. Text says the arrow next to the pump symbol points to the flap side. On the right, a top view of a car with the fuel flap on its left side and an arrow pointing at it, with the heading park with that side at the pump.</desc>
+  <rect width="520" height="260" fill="#ffffff"/>
+  <text x="130" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">On the dashboard</text>
+  <text x="390" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155" font-weight="bold">Park with that side at the pump</text>
+  <circle cx="130" cy="120" r="70" fill="#f8fafc" stroke="#334155" stroke-width="4"/>
+  <path d="M80 150 A60 60 0 0 1 180 150" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="130" y1="120" x2="100" y2="92" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="130" cy="120" r="6" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <rect x="116" y="148" width="22" height="26" rx="3" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <line x1="138" y1="156" x2="150" y2="152" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <line x1="150" y1="152" x2="150" y2="166" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="94,160 108,152 108,168" fill="#0f6b6b"/>
+  <text x="130" y="205" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">The arrow next to the pump</text>
+  <text x="130" y="221" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">symbol points to the flap side</text>
+  <rect x="330" y="50" width="120" height="170" rx="30" fill="#f1f5f9" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="342" y="100" width="96" height="28" rx="6" fill="#bfdbfe" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="330" cy="150" r="9" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+  <line x1="290" y1="150" x2="308.0" y2="150.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="318,150 308.0,156.0 308.0,144.0" fill="#0f6b6b"/>
+  <text x="285" y="138" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Flap</text>
+  <text x="390" y="245" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Top view of the car</text>
+</svg>

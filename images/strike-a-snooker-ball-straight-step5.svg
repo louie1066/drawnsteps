@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 0 434 260" role="img" aria-labelledby="strike-a-snooker-ball-straight-step5-t strike-a-snooker-ball-straight-step5-d">
+  <title id="strike-a-snooker-ball-straight-step5-t">Aim for the middle of the white</title>
+  <desc id="strike-a-snooker-ball-straight-step5-d">The white ball seen from behind, with a green dot at its centre and four red dots to the left, right, above and below. Text says that hitting the middle makes the white roll straight, hitting left or right adds sideways spin and can pull the white off line, and hitting high or low changes how the white rolls after it hits the red.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#0f6b6b" font-weight="bold">Hit the middle of the white</text>
+  <circle cx="130" cy="135" r="78" fill="#ffffff" stroke="#334155" stroke-width="4"/>
+  <line x1="52" y1="135" x2="208" y2="135" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <line x1="130" y1="57" x2="130" y2="213" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+  <circle cx="130" cy="135" r="11" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+  <circle cx="84" cy="135" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="176" cy="135" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="130" cy="89" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="130" cy="181" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="130" y="243" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">The white, seen from behind</text>
+  <circle cx="262" cy="60" r="9" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+  <text x="282" y="58" text-anchor="start" font-family="sans-serif" font-size="14" fill="#1d6f3a" font-weight="bold">Middle</text>
+  <text x="282" y="76" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">The white rolls straight.</text>
+  <circle cx="262" cy="128" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="282" y="126" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">Left or right</text>
+  <text x="282" y="144" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">Adds sideways spin and can</text>
+  <text x="282" y="161" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">pull the white off line.</text>
+  <circle cx="262" cy="208" r="7" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="282" y="206" text-anchor="start" font-family="sans-serif" font-size="14" fill="#b91c1c" font-weight="bold">High or low</text>
+  <text x="282" y="224" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">Changes how the white rolls</text>
+  <text x="282" y="241" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">after it hits the red.</text>
+</svg>

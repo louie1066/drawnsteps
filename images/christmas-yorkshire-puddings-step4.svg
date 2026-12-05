@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-labelledby="christmas-yorkshire-puddings-step4-t christmas-yorkshire-puddings-step4-d">
+  <title id="christmas-yorkshire-puddings-step4-t">Pouring batter into hot oil</title>
+  <desc id="christmas-yorkshire-puddings-step4-d">A jug pouring batter into three holes of a tin that hold hot oil. Text says to pour the batter in quickly, fill each hole about halfway and close the oven door straight away.</desc>
+  <rect width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f6b6b" font-weight="bold">Pour the batter into the hot oil quickly</text>
+  <rect x="120" y="56" width="130" height="66" rx="12" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <path d="M250 66 L270 52 L270 80 L250 70" fill="#ffffff" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="190" y1="122" x2="190" y2="150" stroke="#fef3c7" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="150" cy="178" rx="46" ry="14" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="150" cy="170" rx="24" ry="9" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="260" cy="178" rx="46" ry="14" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="260" cy="170" rx="24" ry="9" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="370" cy="178" rx="46" ry="14" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="370" cy="170" rx="24" ry="9" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <text x="260" y="218" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fill each hole about halfway</text>
+  <text x="260" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">The fat should sizzle. Close the oven door straight away.</text>
+  <text x="400" y="96" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Hot oil</text>
+  <line x1="380" y1="104" x2="370" y2="166" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="370" cy="166" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

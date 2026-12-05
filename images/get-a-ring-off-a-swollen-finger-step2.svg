@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="39 6 436 242" role="img" aria-labelledby="get-a-ring-off-a-swollen-finger-step2-t get-a-ring-off-a-swollen-finger-step2-d">
+  <title id="get-a-ring-off-a-swollen-finger-step2-t">Finger held under cold water with an ice pack wrapped in cloth</title>
+  <desc id="get-a-ring-off-a-swollen-finger-step2-d">A finger under a cold tap and an ice pack wrapped in a cloth beside it, with a note not to put ice directly on the skin.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Cool it down</text>
+  <path d="M60 40 L170 40 Q190 40 190 60 L190 80" fill="none" stroke="#9ca3af" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="176" y="80" width="28" height="14" rx="2" fill="#9ca3af" stroke="#374151" stroke-width="2"/>
+  <rect x="175" y="115" width="30" height="90" rx="16" fill="#fde68a" stroke="#374151" stroke-width="3"/>
+  <line x1="190" y1="100" x2="190" y2="106" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <line x1="190" y1="112" x2="190" y2="118" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <line x1="190" y1="124" x2="190" y2="130" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+  <rect x="310" y="100" width="100" height="70" rx="8" fill="#bfdbfe" stroke="#374151" stroke-width="3"/>
+  <rect x="299.605" y="44" width="160.79" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="380" y="61" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Ice pack in a cloth</text>
+  <text x="360" y="210" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">About 5 minutes. No ice</text>
+  <text x="360" y="230" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">straight on the skin</text>
+</svg>

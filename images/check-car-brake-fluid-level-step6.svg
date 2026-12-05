@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="29 0 420 269" role="img" aria-labelledby="check-car-brake-fluid-level-step6-t check-car-brake-fluid-level-step6-d">
+  <title id="check-car-brake-fluid-level-step6-t">Checking the colour of the brake fluid</title>
+  <desc id="check-car-brake-fluid-level-step6-d">Two glass vials of brake fluid. The left one is clear to light amber, marked as fine. The right one is dark brown or black, marked as old fluid that a garage should change. Text says dark fluid needs changing even when the level is right.</desc>
+  <rect width="520" height="270" fill="#ffffff"/>
+  <rect x="70" y="50" width="70" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="73" y="72" width="64" height="85" rx="8" fill="#fde68a" stroke="none" stroke-width="0"/>
+  <rect x="330" y="50" width="70" height="110" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <rect x="333" y="72" width="64" height="85" rx="8" fill="#4b3621" stroke="none" stroke-width="0"/>
+  <circle cx="105" cy="30" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M93 31 L102 41 L119 19" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="365" cy="30" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="358" y1="23" x2="372" y2="37" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="358" y1="37" x2="372" y2="23" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="105" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Clear to light amber</text>
+  <text x="105" y="208" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fluid is fine</text>
+  <text x="365" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Dark brown or black</text>
+  <text x="365" y="208" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Old fluid: ask a garage</text>
+  <text x="365" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">to change it</text>
+  <text x="260" y="252" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Dark fluid needs changing even when the level is right.</text>
+</svg>

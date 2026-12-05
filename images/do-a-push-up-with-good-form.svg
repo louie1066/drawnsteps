@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 296" role="img" aria-labelledby="do-a-push-up-with-good-form-t do-a-push-up-with-good-form-d">
+  <title id="do-a-push-up-with-good-form-t">The push-up up position from the side</title>
+  <desc id="do-a-push-up-with-good-form-d">Side view of a person in the up position of a push-up, arms straight, hands flat on the floor under the shoulders and toes on the floor. A green dashed line shows the body in one straight line from the heels to the shoulders. Labels say body in one straight line from heels to shoulders, hands under your shoulders, toes on the floor, and fingers point forward.</desc>
+  <rect width="520" height="296" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Push-up: the up position (side view)</text>
+  <line x1="20" y1="232" x2="500" y2="232" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+  <line x1="260.0" y1="183.0" x2="110.0" y2="218" stroke="#334155" stroke-width="13" stroke-linecap="round"/>
+  <line x1="110.0" y1="218" x2="102.0" y2="229" stroke="#1e293b" stroke-width="8" stroke-linecap="round"/>
+  <line x1="410" y1="148" x2="260.0" y2="183.0" stroke="#0f6b6b" stroke-width="17" stroke-linecap="round"/>
+  <line x1="410" y1="148" x2="411" y2="188" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+  <line x1="411" y1="188" x2="413" y2="228" stroke="#fcd9b6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="433.372189033803" cy="140.54648922544595" r="13" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <line x1="396" y1="230" x2="432" y2="230" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <line x1="96.0" y1="220" x2="440" y2="130" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="120" y="70" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">Body in one straight line</text>
+  <text x="120" y="88" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">from heels to shoulders</text>
+  <text x="430" y="62" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Hands under</text>
+  <text x="430" y="78" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">your shoulders</text>
+  <line x1="430" y1="86" x2="411" y2="148" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="411" cy="148" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="110" y="276" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Toes on the floor</text>
+  <line x1="120" y1="262" x2="108" y2="232" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="108" cy="232" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="420" y="276" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Fingers point forward</text>
+  <line x1="430" y1="262" x2="420" y2="232" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="420" cy="232" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

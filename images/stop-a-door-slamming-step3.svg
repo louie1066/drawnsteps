@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="stop-a-door-slamming-step3-t stop-a-door-slamming-step3-d">
+  <title id="stop-a-door-slamming-step3-t">Three felt pads stuck down the door frame edge</title>
+  <desc id="stop-a-door-slamming-step3-d">A tall strip showing the edge of a door frame with three orange pads: near the top, in the middle, and near the bottom.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Three pads, evenly spaced</text>
+  <rect x="220" y="50" width="50" height="230" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <rect x="228" y="80" width="34" height="24" rx="3" fill="#fb923c" stroke="#9a3412" stroke-width="2"/>
+  <text x="300" y="97" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">Near the top</text>
+  <rect x="228" y="150" width="34" height="24" rx="3" fill="#fb923c" stroke="#9a3412" stroke-width="2"/>
+  <text x="300" y="167" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">Middle</text>
+  <rect x="228" y="225" width="34" height="24" rx="3" fill="#fb923c" stroke="#9a3412" stroke-width="2"/>
+  <text x="300" y="242" text-anchor="start" font-family="sans-serif" font-size="14" fill="#334155">Near the bottom</text>
+  <text x="85" y="165" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Frame edge</text>
+  <line x1="130" y1="160" x2="204.0" y2="160.0" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/><polygon points="214,160 204.0,166.0 204.0,154.0" fill="#94a3b8"/>
+</svg>

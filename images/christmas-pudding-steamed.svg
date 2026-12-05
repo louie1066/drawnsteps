@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-pudding-steamed-t christmas-pudding-steamed-d">
+  <title id="christmas-pudding-steamed-t">A pudding basin in a pan of water</title>
+  <desc id="christmas-pudding-steamed-d">A pudding basin with a cream-coloured pudding sits in a large pan of water. The water comes halfway up the sides of the basin. Labels say water halfway up the basin, and foil and paper lid.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Steaming the pudding in a pan of water</text>
+  <rect x="110" y="220" width="300" height="50" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <rect x="90" y="230" width="22" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="398" y="230" width="22" height="12" rx="3" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <rect x="116" y="190" width="288" height="30" rx="4" fill="#bae6fd" stroke="none" stroke-width="0"/>
+  <path d="M170 118 L350 118 L330 226 L190 226 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="260" cy="118" rx="92" ry="12" fill="#f5f5f4" stroke="#92400e" stroke-width="2"/>
+  <text x="440" y="176" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Water halfway up</text>
+  <line x1="430" y1="184" x2="398" y2="204" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="398" cy="204" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="90" y="100" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Foil and paper lid</text>
+  <line x1="130" y1="108" x2="170" y2="116" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="170" cy="116" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="260" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#334155">Keep it simmering and top up the water</text>
+</svg>

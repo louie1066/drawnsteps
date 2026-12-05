@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="84 2 384 288" role="img" aria-labelledby="make-a-grilled-cheese-sandwich-s6-t make-a-grilled-cheese-sandwich-s6-d">
+  <title id="make-a-grilled-cheese-sandwich-s6-t">Press, flip, and cook the other side</title>
+  <desc id="make-a-grilled-cheese-sandwich-s6-d">A sandwich in a frying pan. A curved arrow above the pan shows the sandwich being flipped over.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Press, flip, and cook the other side</text>
+  <g transform="translate(90 42) scale(1.7)"><circle cx="90" cy="78" r="58" fill="#4b5563" stroke="#1f2937" stroke-width="3"/><rect x="145" y="72" width="49.3" height="12" rx="6" fill="#374151" stroke="#1f2937" stroke-width="2"/><circle cx="90" cy="78" r="52" fill="#7b8794"/><rect x="58.38" y="46.38" width="63.24" height="63.24" rx="8" fill="#d9962b" stroke="#a56a14" stroke-width="2"/><rect x="66.54" y="54.54" width="46.92" height="46.92" rx="5" fill="#e3a94a"/><path d="M54 28 Q90 4 126 28" fill="none" stroke="#9a4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polygon points="126,28 124.9,20.3 119.1,24.3" fill="#9a4f00"/></g>
+</svg>

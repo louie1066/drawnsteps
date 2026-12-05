@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-labelledby="roast-a-christmas-turkey-step7-t roast-a-christmas-turkey-step7-d">
+  <title id="roast-a-christmas-turkey-step7-t">Checking the turkey is cooked</title>
+  <desc id="roast-a-christmas-turkey-step7-d">A turkey with a meat thermometer pushed into the thickest part of the thigh. The thermometer reads 75 degrees Celsius. Three ticks list what to check: steaming hot, no pink meat and clear juices.</desc>
+  <rect width="520" height="260" fill="#ffffff"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Check the thickest part of the thigh</text>
+  <ellipse cx="190" cy="170" rx="150" ry="84" fill="#d97706" stroke="#92400e" stroke-width="4"/>
+  <ellipse cx="92" cy="178" rx="50" ry="30" fill="#d97706" stroke="#92400e" stroke-width="3"/>
+  <line x1="236" y1="70" x2="290" y2="150" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="236" cy="70" r="10" fill="#e5e7eb" stroke="#334155" stroke-width="3"/>
+  <circle cx="290" cy="150" r="5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <text x="300" y="58" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1d6f3a" font-weight="bold">Probe reads 75°C</text>
+  <line x1="300" y1="66" x2="250" y2="100" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="250" cy="100" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="420" y="96" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Check all three:</text>
+  <path d="M388 130 L397 140 L414 118" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="134" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">Steaming hot</text>
+  <path d="M388 166 L397 176 L414 154" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="170" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">No pink meat</text>
+  <path d="M388 202 L397 212 L414 190" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="206" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">Clear juices</text>
+</svg>

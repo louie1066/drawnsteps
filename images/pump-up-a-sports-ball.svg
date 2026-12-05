@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 306" role="img" aria-labelledby="pump-up-a-sports-ball-t pump-up-a-sports-ball-d">
+  <title id="pump-up-a-sports-ball-t">Pumping up a ball with a hand pump</title>
+  <desc id="pump-up-a-sports-ball-d">A hand pump with a handle and a round pressure gauge on its barrel. A hose runs from the pump to a needle that goes straight into the valve of a ball standing on the floor. Labels say pump handle, pressure gauge, hose, ball, and needle: wet it and push it straight into the valve.</desc>
+  <rect width="520" height="306" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Pumping up a ball with a hand pump</text>
+  <line x1="20" y1="272" x2="500" y2="272" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <rect x="70" y="128" width="36" height="130" rx="4" fill="#cbd5e1" stroke="#334155" stroke-width="3"/>
+  <rect x="50" y="258" width="76" height="14" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <line x1="88" y1="128" x2="88" y2="78" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+  <rect x="60" y="62" width="56" height="14" rx="4" fill="#f59e0b" stroke="#92400e" stroke-width="3"/>
+  <circle cx="88" cy="178" r="17" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <line x1="88" y1="178" x2="99" y2="168" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="88" cy="178" r="2.5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <path d="M106 244 Q160 272 230 246" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="230" y1="246" x2="308" y2="214" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="372" cy="206" r="66" fill="#fdba74" stroke="#334155" stroke-width="4"/>
+  <line x1="372" y1="140" x2="372" y2="272" stroke="#9a3412" stroke-width="3" stroke-linecap="round"/>
+  <path d="M306 206 Q372 235.7 438 206" fill="none" stroke="#9a3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M329.76 155.18 Q348.24 206 329.76 256.82" fill="none" stroke="#9a3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M414.24 155.18 Q395.76 206 414.24 256.82" fill="none" stroke="#9a3412" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="308" cy="214" r="5" fill="#111827" stroke="#111827" stroke-width="1"/>
+  <text x="200" y="122" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Pressure gauge</text>
+  <line x1="150" y1="128" x2="104" y2="172" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="104" cy="172" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="176" y="44" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Pump handle</text>
+  <line x1="136" y1="50" x2="118" y2="68" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="118" cy="68" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="170" y="296" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Hose</text>
+  <line x1="170" y1="284" x2="165" y2="259" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="165" cy="259" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="420" y="66" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Needle: wet it and push it</text>
+  <text x="420" y="82" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">straight into the valve</text>
+  <line x1="366" y1="92" x2="312" y2="210" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="312" cy="210" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="372" y="128" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Ball</text>
+</svg>

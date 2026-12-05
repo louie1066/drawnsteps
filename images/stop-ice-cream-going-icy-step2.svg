@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="stop-ice-cream-going-icy-step2-t stop-ice-cream-going-icy-step2-d">
+  <title id="stop-ice-cream-going-icy-step2-t">A freezer with a tub at the back and another in the door</title>
+  <desc id="stop-ice-cream-going-icy-step2-d">A freezer with shelves. A tub at the back of the top shelf has a tick and the label back, coldest. A tub in the door has a cross and the label door, warmest.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="34" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#0f6b6b" font-weight="bold">Store it at the back, not in the door</text>
+  <rect x="60" y="55" width="290" height="205" rx="6" fill="#f1f5f9" stroke="#334155" stroke-width="4"/>
+  <rect x="350" y="55" width="110" height="205" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="4"/>
+  <line x1="66" y1="150" x2="344" y2="150" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="66" y1="215" x2="344" y2="215" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="90" y="105" width="56" height="42" rx="4" fill="#fef3c7" stroke="#d4a373" stroke-width="3"/>
+  <path d="M106 92 L115 102 L132 80" fill="none" stroke="#1d6f3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="205" y="130" text-anchor="start" font-family="sans-serif" font-size="13" fill="#334155">Back: coldest</text>
+  <rect x="375" y="130" width="60" height="44" rx="4" fill="#fef3c7" stroke="#d4a373" stroke-width="3"/>
+  <line x1="395" y1="108" x2="415" y2="128" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/><line x1="395" y1="128" x2="415" y2="108" stroke="#b91c1c" stroke-width="5" stroke-linecap="round"/>
+  <text x="405" y="205" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">Door:</text>
+  <text x="405" y="220" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155">warmest</text>
+  <text x="260" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Keep the tub lid shut, and the door closed</text>
+</svg>

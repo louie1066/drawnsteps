@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="51 0 424 305" role="img" aria-labelledby="lace-running-shoes-with-a-heel-lock-t lace-running-shoes-with-a-heel-lock-d">
+  <title id="lace-running-shoes-with-a-heel-lock-t">A running shoe laced with a heel lock</title>
+  <desc id="lace-running-shoes-with-a-heel-lock-d">Side view of a running shoe with a leg in it. The laces cross in the usual criss-cross pattern up the front, and a small loop sits at the top eyelet beside the ankle. Labels say heel lock loops at the top, normal criss-cross lacing, and heel held in place.</desc>
+  <rect width="520" height="306" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">A running shoe laced with a heel lock</text>
+  <rect x="66" y="246" width="394" height="16" rx="6" fill="#334155" stroke="#334155" stroke-width="2"/>
+  <path d="M70 252 L70 176 Q72 132 104 120 L150 112 L214 156 L372 190 Q448 196 456 234 L456 252 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="96" y="30" width="52" height="94" rx="10" fill="#fcd9b6" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M96 122 Q122 102 150 114" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 112 L172 92 L226 140 L214 156 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="168.04" y1="124.23" x2="217.96" y2="120.27" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="175.96" y1="103.77" x2="210.04" y2="140.73" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="210.04" y1="140.73" x2="259.96" y2="136.77" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="217.96" y1="120.27" x2="252.04" y2="157.23" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="252.04" y1="157.23" x2="301.96" y2="153.27" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="259.96" y1="136.77" x2="294.04" y2="173.73" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="294.04" y1="173.73" x2="343.96" y2="169.77" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <line x1="301.96" y1="153.27" x2="336.04" y2="190.23" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="168.04" cy="124.23" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="175.96" cy="103.77" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="210.04" cy="140.73" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="217.96" cy="120.27" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="252.04" cy="157.23" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="259.96" cy="136.77" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="294.04" cy="173.73" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="301.96" cy="153.27" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="336.04" cy="190.23" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="343.96" cy="169.77" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <ellipse cx="150" cy="96" rx="15" ry="10" fill="none" stroke="#d97706" stroke-width="4"/>
+  <circle cx="158" cy="108" r="4" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="330" y="76" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Heel lock loops at the top</text>
+  <line x1="278" y1="84" x2="158" y2="94" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="158" cy="94" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="380" y="138" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Normal criss-cross lacing</text>
+  <line x1="330" y1="146" x2="262" y2="160" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="262" cy="160" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="150" y="288" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Heel held in place</text>
+  <line x1="120" y1="276" x2="84" y2="214" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="84" cy="214" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

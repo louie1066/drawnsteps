@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 268" role="img" aria-labelledby="shoot-a-basketball-free-throw-step2-t shoot-a-basketball-free-throw-step2-d">
+  <title id="shoot-a-basketball-free-throw-step2-t">Where to put your feet at the free-throw line</title>
+  <desc id="shoot-a-basketball-free-throw-step2-d">A view from above of the free-throw line with two shoes behind it. The shooting-side foot is right at the line but not touching it, and the other foot is a little further back. Text says to keep both feet behind the line and to stand with the middle of your body on the middle of the line, facing the rim.</desc>
+  <rect width="520" height="268" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Your feet at the line (seen from above)</text>
+  <rect x="14" y="80" width="492" height="12" rx="2" fill="#e2e8f0" stroke="#92400e" stroke-width="2"/>
+  <text x="260" y="74" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#92400e" font-weight="bold">Free-throw line</text>
+  <rect x="204" y="100" width="34" height="78" rx="14" fill="#475569" stroke="#1e293b" stroke-width="2"/>
+  <rect x="282" y="130" width="34" height="78" rx="14" fill="#475569" stroke="#1e293b" stroke-width="2"/>
+  <text x="190" y="126" text-anchor="end" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Shooting-side foot:</text>
+  <text x="190" y="142" text-anchor="end" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">at the line,</text>
+  <text x="190" y="158" text-anchor="end" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">not touching it</text>
+  <text x="330" y="176" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">Other foot:</text>
+  <text x="330" y="192" text-anchor="start" font-family="sans-serif" font-size="12" fill="#334155" font-weight="bold">a little further back</text>
+  <text x="260" y="238" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">Keep both feet behind the line. Put the middle of your body</text>
+  <text x="260" y="256" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1d6f3a" font-weight="bold">on the middle of the line, facing the rim.</text>
+</svg>

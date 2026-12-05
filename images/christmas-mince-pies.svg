@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-labelledby="christmas-mince-pies-t christmas-mince-pies-d">
+  <title id="christmas-mince-pies-t">A tin of mince pies</title>
+  <desc id="christmas-mince-pies-d">Overhead view of a 12-hole tin with mince pie cases full of dark mincemeat. Text says they have pastry and mincemeat inside.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Mince pies in a 12-hole tin</text>
+  <rect x="115" y="46" width="290" height="220" rx="10" fill="#cbd5e1" stroke="#475569" stroke-width="3"/>
+  <circle cx="155" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="155" cy="86" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="155" cy="88" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="225" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="225" cy="86" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="88" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="295" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="295" cy="86" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="88" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="365" cy="86" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="365" cy="86" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="88" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="155" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="155" cy="156" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="155" cy="158" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="225" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="225" cy="156" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="158" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="295" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="295" cy="156" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="158" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="365" cy="156" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="365" cy="156" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="158" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="155" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="155" cy="226" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="155" cy="228" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="225" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="225" cy="226" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="225" cy="228" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="295" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="295" cy="226" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="295" cy="228" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <circle cx="365" cy="226" r="27" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <circle cx="365" cy="226" r="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="365" cy="228" r="14" fill="#7c2d12" stroke="none" stroke-width="0"/>
+  <text x="260" y="294" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Golden pastry, sticky mincemeat inside</text>
+</svg>

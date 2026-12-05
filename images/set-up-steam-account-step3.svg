@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 4 444 296" role="img" aria-labelledby="set-up-steam-account-step3-t set-up-steam-account-step3-d">
+  <title id="set-up-steam-account-step3-t">Steam sign-up form fields</title>
+  <desc id="set-up-steam-account-step3-d">A sign-up form with four fields: email, confirm email, country and an I am not a robot box, followed by two agreement tick boxes and a Continue button. A note says the two email boxes must match exactly.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="30" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333">Fill in the sign-up form</text>
+  <rect x="60" y="50" width="250" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="70" y="71" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">Email address</text>
+  <rect x="60" y="90" width="250" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="70" y="111" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">Confirm email address</text>
+  <rect x="60" y="130" width="250" height="30" rx="5" fill="#f6f8f9" stroke="#8a959c" stroke-width="2"/>
+  <text x="70" y="151" text-anchor="start" font-family="sans-serif" font-size="14" fill="#555">Country</text>
+  <rect x="60" y="170" width="150" height="42" rx="6" fill="#ffffff" stroke="#777" stroke-width="3"/>
+  <rect x="72" y="182" width="18" height="18" rx="3" fill="#ffffff" stroke="#555" stroke-width="2"/>
+  <text x="100" y="198" text-anchor="start" font-family="sans-serif" font-size="12" fill="#333">I am not a robot</text>
+  <rect x="60" y="224" width="18" height="18" rx="3" fill="#ffffff" stroke="#555" stroke-width="2"/>
+  <text x="88" y="238" text-anchor="start" font-family="sans-serif" font-size="12" fill="#333">I accept the Subscriber Agreement and Privacy Policy</text>
+  <rect x="60" y="256" width="120" height="32" rx="6" fill="#0f6b6b" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="120" y="277" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#ffffff" font-weight="bold">Continue</text>
+  <line x1="385" y1="66" x2="325" y2="66" stroke="#9a4f00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M335.5 60.2 L325 66 L335.5 71.8" fill="none" stroke="#9a4f00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="385" y1="106" x2="325" y2="106" stroke="#9a4f00" stroke-width="4" stroke-linecap="round"/>
+  <path d="M335.5 100.2 L325 106 L335.5 111.8" fill="none" stroke="#9a4f00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="395" y="62" text-anchor="start" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">These two</text>
+  <text x="395" y="80" text-anchor="start" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">must match</text>
+  <text x="395" y="112" text-anchor="start" font-family="sans-serif" font-size="14" fill="#9a4f00" font-weight="bold">exactly</text>
+</svg>

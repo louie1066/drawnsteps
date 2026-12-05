@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="104 6 366 264" role="img" aria-labelledby="remove-onion-or-fish-smell-from-hands-step2-t remove-onion-or-fish-smell-from-hands-step2-d">
+  <title id="remove-onion-or-fish-smell-from-hands-step2-t">Rub your hands on steel under cold water</title>
+  <desc id="remove-onion-or-fish-smell-from-hands-step2-d">A tap running cold water over a hand rubbing a stainless steel spoon, with notes to rub for 30 seconds.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Rub on stainless steel</text>
+  <path d="M120 70 L160 70 Q190 70 190 100" fill="none" stroke="#e5e7eb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 70 L160 70 Q190 70 190 100" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174 127 Q180 137 174 143 Q168 137 174 127 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190 127 Q196 137 190 143 Q184 137 190 127 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M206 127 Q212 137 206 143 Q200 137 206 127 Z" fill="#60a5fa" stroke="#374151" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="195" rx="22" ry="14" fill="#e5e7eb" stroke="#374151" stroke-width="3"/>
+  <rect x="220" y="191" width="70" height="8" rx="4" fill="#e5e7eb" stroke="#374151" stroke-width="3"/>
+  <rect x="212" y="230.2" width="36" height="24" rx="10" fill="#fcd9b6" stroke="#374151" stroke-width="3"/>
+  <rect x="212" y="214.6" width="7.8" height="18" rx="6" fill="#fcd9b6" stroke="#374151" stroke-width="2.5"/>
+  <rect x="221" y="214.6" width="7.8" height="18" rx="6" fill="#fcd9b6" stroke="#374151" stroke-width="2.5"/>
+  <rect x="230" y="214.6" width="7.8" height="18" rx="6" fill="#fcd9b6" stroke="#374151" stroke-width="2.5"/>
+  <rect x="239" y="214.6" width="7.8" height="18" rx="6" fill="#fcd9b6" stroke="#374151" stroke-width="2.5"/>
+  <rect x="304" y="120" width="152" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="380" y="137" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Cold running water</text>
+  <rect x="304" y="160" width="152" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="380" y="177" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Rub for 30 seconds</text>
+</svg>

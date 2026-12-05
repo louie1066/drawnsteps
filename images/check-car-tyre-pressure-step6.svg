@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" role="img" aria-labelledby="check-car-tyre-pressure-step6-t check-car-tyre-pressure-step6-d">
+  <title id="check-car-tyre-pressure-step6-t">Comparing the reading with the sticker</title>
+  <desc id="check-car-tyre-pressure-step6-d">Three round pressure gauges, each with a teal triangle marking the number on the car's sticker. On the left the red needle is below the triangle: too low, add air, with a cross. In the middle the needle is on the triangle: just right, leave it, with a tick. On the right the needle is above the triangle: too high, let a little air out, with a cross.</desc>
+  <rect width="520" height="320" fill="#ffffff"/>
+  <circle cx="95" cy="120" r="58" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <circle cx="95" cy="120" r="51.04" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="65.47122081764978" y1="149.52877918235023" x2="60.54975762059141" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="55.28387987951439" y1="132.9045496850978" x2="48.66452652610012" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="53.75413489674705" y1="113.46729673991996" x2="46.87982404620489" y2="112.37851286323996" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="61.21545031490219" y1="95.45408786426633" x2="55.58469203405256" y2="91.36310250831072" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="76.04135673087652" y1="82.79156754989376" x2="72.88158285268928" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="94.99999999999999" y1="78.24000000000001" x2="94.99999999999999" y2="71.28" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="113.95864326912347" y1="82.79156754989376" x2="117.11841714731071" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="128.7845496850978" y1="95.45408786426631" x2="134.41530796594742" y2="91.3631025083107" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="136.24586510325295" y1="113.46729673991995" x2="143.1201759537951" y2="112.37851286323993" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="134.7161201204856" y1="132.9045496850978" x2="141.33547347389987" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="124.52877918235023" y1="149.5287791823502" x2="129.4502423794086" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="103.4,85.0 106.2,91.5 98.0,89.5" fill="#0f6b6b"/>
+  <line x1="95" y1="120" x2="64.0477167089382" y2="101.69487068961664" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="95" cy="120" r="5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <text x="95" y="218" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Too low</text>
+  <text x="95" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Add air</text>
+  <circle cx="260" cy="120" r="58" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <circle cx="260" cy="120" r="51.04" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="230.4712208176498" y1="149.52877918235023" x2="225.5497576205914" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="220.2838798795144" y1="132.9045496850978" x2="213.66452652610013" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="218.75413489674705" y1="113.46729673991996" x2="211.87982404620487" y2="112.37851286323996" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="226.2154503149022" y1="95.45408786426633" x2="220.58469203405255" y2="91.36310250831072" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="241.04135673087652" y1="82.79156754989376" x2="237.88158285268926" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="260.0" y1="78.24000000000001" x2="260.0" y2="71.28" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="278.95864326912346" y1="82.79156754989376" x2="282.1184171473107" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="293.7845496850978" y1="95.45408786426631" x2="299.4153079659474" y2="91.3631025083107" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="301.2458651032529" y1="113.46729673991995" x2="308.1201759537951" y2="112.37851286323993" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="299.7161201204856" y1="132.9045496850978" x2="306.33547347389987" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="289.5287791823502" y1="149.5287791823502" x2="294.4502423794086" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="268.4,85.0 271.2,91.5 263.0,89.5" fill="#0f6b6b"/>
+  <line x1="260" y1="120" x2="268.3946952842584" y2="85.03357766249955" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="260" cy="120" r="5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <text x="260" y="218" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Just right</text>
+  <text x="260" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Leave it</text>
+  <circle cx="425" cy="120" r="58" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+  <circle cx="425" cy="120" r="51.04" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="395.4712208176498" y1="149.52877918235023" x2="390.54975762059144" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="385.2838798795144" y1="132.9045496850978" x2="378.66452652610013" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="383.754134896747" y1="113.46729673991996" x2="376.8798240462049" y2="112.37851286323996" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="391.21545031490217" y1="95.45408786426633" x2="385.5846920340526" y2="91.36310250831072" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="406.04135673087654" y1="82.79156754989376" x2="402.8815828526893" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="425.0" y1="78.24000000000001" x2="425.0" y2="71.28" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="443.95864326912346" y1="82.79156754989376" x2="447.1184171473107" y2="76.59016214154272" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="458.7845496850978" y1="95.45408786426631" x2="464.4153079659474" y2="91.3631025083107" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="466.2458651032529" y1="113.46729673991995" x2="473.1201759537951" y2="112.37851286323993" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="464.7161201204856" y1="132.9045496850978" x2="471.33547347389987" y2="135.05530796594743" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <line x1="454.5287791823502" y1="149.5287791823502" x2="459.4502423794086" y2="154.4502423794086" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="433.4,85.0 436.2,91.5 428.0,89.5" fill="#0f6b6b"/>
+  <line x1="425" y1="120" x2="460.8890411542807" y2="117.74205291772586" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="425" cy="120" r="5" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <text x="425" y="218" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155" font-weight="bold">Too high</text>
+  <text x="425" y="238" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Let a little</text>
+  <text x="425" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">air out</text>
+  <circle cx="95" cy="290" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="88" y1="283" x2="102" y2="297" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="88" y1="297" x2="102" y2="283" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="260" cy="290" r="15" fill="#dcfce7" stroke="#1d6f3a" stroke-width="2"/>
+  <path d="M248 291 L257 301 L274 279" fill="none" stroke="#1d6f3a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="425" cy="290" r="15" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <line x1="418" y1="283" x2="432" y2="297" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="418" y1="297" x2="432" y2="283" stroke="#b91c1c" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="260" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Teal triangle = the number on your sticker</text>
+</svg>

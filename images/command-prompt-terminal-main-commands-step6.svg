@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 424" role="img" aria-labelledby="command-prompt-terminal-main-commands-step6-t command-prompt-terminal-main-commands-step6-d">
+  <title id="command-prompt-terminal-main-commands-step6-t">Reading the path that cd or pwd prints</title>
+  <desc id="command-prompt-terminal-main-commands-step6-d">On Windows, typing cd prints C:\Users\Sam. The path is shown as boxes: C: then Users then Sam, each inside the one before, with Sam the folder you are in. On a Mac, typing pwd prints /Users/sam, shown as boxes: slash, Users, sam.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="460" height="424" fill="#ffffff"/>
+  <text x="230.0" y="26" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#333333" font-weight="bold">A path is the full address of a folder</text>
+  <rect x="8" y="40" width="92" height="26" rx="13" fill="#1d4ed8"/><text x="54.0" y="58.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Windows</text>
+  <rect x="8" y="74" width="444" height="62" rx="8" fill="#1f2937"/>
+  <text x="22" y="98" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#9ca3af" textLength="117.0" lengthAdjust="spacing">C:\Users\Sam&gt;</text>
+  <text x="139.0" y="98" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#fde68a" font-weight="bold" textLength="18.0" lengthAdjust="spacing">cd</text>
+  <text x="22" y="124" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#86efac" font-weight="bold" textLength="115.2" lengthAdjust="spacing">C:\Users\Sam</text>
+  <rect x="12" y="158" width="54" height="34" rx="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="39.0" y="181" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">C:</text>
+  <text x="75" y="182" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0f6b6b" font-weight="bold">\</text>
+  <rect x="84" y="158" width="72" height="34" rx="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="120.0" y="181" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Users</text>
+  <text x="165" y="182" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0f6b6b" font-weight="bold">\</text>
+  <rect x="174" y="158" width="54" height="34" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="201.0" y="181" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">Sam</text>
+  <rect x="8" y="236" width="52" height="26" rx="13" fill="#374151"/><text x="34.0" y="254.0" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" font-weight="bold">Mac</text>
+  <rect x="8" y="270" width="444" height="62" rx="8" fill="#1f2937"/>
+  <text x="22" y="294" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#9ca3af" textLength="108.0" lengthAdjust="spacing">sam@Mac ~ % </text>
+  <text x="130.0" y="294" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="15" fill="#fde68a" font-weight="bold" textLength="27.0" lengthAdjust="spacing">pwd</text>
+  <text x="22" y="320" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#86efac" font-weight="bold" textLength="96.0" lengthAdjust="spacing">/Users/sam</text>
+  <rect x="12" y="354" width="54" height="34" rx="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="39.0" y="377" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">/</text>
+  <text x="75" y="378" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0f6b6b" font-weight="bold">/</text>
+  <rect x="84" y="354" width="72" height="34" rx="6" fill="#fff" stroke="#6b7280" stroke-width="2"/>
+  <text x="120.0" y="377" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Users</text>
+  <text x="165" y="378" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#0f6b6b" font-weight="bold">/</text>
+  <rect x="174" y="354" width="54" height="34" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="201.0" y="377" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333" font-weight="bold">sam</text>
+  <text x="240" y="216" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333">Each part is a folder inside the one before it.</text>
+  <text x="240" y="412" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#333333" font-weight="bold">The last part is the folder you are in.</text>
+</svg>

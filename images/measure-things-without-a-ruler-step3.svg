@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 6 410 286" role="img" aria-labelledby="measure-things-without-a-ruler-step3-t measure-things-without-a-ruler-step3-d">
+  <title id="measure-things-without-a-ruler-step3-t">Mark the end, then slide the card along</title>
+  <desc id="measure-things-without-a-ruler-step3-d">A bank card lined up at the start of an object, a second card placed after it, and a red line marking where the first one ended.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Mark and slide</text>
+  <rect x="80" y="150" width="360" height="20" rx="3" fill="#d6b97a" stroke="#374151" stroke-width="3"/>
+  <rect x="80" y="180" width="80" height="50" rx="5" fill="#bfdbfe" stroke="#374151" stroke-width="2.5"/>
+  <rect x="165" y="180" width="80" height="50" rx="5" fill="#dbeafe" stroke="#374151" stroke-width="2.5"/>
+  <line x1="165" y1="135" x2="165" y2="178" stroke="#b91c1c" stroke-width="3" stroke-linecap="round"/>
+  <line x1="130" y1="260" x2="210" y2="260" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="304" y="215" width="152" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="380" y="232" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Mark where it ends</text>
+  <rect x="300.5" y="252" width="159" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <text x="380" y="269" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">then slide it along</text>
+</svg>

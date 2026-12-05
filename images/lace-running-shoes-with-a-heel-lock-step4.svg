@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52 0 435 310" role="img" aria-labelledby="lace-running-shoes-with-a-heel-lock-step4-t lace-running-shoes-with-a-heel-lock-step4-d">
+  <title id="lace-running-shoes-with-a-heel-lock-step4-t">Laces crossed through the opposite loops</title>
+  <desc id="lace-running-shoes-with-a-heel-lock-step4-d">A view from above of a shoe. The left lace end crosses over and goes through the loop on the right side, and the right lace end goes through the loop on the left side. Two arrows beside the loops point down. Text says each lace end goes through the loop on the opposite side, and to pull both ends down until the loops are snug.</desc>
+  <rect width="520" height="310" fill="#ffffff"/>
+  <text x="260" y="22" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#0f6b6b" font-weight="bold">Cross the laces through the loops, then pull down</text>
+  <rect x="74" y="34" width="192" height="262" rx="28" fill="#94a3b8" stroke="#334155" stroke-width="3"/>
+  <rect x="136" y="46" width="68" height="238" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+  <circle cx="112" cy="96" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="96" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="112" cy="130" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="130" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="112" cy="164" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="164" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="112" cy="198" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="198" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="112" cy="232" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="232" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="112" cy="266" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="228" cy="266" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="102" cy="62" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <circle cx="238" cy="62" r="6.5" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <line x1="112" y1="266" x2="228" y2="266" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="96" x2="228" y2="130" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="96" x2="112" y2="130" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="130" x2="228" y2="164" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="130" x2="112" y2="164" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="164" x2="228" y2="198" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="164" x2="112" y2="198" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="198" x2="228" y2="232" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="198" x2="112" y2="232" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="232" x2="228" y2="266" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="232" x2="112" y2="266" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="112" y1="96" x2="102" y2="62" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="228" y1="96" x2="238" y2="62" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="86" cy="64" rx="17" ry="24" fill="none" stroke="#f59e0b" stroke-width="5"/>
+  <ellipse cx="254" cy="64" rx="17" ry="24" fill="none" stroke="#f59e0b" stroke-width="5"/>
+  <line x1="102" y1="62" x2="244" y2="68" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <line x1="238" y1="62" x2="96" y2="68" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="244" cy="68" r="3" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <circle cx="96" cy="68" r="3" fill="#334155" stroke="#334155" stroke-width="1"/>
+  <line x1="80" y1="96" x2="80.0" y2="136.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="80,146 74.0,136.0 86.0,136.0" fill="#0f6b6b"/>
+  <line x1="260" y1="96" x2="260.0" y2="136.0" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round"/><polygon points="260,146 254.0,136.0 266.0,136.0" fill="#0f6b6b"/>
+  <text x="400" y="70" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Each lace end goes</text>
+  <text x="400" y="88" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">through the loop on</text>
+  <text x="400" y="106" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">the opposite side</text>
+  <line x1="346" y1="114" x2="174" y2="66" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="174" cy="66" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+  <text x="400" y="190" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">Pull both ends down</text>
+  <text x="400" y="208" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#334155" font-weight="bold">until the loops are snug</text>
+  <line x1="346" y1="196" x2="262" y2="122" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="262" cy="122" r="3" fill="#94a3b8" stroke="#94a3b8" stroke-width="1"/>
+</svg>

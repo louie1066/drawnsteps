@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="78 6 364 274" role="img" aria-labelledby="fold-a-fitted-sheet-step3-t fold-a-fitted-sheet-step3-d">
+  <title id="fold-a-fitted-sheet-step3-t">Right corner tucked into the left corner</title>
+  <desc id="fold-a-fitted-sheet-step3-d">Two corner pockets. An arrow shows the right-hand corner being pushed inside the left-hand corner, so one hand holds two nested corners.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Tuck one corner inside the other</text>
+  <path d="M120 120 L208 120 Q208 186 137.6 186 L120 186 Z" fill="#93c5fd" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 120 L312 120 Q312 186 382.4 186 L400 186 Z" fill="#60a5fa" stroke="#374151" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="300" y1="150" x2="200" y2="150" stroke="#0f6b6b" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="260" y="262" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">Right corner goes inside the left corner</text>
+</svg>

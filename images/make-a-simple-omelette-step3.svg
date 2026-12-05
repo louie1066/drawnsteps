@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="68 2 384 288" role="img" aria-labelledby="make-a-simple-omelette-s3-t make-a-simple-omelette-s3-d">
+  <title id="make-a-simple-omelette-s3-t">Tilt the pan so runny egg flows to the edge</title>
+  <desc id="make-a-simple-omelette-s3-d">A frying pan of omelette. The outer ring of egg is set and pale, and the middle is still runny and shiny. A curved arrow above the pan shows it being tilted.</desc>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#333333">Tilt the pan so runny egg flows to the edge</text>
+  <g transform="translate(90 42) scale(1.7)"><circle cx="90" cy="78" r="58" fill="#4b5563" stroke="#1f2937" stroke-width="3"/><rect x="145" y="72" width="49.3" height="12" rx="6" fill="#374151" stroke="#1f2937" stroke-width="2"/><circle cx="90" cy="78" r="52" fill="#7b8794"/><circle cx="90" cy="78" r="48.45" fill="#fbe36b" stroke="#e0b400" stroke-width="2"/><circle cx="90" cy="78" r="25.5" fill="#f7d94c"/><ellipse cx="82.35" cy="70.35" rx="11.22" ry="5.1" fill="#fff3a6" transform="rotate(-20 82.35 70.35)"/><path d="M30 36 Q60 14 100 14" fill="none" stroke="#9a4f00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polygon points="100,14 93.0,10.5 93.0,17.5" fill="#9a4f00"/><text x="150" y="18" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#333333" font-weight="bold">tilt</text></g>
+</svg>

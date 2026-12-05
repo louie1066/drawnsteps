@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 556" role="img" aria-labelledby="command-prompt-terminal-main-commands-t command-prompt-terminal-main-commands-d">
+  <title id="command-prompt-terminal-main-commands-t">Main commands for Windows and Mac side by side</title>
+  <desc id="command-prompt-terminal-main-commands-d">A two-column table of the main commands. Where am I: cd on Windows, pwd on Mac. List files: dir, ls. Go into a folder: cd name on both. Go up one folder: cd .. on both. Make a folder: mkdir name on both. Show a file: type, cat. Copy: copy, cp. Rename: ren, mv. Delete: del, rm. Clear the screen: cls, clear.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="640" height="556" fill="#ffffff"/>
+  <text x="320.0" y="36" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#333333" font-weight="bold">The main commands, side by side</text>
+  <rect x="12" y="56" width="616" height="40" rx="6" fill="#0f6b6b"/>
+  <text x="26" y="83" text-anchor="start" font-family="sans-serif" font-size="18" fill="#fff" font-weight="bold">What you want to do</text>
+  <text x="306" y="83" text-anchor="start" font-family="sans-serif" font-size="18" fill="#fff" font-weight="bold">Windows</text>
+  <text x="472" y="83" text-anchor="start" font-family="sans-serif" font-size="18" fill="#fff" font-weight="bold">Mac</text>
+  <rect x="12" y="96" width="616" height="40" rx="0" fill="#f3f7f8"/>
+  <text x="26" y="123" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Where am I?</text>
+  <rect x="297" y="102" width="42.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="123" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="24.0" lengthAdjust="spacing">cd</text>
+  <rect x="463" y="102" width="54.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="123" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="36.0" lengthAdjust="spacing">pwd</text>
+  <rect x="12" y="136" width="616" height="40" rx="0" fill="#ffffff"/>
+  <text x="26" y="163" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">List what is in the folder</text>
+  <rect x="297" y="142" width="54.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="163" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="36.0" lengthAdjust="spacing">dir</text>
+  <rect x="463" y="142" width="42.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="163" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="24.0" lengthAdjust="spacing">ls</text>
+  <rect x="12" y="176" width="616" height="40" rx="0" fill="#f3f7f8"/>
+  <text x="26" y="203" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Go into a folder</text>
+  <rect x="297" y="182" width="102.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="203" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="84.0" lengthAdjust="spacing">cd name</text>
+  <rect x="463" y="182" width="102.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="203" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="84.0" lengthAdjust="spacing">cd name</text>
+  <rect x="12" y="216" width="616" height="40" rx="0" fill="#ffffff"/>
+  <text x="26" y="243" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Go back up one folder</text>
+  <rect x="297" y="222" width="78.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="243" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="60.0" lengthAdjust="spacing">cd ..</text>
+  <rect x="463" y="222" width="78.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="243" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="60.0" lengthAdjust="spacing">cd ..</text>
+  <rect x="12" y="256" width="616" height="40" rx="0" fill="#f3f7f8"/>
+  <text x="26" y="283" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Make a folder</text>
+  <rect x="297" y="262" width="138.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="283" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="120.0" lengthAdjust="spacing">mkdir name</text>
+  <rect x="463" y="262" width="138.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="283" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="120.0" lengthAdjust="spacing">mkdir name</text>
+  <rect x="12" y="296" width="616" height="40" rx="0" fill="#ffffff"/>
+  <text x="26" y="323" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Show what is in a file</text>
+  <rect x="297" y="302" width="126.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="323" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="108.0" lengthAdjust="spacing">type file</text>
+  <rect x="463" y="302" width="114.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="323" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="96.0" lengthAdjust="spacing">cat file</text>
+  <rect x="12" y="336" width="616" height="40" rx="0" fill="#f3f7f8"/>
+  <text x="26" y="363" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Copy a file</text>
+  <rect x="297" y="342" width="114.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="363" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="96.0" lengthAdjust="spacing">copy a b</text>
+  <rect x="463" y="342" width="90.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="363" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="72.0" lengthAdjust="spacing">cp a b</text>
+  <rect x="12" y="376" width="616" height="40" rx="0" fill="#ffffff"/>
+  <text x="26" y="403" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Rename a file</text>
+  <rect x="297" y="382" width="102.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="403" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="84.0" lengthAdjust="spacing">ren a b</text>
+  <rect x="463" y="382" width="90.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="403" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="72.0" lengthAdjust="spacing">mv a b</text>
+  <rect x="12" y="416" width="616" height="40" rx="0" fill="#f3f7f8"/>
+  <text x="26" y="443" text-anchor="start" font-family="sans-serif" font-size="19" fill="#b91c1c" font-weight="bold">Delete a file for good</text>
+  <rect x="297" y="422" width="114.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="443" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="96.0" lengthAdjust="spacing">del file</text>
+  <rect x="463" y="422" width="102.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="443" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="84.0" lengthAdjust="spacing">rm file</text>
+  <rect x="12" y="456" width="616" height="40" rx="0" fill="#ffffff"/>
+  <text x="26" y="483" text-anchor="start" font-family="sans-serif" font-size="19" fill="#333333">Clear the screen</text>
+  <rect x="297" y="462" width="54.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="306" y="483" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="36.0" lengthAdjust="spacing">cls</text>
+  <rect x="463" y="462" width="78.0" height="29" rx="5" fill="#1f2937"/>
+  <text x="472" y="483" xml:space="preserve" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="20" fill="#e5e7eb" textLength="60.0" lengthAdjust="spacing">clear</text>
+  <rect x="12" y="56" width="616" height="440" rx="6" fill="none" stroke="#0f6b6b" stroke-width="3"/>
+  <line x1="286" y1="96" x2="286" y2="496" stroke="#c7d4d8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="452" y1="96" x2="452" y2="496" stroke="#c7d4d8" stroke-width="2" stroke-linecap="round"/>
+  <text x="320.0" y="528" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333333">Words like name, file, a and b stand for your own names.</text>
+  <text x="320.0" y="552" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#333333">Press Enter after each command.</text>
+</svg>

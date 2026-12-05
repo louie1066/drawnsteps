@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="48 22 545 410" role="img" aria-labelledby="shower-title shower-desc">
+  <title id="shower-title">Shower head soaking in a bag of white vinegar</title>
+  <desc id="shower-desc">A shower head with its nozzles covered by a plastic bag filled with white vinegar. An elastic band holds the bag in place.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Fill a plastic bag with white vinegar</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Leave for an hour, then scrub and flush with water</text>
+  <!-- wall arm and shower head -->
+  <rect x="290" y="60" width="60" height="30" fill="#9ca3af" stroke="#555" stroke-width="2"/>
+  <path d="M320 90 L320 130" stroke="#666" stroke-width="10"/>
+  <path d="M270 130 L370 130 L380 160 L260 160 Z" fill="#d1d5db" stroke="#444" stroke-width="4" stroke-linejoin="round"/>
+  <!-- nozzle face -->
+  <rect x="260" y="160" width="120" height="20" fill="#9ca3af" stroke="#444" stroke-width="3"/>
+  <!-- bag around the head -->
+  <path d="M245 150 L395 150 L405 260 L235 260 Z" fill="#e0f2fe" stroke="#0369a1" stroke-width="3" opacity="0.8"/>
+  <!-- vinegar inside bag -->
+  <path d="M242 220 L398 220 L405 260 L235 260 Z" fill="#fde68a" opacity="0.8"/>
+  <!-- elastic band -->
+  <ellipse cx="320" cy="200" rx="88" ry="8" fill="none" stroke="#dc2626" stroke-width="6"/>
+  <text x="430" y="200" font-family="sans-serif" font-size="16" fill="#dc2626">Elastic band</text>
+  <!-- nozzle spray holes indicated -->
+  <circle cx="290" cy="170" r="3" fill="#333"/>
+  <circle cx="320" cy="170" r="3" fill="#333"/>
+  <circle cx="350" cy="170" r="3" fill="#333"/>
+</svg>

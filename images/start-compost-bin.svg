@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 22 588 410" role="img" aria-labelledby="compost-title compost-desc">
+  <title id="compost-title">Compost bin built up in layers of twigs, green material and brown material</title>
+  <desc id="compost-desc">Side view of a compost bin with a layer of twigs at the bottom, then thin layers of green material such as fruit peel and grass clippings alternating with brown material such as dry leaves and cardboard.</desc>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- labels -->
+  <text x="320" y="50" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Build thin layers: twigs, then green and brown</text>
+  <text x="320" y="415" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333">Turn every few weeks and keep it damp, like a wrung-out sponge</text>
+  <!-- layers, bottom to top -->
+  <rect x="72" y="335" width="206" height="45" fill="#d8b98a"/>
+  <path d="M80 372 L150 342 M120 374 L200 340 M170 376 L260 345 M210 374 L272 350" stroke="#8b5a2b" stroke-width="4" stroke-linecap="round"/>
+  <rect x="72" y="305" width="206" height="30" fill="#4ade80"/>
+  <circle cx="100" cy="320" r="5" fill="#f59e0b"/>
+  <circle cx="165" cy="318" r="5" fill="#f59e0b"/>
+  <circle cx="240" cy="322" r="5" fill="#f59e0b"/>
+  <rect x="72" y="275" width="206" height="30" fill="#c2a15f"/>
+  <rect x="72" y="245" width="206" height="30" fill="#4ade80"/>
+  <circle cx="125" cy="260" r="5" fill="#f59e0b"/>
+  <circle cx="205" cy="262" r="5" fill="#f59e0b"/>
+  <rect x="72" y="215" width="206" height="30" fill="#c2a15f"/>
+  <!-- bin posts and ground -->
+  <rect x="60" y="150" width="12" height="230" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <rect x="278" y="150" width="12" height="230" fill="#d8b98a" stroke="#8b5a2b" stroke-width="3"/>
+  <line x1="40" y1="380" x2="310" y2="380" stroke="#666" stroke-width="5" stroke-linecap="round"/>
+  <!-- labels with leader lines -->
+  <line x1="296" y1="230" x2="318" y2="230" stroke="#333" stroke-width="2"/>
+  <text x="324" y="235" font-family="sans-serif" font-size="16" fill="#333">Brown: dry leaves, cardboard</text>
+  <line x1="296" y1="260" x2="318" y2="260" stroke="#333" stroke-width="2"/>
+  <text x="324" y="265" font-family="sans-serif" font-size="16" fill="#333">Green: fruit peel, clippings</text>
+  <line x1="296" y1="357" x2="318" y2="357" stroke="#333" stroke-width="2"/>
+  <text x="324" y="362" font-family="sans-serif" font-size="16" fill="#333">Twigs at the bottom for air flow</text>
+</svg>

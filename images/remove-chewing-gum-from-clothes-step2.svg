@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 6 476 250" role="img" aria-labelledby="remove-chewing-gum-from-clothes-step2-t remove-chewing-gum-from-clothes-step2-d">
+  <title id="remove-chewing-gum-from-clothes-step2-t">Fabric folded gum side out inside a bag in the freezer</title>
+  <desc id="remove-chewing-gum-from-clothes-step2-d">A garment folded with the gum sticking out, placed in a sealed bag inside a freezer drawer with a label of two hours.</desc>
+  <defs><marker id="arrow" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#0f6b6b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="arrow-r" markerWidth="18" markerHeight="18" refX="14" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M2 2 L15 9 L2 16" fill="none" stroke="#b91c1c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+  <rect width="520" height="300" fill="#ffffff"/>
+  <text x="260" y="32" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#333333">Freeze the gum</text>
+  <rect x="60" y="50" width="260" height="190" rx="10" fill="#e0f2fe" stroke="#374151" stroke-width="4"/>
+  <line x1="60" y1="120" x2="320" y2="120" stroke="#374151" stroke-width="3" stroke-linecap="round"/>
+  <rect x="110" y="140" width="160" height="80" rx="8" fill="#ffffff" stroke="#374151" stroke-width="3"/>
+  <rect x="126" y="154" width="128" height="52" rx="6" fill="#e0e7ff" stroke="#374151" stroke-width="3"/>
+  <path d="M172 180 Q172 162 190 165.6 Q208 162 208 180 Q204.4 198 190 194.4 Q172 198 172 180 Z" fill="#f9a8d4" stroke="#374151" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="190" y="98" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#333333">Freezer</text>
+  <rect x="349.605" y="84" width="160.79" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="430" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">Bag it, then freeze</text>
+  <rect x="357.015" y="134" width="145.97" height="25" rx="8" fill="#fef3c7" stroke="#374151" stroke-width="2"/><text x="430" y="151" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#333333">for about 2 hours</text>
+  <text x="410" y="200" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">Or hold ice cubes in a bag</text>
+  <text x="410" y="216" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#333333">on the gum for 10 minutes</text>
+</svg>
